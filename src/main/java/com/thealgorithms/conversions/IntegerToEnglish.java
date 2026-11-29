@@ -34,29 +34,30 @@ public final class IntegerToEnglish {
     }
 
     /**
+     * Converts numbers less than 100 into English words.
+     *
+     * @param number the integer value (0-99) to convert
+     * @return the English word representation of the sub-100 value
+     */
+    private static String convertBelowHundredToWords(int number) {
+        if (number <= 20 || BASE_NUMBERS_MAP.containsKey(number)) {
+            return BASE_NUMBERS_MAP.get(number);
+        }
+        int tensValue = (number / 10) * 10;
+        int onesDigit = number % 10;
+        String tens = BASE_NUMBERS_MAP.getOrDefault(tensValue, "");
+        String ones = BASE_NUMBERS_MAP.getOrDefault(onesDigit, "");
+        return ones.isEmpty() ? tens : tens + " " + ones;
+    }
+
+    /**
      * Converts numbers less than 1000 into English words.
      *
      * @param number the integer value (0-999) to convert
      * @return the English word representation of the input number
      */
     private static String convertToWords(int number) {
-        int remainder = number % 100;
-        StringBuilder result = new StringBuilder();
-
-        if (remainder <= 20) {
-            result.append(BASE_NUMBERS_MAP.get(remainder));
-        } else if (BASE_NUMBERS_MAP.containsKey(remainder)) {
-            result.append(BASE_NUMBERS_MAP.get(remainder));
-        } else {
-            int tensDigit = remainder / 10;
-            int onesDigit = remainder % 10;
-            String tens = BASE_NUMBERS_MAP.getOrDefault(tensDigit * 10, "");
-            String ones = BASE_NUMBERS_MAP.getOrDefault(onesDigit, "");
-            result.append(tens);
-            if (ones != null && !ones.isEmpty()) {
-                result.append(" ").append(ones);
-            }
-        }
+        StringBuilder result = new StringBuilder(convertBelowHundredToWords(number % 100));
 
         int hundredsDigit = number / 100;
         if (hundredsDigit > 0) {

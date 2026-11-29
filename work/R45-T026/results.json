@@ -1,0 +1,125 @@
+{
+  "task": "R45-T026",
+  "target_file": "src/main/java/com/thealgorithms/conversions/IntegerToEnglish.java",
+  "test_file": "src/test/java/com/thealgorithms/conversions/IntegerToEnglishTest.java",
+  "maven_command": "mvn test -Dtest=IntegerToEnglishTest -Dmaven.repo.local=/Users/monarchmac/.gemini/users/user1/.m2/repository -o -DforkCount=0",
+  "surefire_counts": {
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "preconditions": [
+    {
+      "name": "valid_input_range",
+      "source_file": "src/main/java/com/thealgorithms/conversions/IntegerToEnglish.java",
+      "line": 8,
+      "expected_substring": "from 0 to 2,147,483,647",
+      "description": "Class Javadoc establishes valid domain lower bound 0 and upper bound 2,147,483,647.",
+      "actual_line": "* <p>The class supports conversion of numbers from 0 to 2,147,483,647",
+      "verified": true
+    },
+    {
+      "name": "ordinary_input_example",
+      "source_file": "src/main/java/com/thealgorithms/conversions/IntegerToEnglish.java",
+      "line": 15,
+      "expected_substring": "IntegerToEnglish.integerToEnglishWords(12345)",
+      "description": "Example usage establishes 12345 as an ordinary non-negative input.",
+      "actual_line": "*   IntegerToEnglish.integerToEnglishWords(12345);",
+      "verified": true
+    },
+    {
+      "name": "method_param_range",
+      "source_file": "src/main/java/com/thealgorithms/conversions/IntegerToEnglish.java",
+      "line": 76,
+      "expected_substring": "@param number the integer to convert (0-2,147,483,647)",
+      "description": "Method Javadoc establishes public input domain (0-2,147,483,647).",
+      "actual_line": "* @param number the integer to convert (0-2,147,483,647)",
+      "verified": true
+    },
+    {
+      "name": "smallest_valid_input_zero",
+      "source_file": "src/main/java/com/thealgorithms/conversions/IntegerToEnglish.java",
+      "line": 80,
+      "expected_substring": "if (number == 0)",
+      "description": "Guard condition establishes 0 as the smallest valid input returning 'Zero'.",
+      "actual_line": "if (number == 0) {",
+      "verified": true
+    }
+  ],
+  "fixture_results": [
+    {
+      "kind": "smallest_valid_input",
+      "input": 0,
+      "precondition_lines": [
+        8,
+        76,
+        80
+      ],
+      "expected": "Zero",
+      "actual": "Zero",
+      "passed": true
+    },
+    {
+      "kind": "ordinary_input",
+      "input": 12345,
+      "precondition_lines": [
+        8,
+        15,
+        76
+      ],
+      "expected": "Twelve Thousand Three Hundred Forty Five",
+      "actual": "Twelve Thousand Three Hundred Forty Five",
+      "passed": true
+    },
+    {
+      "kind": "below_hundred_boundary_twenty",
+      "input": 20,
+      "precondition_lines": [
+        8,
+        76
+      ],
+      "expected": "Twenty",
+      "actual": "Twenty",
+      "passed": true
+    },
+    {
+      "kind": "below_hundred_multiple_of_ten",
+      "input": 30,
+      "precondition_lines": [
+        8,
+        76
+      ],
+      "expected": "Thirty",
+      "actual": "Thirty",
+      "passed": true
+    },
+    {
+      "kind": "below_hundred_composite",
+      "input": 42,
+      "precondition_lines": [
+        8,
+        76
+      ],
+      "expected": "Forty Two",
+      "actual": "Forty Two",
+      "passed": true
+    },
+    {
+      "kind": "hundred_with_single_digit",
+      "input": 305,
+      "precondition_lines": [
+        8,
+        76
+      ],
+      "expected": "Three Hundred Five",
+      "actual": "Three Hundred Five",
+      "passed": true
+    }
+  ],
+  "tool_versions": {
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17\nOpenJDK Runtime Environment Homebrew (build 21.0.13.1)\nOpenJDK 64-Bit Server VM Homebrew (build 21.0.13.1, mixed mode, sharing)",
+    "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)",
+    "python": "Python 3.9.6"
+  }
+}
