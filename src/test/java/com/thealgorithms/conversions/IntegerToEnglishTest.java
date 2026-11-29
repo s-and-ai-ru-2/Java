@@ -43,4 +43,17 @@ public class IntegerToEnglishTest {
         assertEquals("One Billion", IntegerToEnglish.integerToEnglishWords(1_000_000_000));
         assertEquals("Two Thousand", IntegerToEnglish.integerToEnglishWords(2000));
     }
+
+    @Test
+    public void testR45T026FixtureAndBelowHundredConversion() {
+        // Smallest valid input (precondition: IntegerToEnglish.java lines 8, 76, 80)
+        assertEquals("Zero", IntegerToEnglish.integerToEnglishWords(0));
+        // Ordinary input (precondition: IntegerToEnglish.java lines 8, 15, 76)
+        assertEquals("Twelve Thousand Three Hundred Forty Five", IntegerToEnglish.integerToEnglishWords(12345));
+        // Sub-100 and boundary cases exercising convertBelowHundredToWords
+        assertEquals("Twenty", IntegerToEnglish.integerToEnglishWords(20));
+        assertEquals("Thirty", IntegerToEnglish.integerToEnglishWords(30));
+        assertEquals("Forty Two", IntegerToEnglish.integerToEnglishWords(42));
+        assertEquals("Three Hundred Five", IntegerToEnglish.integerToEnglishWords(305));
+    }
 }
