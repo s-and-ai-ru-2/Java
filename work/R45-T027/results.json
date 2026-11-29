@@ -1,0 +1,112 @@
+{
+  "task": "R45-T027",
+  "target_file": "src/main/java/com/thealgorithms/dynamicprogramming/ClimbingStairs.java",
+  "test_file": "src/test/java/com/thealgorithms/dynamicprogramming/ClimbStairsTest.java",
+  "maven_command": "mvn test -Dtest=ClimbStairsTest -Dmaven.repo.local=/Users/monarchmac/.gemini/users/user1/.m2/repository -o -DforkCount=0",
+  "surefire_counts": {
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "preconditions": [
+    {
+      "name": "ordinary_input_example",
+      "source_file": "src/main/java/com/thealgorithms/dynamicprogramming/ClimbingStairs.java",
+      "line": 8,
+      "expected_substring": "if there are 5 steps, the 8 distinct ways to climb are",
+      "description": "Class Javadoc establishes 5 as an ordinary input with expected output 8.",
+      "actual_line": "* <p>For example, if there are 5 steps, the 8 distinct ways to climb are:",
+      "verified": true
+    },
+    {
+      "name": "non_negative_input_domain",
+      "source_file": "src/main/java/com/thealgorithms/dynamicprogramming/ClimbingStairs.java",
+      "line": 42,
+      "expected_substring": "@param n the no. of steps in the staircase (non-negative integer)",
+      "description": "Method Javadoc establishes the valid input domain (non-negative integer).",
+      "actual_line": "* @param n the no. of steps in the staircase (non-negative integer)",
+      "verified": true
+    },
+    {
+      "name": "smallest_valid_input_doc",
+      "source_file": "src/main/java/com/thealgorithms/dynamicprogramming/ClimbingStairs.java",
+      "line": 44,
+      "expected_substring": "Returns 0 if n is 0",
+      "description": "Method Javadoc establishes n = 0 as the smallest valid input returning 0.",
+      "actual_line": "*         - Returns 0 if n is 0 (no steps to climb).",
+      "verified": true
+    },
+    {
+      "name": "general_case_doc",
+      "source_file": "src/main/java/com/thealgorithms/dynamicprogramming/ClimbingStairs.java",
+      "line": 46,
+      "expected_substring": "For n > 1, it returns the total no. of ways to climb",
+      "description": "Method Javadoc establishes n > 1 recurrence behavior.",
+      "actual_line": "*         - For n > 1, it returns the total no. of ways to climb.",
+      "verified": true
+    },
+    {
+      "name": "base_case_guard",
+      "source_file": "src/main/java/com/thealgorithms/dynamicprogramming/ClimbingStairs.java",
+      "line": 51,
+      "expected_substring": "if (n == 1 || n == 0)",
+      "description": "Base-case guard establishes 0 and 1 as direct return cases.",
+      "actual_line": "if (n == 1 || n == 0) {",
+      "verified": true
+    }
+  ],
+  "documentation_example": {
+    "expected_outputs": [
+      "0",
+      "8"
+    ],
+    "actual_outputs": [
+      "0",
+      "8"
+    ],
+    "passed": true
+  },
+  "fixture_results": [
+    {
+      "kind": "smallest_valid_input",
+      "input": 0,
+      "precondition_lines": [
+        42,
+        44,
+        51
+      ],
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    {
+      "kind": "ordinary_input",
+      "input": 5,
+      "precondition_lines": [
+        8,
+        42,
+        46
+      ],
+      "expected": 8,
+      "actual": 8,
+      "passed": true
+    },
+    {
+      "kind": "intermediate_step_four",
+      "input": 4,
+      "precondition_lines": [
+        42,
+        46
+      ],
+      "expected": 5,
+      "actual": 5,
+      "passed": true
+    }
+  ],
+  "tool_versions": {
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17\nOpenJDK Runtime Environment Homebrew (build 21.0.13.1)\nOpenJDK 64-Bit Server VM Homebrew (build 21.0.13.1, mixed mode, sharing)",
+    "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)",
+    "python": "Python 3.9.6"
+  }
+}
