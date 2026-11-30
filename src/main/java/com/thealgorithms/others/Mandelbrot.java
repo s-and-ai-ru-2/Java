@@ -92,8 +92,8 @@ public final class Mandelbrot {
         for (int imageX = 0; imageX < imageWidth; imageX++) {
             for (int imageY = 0; imageY < imageHeight; imageY++) {
                 // determine the figure-coordinates based on the image-coordinates
-                double figureX = figureCenterX + ((double) imageX / imageWidth - 0.5) * figureWidth;
-                double figureY = figureCenterY + ((double) imageY / imageHeight - 0.5) * figureHeight;
+                double figureX = mapImageToFigureCoordinate(imageX, imageWidth, figureCenterX, figureWidth);
+                double figureY = mapImageToFigureCoordinate(imageY, imageHeight, figureCenterY, figureHeight);
 
                 double distance = getDistance(figureX, figureY, maxStep);
 
@@ -103,6 +103,20 @@ public final class Mandelbrot {
         }
 
         return image;
+    }
+
+    /**
+     * Maps a pixel coordinate along a single axis to the corresponding coordinate
+     * in the figure (complex plane).
+     *
+     * @param imageCoordinate Pixel coordinate along the axis.
+     * @param imageSize Total pixel extent along the axis.
+     * @param figureCenter Center coordinate of the figure along the axis.
+     * @param figureSize Span of the figure along the axis.
+     * @return The mapped coordinate in the figure.
+     */
+    private static double mapImageToFigureCoordinate(int imageCoordinate, int imageSize, double figureCenter, double figureSize) {
+        return figureCenter + ((double) imageCoordinate / imageSize - 0.5) * figureSize;
     }
 
     /**

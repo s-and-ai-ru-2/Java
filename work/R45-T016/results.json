@@ -1,0 +1,91 @@
+{
+  "task": "R45-T016",
+  "target": "src/main/java/com/thealgorithms/others/Mandelbrot.java",
+  "refactoredOperation": "mapImageToFigureCoordinate (pixel-to-complex-plane coordinate mapping)",
+  "preconditionSourceLines": {
+    "imageWidthPositive": 76,
+    "imageHeightPositive": 80,
+    "maxStepPositive": 84,
+    "anchorBlackAndWhite0_0": 35,
+    "anchorBlackAndWhite400_300": 38,
+    "anchorColored0_0": 44
+  },
+  "command": "mvn -B test -Dtest=MandelbrotTest",
+  "junitSummary": {
+    "testsRun": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "fixtures": [
+    {
+      "x": 0,
+      "y": 0,
+      "useDistanceColorCoding": false,
+      "expectedRGB": -1,
+      "actualRGB": -1,
+      "passed": true
+    },
+    {
+      "x": 400,
+      "y": 300,
+      "useDistanceColorCoding": false,
+      "expectedRGB": -16777216,
+      "actualRGB": -16777216,
+      "passed": true
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "useDistanceColorCoding": false,
+      "expectedRGB": -1,
+      "actualRGB": -1,
+      "passed": true
+    },
+    {
+      "x": 401,
+      "y": 300,
+      "useDistanceColorCoding": false,
+      "expectedRGB": -16777216,
+      "actualRGB": -16777216,
+      "passed": true
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "useDistanceColorCoding": true,
+      "expectedRGB": -65536,
+      "actualRGB": -65536,
+      "passed": true
+    },
+    {
+      "x": 400,
+      "y": 300,
+      "useDistanceColorCoding": true,
+      "expectedRGB": -16777216,
+      "actualRGB": -16777216,
+      "passed": true
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "useDistanceColorCoding": true,
+      "expectedRGB": -65536,
+      "actualRGB": -65536,
+      "passed": true
+    },
+    {
+      "x": 401,
+      "y": 300,
+      "useDistanceColorCoding": true,
+      "expectedRGB": -16777216,
+      "actualRGB": -16777216,
+      "passed": true
+    }
+  ],
+  "toolVersions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17",
+    "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)"
+  }
+}
