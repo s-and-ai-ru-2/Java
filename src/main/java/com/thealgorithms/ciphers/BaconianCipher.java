@@ -34,6 +34,8 @@ public class BaconianCipher {
     /**
      * Encrypts the given plaintext using the Baconian cipher.
      *
+     * <p>Empty input, or input containing no letters, produces an empty ciphertext.
+     *
      * @param plaintext The plaintext message to encrypt.
      * @return The ciphertext as a binary (A/B) sequence.
      */

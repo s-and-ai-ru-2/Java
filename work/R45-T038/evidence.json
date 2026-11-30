@@ -1,0 +1,30 @@
+{
+  "command": "mvn test",
+  "java": "openjdk version \"21.0.13.1\" 2026-11-17",
+  "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)",
+  "python": "Python 3.9.6",
+  "test_summary": {
+    "tests": 10267,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "fixtures": [
+    {
+      "input": "",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "input": " 123 !",
+      "expected": "",
+      "actual": ""
+    },
+    {
+      "input": "MEET AT DAWN",
+      "expected": "ABBAAAABAAAABAABAABBAAAAABAABBAAABBAAAAABABBAABBAB",
+      "actual": "ABBAAAABAAAABAABAABBAAAAABAABBAAABBAAAAABABBAABBAB"
+    }
+  ],
+  "source_behavior": "BaconianCipher.java:44 strips nonletters; lines 46-50 encode each remaining letter and return the ciphertext, so empty normalized input returns an empty string."
+}

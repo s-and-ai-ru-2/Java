@@ -21,6 +21,17 @@ class BaconianCipherTest {
     }
 
     @Test
+    void emptyEncryptionReturnsEmptyCiphertextAndNextCallStillWorks() {
+        // Source behavior: BaconianCipher.java line 44 removes nonletters;
+        // lines 46-50 encode letters and return the builder, including when the loop is empty.
+        assertEquals("", baconianCipher.encrypt(""));
+        assertEquals("", baconianCipher.encrypt(" 123 !"));
+
+        // The empty-result case leaves no shared state that could break the next call.
+        assertEquals("ABBAAAABAAAABAABAABBAAAAABAABBAAABBAAAAABABBAABBAB", baconianCipher.encrypt("MEET AT DAWN"));
+    }
+
+    @Test
     void baconianCipherDecryptTest() {
         // given
         String ciphertext = "ABBAAAABAAAABAABAABBAAAAABAABBAAABBAAAAABABBAABBAB";
