@@ -38,13 +38,19 @@ public class BaconianCipher {
      * @return The ciphertext as a binary (A/B) sequence.
      */
     public String encrypt(String plaintext) {
-        StringBuilder ciphertext = new StringBuilder();
-        plaintext = plaintext.toUpperCase().replaceAll("[^A-Z]", ""); // Remove non-letter characters
-
-        for (char letter : plaintext.toCharArray()) {
-            ciphertext.append(BACONIAN_MAP.get(letter));
+        if (plaintext == null) {
+            throw new IllegalArgumentException("Plaintext cannot be null");
         }
-
+        StringBuilder ciphertext = new StringBuilder();
+        // Convert to uppercase and keep only letters A-Z
+        String cleaned = plaintext.toUpperCase().replaceAll("[^A-Z]", "");
+        for (char letter : cleaned.toCharArray()) {
+            String code = BACONIAN_MAP.get(letter);
+            if (code == null) {
+                throw new IllegalArgumentException("Invalid character for Baconian cipher: " + letter);
+            }
+            ciphertext.append(code);
+        }
         return ciphertext.toString();
     }
 

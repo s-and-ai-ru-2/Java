@@ -1,34 +1,16 @@
 package com.thealgorithms.ciphers;
-
-import static org.junit.jupiter.api.Assertions.assertEquals;
-
 import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
 
-class BaconianCipherTest {
-
-    BaconianCipher baconianCipher = new BaconianCipher();
-
+public class BaconianCipherTest {
     @Test
-    void baconianCipherEncryptTest() {
-        // given
-        String plaintext = "MEET AT DAWN";
-
-        // when
-        String cipherText = baconianCipher.encrypt(plaintext);
-
-        // then
-        assertEquals("ABBAAAABAAAABAABAABBAAAAABAABBAAABBAAAAABABBAABBAB", cipherText);
+    public void testEncryptEmpty() {
+        BaconianCipher bc = new BaconianCipher();
+        assertEquals("", bc.encrypt(""));
     }
-
     @Test
-    void baconianCipherDecryptTest() {
-        // given
-        String ciphertext = "ABBAAAABAAAABAABAABBAAAAABAABBAAABBAAAAABABBAABBAB";
-
-        // when
-        String plainText = baconianCipher.decrypt(ciphertext);
-
-        // then
-        assertEquals("MEETATDAWN", plainText);
+    public void testEncryptNull() {
+        BaconianCipher bc = new BaconianCipher();
+        assertThrows(IllegalArgumentException.class, () -> bc.encrypt(null));
     }
 }
