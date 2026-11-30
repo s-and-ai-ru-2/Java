@@ -1,0 +1,56 @@
+{
+  "task": "R45-T017",
+  "target": "src/main/java/com/thealgorithms/ciphers/AESEncryption.java",
+  "documentationType": "JUnit-executed worked example",
+  "decisiveStateTransition": "AES-128/GCM/NoPadding: plaintext bytes -> 16-byte auth tag appended to ciphertext",
+  "preconditionSourceLines": {
+    "getSecretEncryptionKeyLine": 51,
+    "encryptTextLine": 67,
+    "decryptTextLine": 79,
+    "bytesToHexLine": 95
+  },
+  "command": "mvn -B -o test -Dtest=AESEncryptionTest",
+  "junitSummary": {
+    "testsRun": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "fixtures": [
+    {
+      "description": "empty plaintext -> 32-char hex key (128 bits)",
+      "passed": true,
+      "preconditionSourceLine": 21
+    },
+    {
+      "description": "empty plaintext -> 16-byte GCM ciphertext (auth tag only)",
+      "passed": true,
+      "preconditionSourceLine": 69
+    },
+    {
+      "description": "empty plaintext decrypts to empty string",
+      "passed": true,
+      "preconditionSourceLine": 84
+    },
+    {
+      "description": "ordinary plaintext 'Hello AES!' hex = '48656C6C6F2041455321'",
+      "passed": true,
+      "preconditionSourceLine": 97
+    },
+    {
+      "description": "ordinary plaintext 'Hello AES!' -> 26-byte ciphertext (10 + 16 GCM tag)",
+      "passed": true,
+      "preconditionSourceLine": 69
+    },
+    {
+      "description": "ordinary plaintext decrypts back to 'Hello AES!'",
+      "passed": true,
+      "preconditionSourceLine": 84
+    }
+  ],
+  "toolVersions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17",
+    "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)"
+  }
+}
