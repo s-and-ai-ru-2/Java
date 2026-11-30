@@ -1,0 +1,66 @@
+{
+  "task": "R45-T020",
+  "target": "src/main/java/com/thealgorithms/ciphers/Autokey.java",
+  "protectedCondition": "Autokey.java:28 - modular reduction `% 26` in encrypt; mutant `% 25` fails testR45T020MutantDetection",
+  "preconditionSourceLines": {
+    "encryptMethodSignature": 15,
+    "sanitizePlaintext": 16,
+    "extendedKeyBuild": 20,
+    "encryptionFormula": 28
+  },
+  "command": "mvn -B -o test -Dtest=AutokeyCipherTest",
+  "junitSummary": {
+    "testsRun": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "fixtures": [
+    {
+      "plaintext": "A",
+      "keyword": "A",
+      "expected": "A",
+      "calculation": "(0+0)%26+'A'='A'",
+      "preconditionSourceLine": 28,
+      "passed": true
+    },
+    {
+      "plaintext": "Z",
+      "keyword": "A",
+      "expected": "Z",
+      "calculation": "(25+0)%26+'A'='Z'",
+      "preconditionSourceLine": 28,
+      "passed": true
+    },
+    {
+      "plaintext": "HI",
+      "keyword": "B",
+      "expected": "IP",
+      "calculation": "H(7)+B(1)=8->I; I(8)+H(7)=15->P",
+      "preconditionSourceLine": 28,
+      "passed": true
+    },
+    {
+      "plaintext": "Z",
+      "keyword": "Z",
+      "expected": "Y",
+      "calculation": "(25+25)%26=24->'Y'; mutant(%25) gives 'A'",
+      "preconditionSourceLine": 28,
+      "passed": true,
+      "mutantDetected": "% 25 instead of % 26 would yield 'A' != 'Y'"
+    },
+    {
+      "plaintext": "MEET AT DAWN",
+      "keyword": "QUEEN",
+      "expected": "CYIXNFHEPN",
+      "calculation": "existing regression fixture",
+      "preconditionSourceLine": 28,
+      "passed": true
+    }
+  ],
+  "toolVersions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17",
+    "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)"
+  }
+}
