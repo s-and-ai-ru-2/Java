@@ -1,0 +1,52 @@
+{
+  "task": "R45-T030",
+  "target_file": "src/main/java/com/thealgorithms/datastructures/queues/GenericArrayListQueue.java",
+  "test_file": "src/test/java/com/thealgorithms/datastructures/queues/GenericArrayListQueueTest.java",
+  "maven_command": "mvn test -Dtest=GenericArrayListQueueTest -Dmaven.repo.local=/Users/monarchmac/.gemini/users/user1/.m2/repository -o -DforkCount=0",
+  "surefire_counts": {
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "source_verification": {
+    "source_file": "src/main/java/com/thealgorithms/datastructures/queues/GenericArrayListQueue.java",
+    "method_line": 29,
+    "return_line": 30,
+    "original_return": "return elementList.isEmpty();",
+    "clean_without_mutation": true
+  },
+  "fixture_and_invariants": {
+    "fixture_operations": "Enqueue A, B, C -> poll twice -> add D -> drain",
+    "expected_removal_order": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "actual_removal_order": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "empty_state_verified": true,
+    "separate_instance_isolation_verified": true
+  },
+  "mutant_check": {
+    "mutant_line": 30,
+    "original_code": "return elementList.isEmpty();",
+    "mutated_code": "return !elementList.isEmpty();",
+    "reduced_distinguishing_input": "new GenericArrayListQueue<String>() (empty queue)",
+    "expected_on_original": true,
+    "actual_on_mutant": false,
+    "named_test": "testR45T030IsEmptyFixtureAndInstanceIsolation",
+    "mutant_killed": true,
+    "failure_message": "New queue1 should report isEmpty() == true ==> expected: <true> but was: <false>"
+  },
+  "tool_versions": {
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17\nOpenJDK Runtime Environment Homebrew (build 21.0.13.1)\nOpenJDK 64-Bit Server VM Homebrew (build 21.0.13.1, mixed mode, sharing)",
+    "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)",
+    "python": "Python 3.9.6"
+  }
+}
