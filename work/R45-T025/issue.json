@@ -1,0 +1,28 @@
+{
+  "issue": {
+    "id": 6668400176,
+    "url": "https://github.com/s-and-ai-ru-2/Java/issues/50",
+    "title": "Kaashvi Saini (2601010424) — R45-T025: Make verification repeatable for minKey (PrimMST.java) [src/main/java/com/thealgorithms/datastructures/graphs/PrimMST.java]",
+    "issue_number": 50,
+    "body": "<!-- sai-task-v1:R45-T025 -->\n\n## Student: Kaashvi Saini (2601010424)\n\n**Task:** R45-T025 · 5 of 5\n**Repository:** https://github.com/s-and-ai-ru-2/Java\n**Assigned working branch:** `student/2601010424`\n\n## Goal\n\nWork on src/main/java/com/thealgorithms/datastructures/graphs/PrimMST.java. Control the external state used while testing `minKey`. For a pure function, verify repeated calls and input isolation; for time, randomness, network or UI code, inject or mock the relevant dependency. Fixture: Use the smallest valid input and one ordinary input for `minKey` from src/main/java/com/thealgorithms/datastructures/graphs/PrimMST.java. Write the literal inputs and independently calculated expected outputs in the tests before editing the implementation. The check must name the source line establishing each precondition.\n\n## Steps\n\n1. Read src/main/java/com/thealgorithms/datastructures/graphs/PrimMST.java, especially `minKey` near line 14. Record its public inputs, result, mutation behavior and any external dependencies before changing it.\n2. Identify every observable dependency used by this item; explicitly state when none exists.\n3. Run the same fixture twice in fresh isolated state and once after another valid input; assert that earlier runs cannot alter the later result.\n4. Implement work/R45-T025/check.py as a focused runner that executes the new checks and propagates failures. Native check to incorporate: mvn test (JDK 21 as specified in pom.xml); use JUnit in the corresponding src/test/java package. Record the actual command and nonzero test count.\n5. Create the checks specified below and run `python3 work/R45-T025/check.py`. Save inputs, expected versus actual results and tool versions in work/R45-T025/; a check must exit non-zero when an assertion fails.\n6. Commit the repository change on branch R45-T025; prepare a PR to the organisation fork explaining the result and linking the checks. Keep each task independently reviewable. Remove work/R45-T025/ from a later upstream branch.\n\n## Done when\n\n☐ The checked behavior is tied to `minKey` in src/main/java/com/thealgorithms/datastructures/graphs/PrimMST.java; every assertion has an explicit expected value.\n☐ Use the smallest valid input and one ordinary input for `minKey` from src/main/java/com/thealgorithms/datastructures/graphs/PrimMST.java. Write the literal inputs and independently calculated expected outputs in the tests before editing the implementation. The check must name the source line establishing each precondition.\n☐ Existing supported behavior and the public interface are preserved unless a failing regression demonstrates and documents a defect.\n☐ The focused test works without live network access, a real user account or GUI interaction.\n☐ Any introduced dependency parameter has a default preserving current callers.\n\n<details>\n<summary>Additional task guidance</summary>\n\n\nAdditional curated task guidance\n\nItem:\nsrc/main/java/com/thealgorithms/datastructures/graphs/PrimMST.java\n\nTask type:\nDeterministic execution\n\nCode change (goes into the PR):\nsrc/main/java/com/thealgorithms/datastructures/graphs/PrimMST.java: make the smallest dependency seam needed for deterministic checks, or add repeatability/input-isolation regression tests if it is already pure.\n\nAutomated check:\npython3 work/R45-T025/check.py\n\nPrerequisites:\nJDK 21, Maven and Python 3.\n\nUpstream PR rules:\nFollow the Java style and Maven checks. The project does not accept standalone LeetCode problem additions; a new feature requires an upstream issue first. Submit coursework to the organisation fork first; keep work/ evidence out of any later upstream PR. Upstream acceptance is not a grading requirement. Policy: https://github.com/TheAlgorithms/Java/blob/6edd2d878947c7fb08a6f3286b316eca09fe9200/CONTRIBUTING.md\n\nSource (pinned):\nhttps://github.com/TheAlgorithms/Java/blob/6edd2d878947c7fb08a6f3286b316eca09fe9200/src/main/java/com/thealgorithms/datastructures/graphs/PrimMST.java#L14\n\nChange:\nReplaces the shared task template with an item-specific contribution brief.\n\nPR destination:\nUpstream candidate after review\n\n\n</details>\n\n## Submission checklist\n\n- [ ] Complete this task and its checks.\n- [ ] Add the required evidence and link your pull request here.\n- [ ] Select this **S-AI-Projects fork** as the PR base repository.\n- [ ] Request instructor review.\n\nKeep this PR focused on this task. Do not submit assignment PRs to the upstream repository.",
+    "state": "open",
+    "user": {
+      "login": "jashanpreetsingh-newton",
+      "name": "jashanpreetsingh-newton",
+      "email": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/296424938?v=4",
+      "id": 296424938
+    },
+    "assignees": null,
+    "labels": null,
+    "milestone": null,
+    "state_reason": null,
+    "comments": 0,
+    "created_at": "2026-11-28T16:40:29Z",
+    "updated_at": "2026-11-28T16:40:29Z",
+    "closed_at": null,
+    "display_url": "https://github.com/s-and-ai-ru-2/Java/issues/50",
+    "display_title": "Kaashvi Saini (2601010424) — R45-T025: Make verification repeatable for minKey (PrimMST.java) [src/main/java/com/thealgorithms/datastructures/graphs/PrimMST.java]"
+  },
+  "comments": []
+}

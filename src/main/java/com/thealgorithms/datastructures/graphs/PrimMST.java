@@ -9,8 +9,13 @@ public class PrimMST {
     // Number of vertices in the graph
     private static final int V = 5;
 
-    // A utility function to find the vertex with the minimum key
-    // value, from the set of vertices not yet included in the MST
+    /**
+     * Finds the first unselected minimum among the fixed five vertices.
+     * Both arrays need at least five entries; membership entries must be nonnull.
+     * Returns -1 if no unselected key is below Integer.MAX_VALUE.
+     * Reads only its arguments and the immutable vertex count, and modifies neither
+     * array. There are no time, randomness, network, GUI, or account dependencies.
+     */
     int minKey(int[] key, Boolean[] mstSet) {
         int min = Integer.MAX_VALUE;
         int minIndex = -1;
