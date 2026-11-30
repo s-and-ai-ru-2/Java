@@ -1,0 +1,13 @@
+.................F
+======================================================================
+FAIL: test_valid_fixture_passes (test_pipeline.TestFixture.test_valid_fixture_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/tmp.qTjeEfq2N5/test_pipeline.py", line 28, in test_valid_fixture_passes
+    self.assertEqual(len(fx["records"]), EXPECTED["fixture_record_count"])
+AssertionError: 6 != 7
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.004s
+
+FAILED (failures=1)

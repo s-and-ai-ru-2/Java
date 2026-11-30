@@ -1,0 +1,4 @@
+R42-T031 evidence (SYNTHETIC fixture; pipeline verification only)
+tests run: 18, real run exit code: 0 (expected 0)
+deliberately-changed expectation exit code: 1 (expected non-zero)
+expected vs actual: see expected_results.json, test_output.txt, actual_pipeline_output.txt, mutation_output.txt
