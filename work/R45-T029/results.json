@@ -1,0 +1,173 @@
+{
+  "task": "R45-T029",
+  "target_file": "src/main/java/com/thealgorithms/divideandconquer/StrassenMatrixMultiplication.java",
+  "test_file": "src/test/java/com/thealgorithms/divideandconquer/StrassenMatrixMultiplicationTest.java",
+  "maven_command": "mvn test -Dtest=StrassenMatrixMultiplicationTest -Dmaven.repo.local=/Users/monarchmac/.gemini/users/user1/.m2/repository -o -DforkCount=0",
+  "surefire_counts": {
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "complexity_statement": {
+    "input_size_variable": "n (side length of n x n power-of-2 square matrices)",
+    "theoretical_worst_case": "Theta(n^log2(7)) ~= O(n^2.8074) time from T(n) = 7*T(n/2) + Theta(n^2); O(n^2) auxiliary space",
+    "observed_scaling_note": "Measured in-process after JVM warmup across n in {16, 32, 64} (5 seeded repetitions each); base 1x1 multiplications scale exactly 7x per doubling (2401 -> 16807 -> 117649), while wall-clock median/range reflects JVM allocation and GC overhead on small sizes."
+  },
+  "fixtures": [
+    {
+      "name": "1x1",
+      "expected": "[[42]]",
+      "actual": "[[42]]",
+      "passed": true
+    },
+    {
+      "name": "zero_containing_2x2",
+      "expected": "[[0, 10], [12, 0]]",
+      "actual": "[[0, 10], [12, 0]]",
+      "passed": true
+    },
+    {
+      "name": "all_zeros_2x2",
+      "expected": "[[0, 0], [0, 0]]",
+      "actual": "[[0, 0], [0, 0]]",
+      "passed": true
+    }
+  ],
+  "scaling": [
+    {
+      "n": 16,
+      "repetitions": 5,
+      "median_ns": 791041,
+      "min_ns": 780167,
+      "max_ns": 941958,
+      "range_ns": 161791,
+      "base_1x1_scalar_multiplications": 2401,
+      "total_multiply_calls": 2801,
+      "all_correct": true,
+      "runs": [
+        {
+          "rep": 0,
+          "seed": 2601011981,
+          "elapsed_ns": 941958,
+          "correct": true
+        },
+        {
+          "rep": 1,
+          "seed": 2601011982,
+          "elapsed_ns": 790959,
+          "correct": true
+        },
+        {
+          "rep": 2,
+          "seed": 2601011983,
+          "elapsed_ns": 780167,
+          "correct": true
+        },
+        {
+          "rep": 3,
+          "seed": 2601011984,
+          "elapsed_ns": 791041,
+          "correct": true
+        },
+        {
+          "rep": 4,
+          "seed": 2601011985,
+          "elapsed_ns": 795375,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "repetitions": 5,
+      "median_ns": 5589792,
+      "min_ns": 5368042,
+      "max_ns": 5701666,
+      "range_ns": 333624,
+      "base_1x1_scalar_multiplications": 16807,
+      "total_multiply_calls": 19608,
+      "all_correct": true,
+      "runs": [
+        {
+          "rep": 0,
+          "seed": 2601013581,
+          "elapsed_ns": 5426459,
+          "correct": true
+        },
+        {
+          "rep": 1,
+          "seed": 2601013582,
+          "elapsed_ns": 5368042,
+          "correct": true
+        },
+        {
+          "rep": 2,
+          "seed": 2601013583,
+          "elapsed_ns": 5589792,
+          "correct": true
+        },
+        {
+          "rep": 3,
+          "seed": 2601013584,
+          "elapsed_ns": 5701666,
+          "correct": true
+        },
+        {
+          "rep": 4,
+          "seed": 2601013585,
+          "elapsed_ns": 5642500,
+          "correct": true
+        }
+      ]
+    },
+    {
+      "n": 64,
+      "repetitions": 5,
+      "median_ns": 37979000,
+      "min_ns": 37173083,
+      "max_ns": 39219042,
+      "range_ns": 2045959,
+      "base_1x1_scalar_multiplications": 117649,
+      "total_multiply_calls": 137257,
+      "all_correct": true,
+      "runs": [
+        {
+          "rep": 0,
+          "seed": 2601016781,
+          "elapsed_ns": 39219042,
+          "correct": true
+        },
+        {
+          "rep": 1,
+          "seed": 2601016782,
+          "elapsed_ns": 37972250,
+          "correct": true
+        },
+        {
+          "rep": 2,
+          "seed": 2601016783,
+          "elapsed_ns": 37979000,
+          "correct": true
+        },
+        {
+          "rep": 3,
+          "seed": 2601016784,
+          "elapsed_ns": 37173083,
+          "correct": true
+        },
+        {
+          "rep": 4,
+          "seed": 2601016785,
+          "elapsed_ns": 39053167,
+          "correct": true
+        }
+      ]
+    }
+  ],
+  "tool_versions": {
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17\nOpenJDK Runtime Environment Homebrew (build 21.0.13.1)\nOpenJDK 64-Bit Server VM Homebrew (build 21.0.13.1, mixed mode, sharing)",
+    "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)",
+    "python": "Python 3.9.6"
+  }
+}
