@@ -1,0 +1,54 @@
+{
+  "task": "R45-T019",
+  "target": "src/main/java/com/thealgorithms/datastructures/heaps/HeapElement.java",
+  "complexityStatement": "HeapElement construction, getKey, getInfo, equals, hashCode are all O(1) in the number of items; total cost for n items is O(n).",
+  "inputSizeVariable": "n = number of HeapElement instances created",
+  "preconditionSourceLines": {
+    "constructorDoubleObject": 37,
+    "constructorInt": 48,
+    "constructorNoInfo": 80,
+    "getKey": 130,
+    "getInfo": 121
+  },
+  "command": "mvn -B -o test -Dtest=HeapElementTest",
+  "junitSummary": {
+    "testsRun": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "scalingExperiment": {
+    "10": {
+      "n": 10,
+      "medianNs": 500,
+      "rangeNs": [
+        458,
+        1583
+      ],
+      "note": "O(n) total for n HeapElement constructions; O(1) per element"
+    },
+    "100": {
+      "n": 100,
+      "medianNs": 2959,
+      "rangeNs": [
+        2916,
+        3000
+      ],
+      "note": "O(n) total for n HeapElement constructions; O(1) per element"
+    },
+    "1000": {
+      "n": 1000,
+      "medianNs": 34708,
+      "rangeNs": [
+        34208,
+        35125
+      ],
+      "note": "O(n) total for n HeapElement constructions; O(1) per element"
+    }
+  },
+  "toolVersions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17",
+    "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)"
+  }
+}

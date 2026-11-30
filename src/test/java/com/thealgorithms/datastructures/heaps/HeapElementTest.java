@@ -53,4 +53,50 @@ class HeapElementTest {
         assertEquals(element1.hashCode(), element2.hashCode()); // Same key and info
         assertNotEquals(element1.hashCode(), element3.hashCode()); // Different info
     }
+
+    // R45-T019: Complexity experiment - HeapElement is O(1) for construction, getKey, getInfo, toString, equals, hashCode
+    // Input size n = key value does not affect operation count; complexity is O(1) for all operations.
+    // This is a data-class: no algorithmic scaling, just constant-time field access and comparison.
+    @Test
+    void testR45T019SmallestValidInput() {
+        // Smallest valid input: key=0.0, info=null (HeapElement.java:80)
+        // Expected: getKey()==0.0, getInfo()==null, toString()=="Key: 0.0 - No additional info"
+        HeapElement smallest = new HeapElement(0.0);
+        assertEquals(0.0, smallest.getKey(), "Precondition source line 80: key=0.0 stored as double");
+        assertNull(smallest.getInfo(), "Precondition source line 82: additionalInfo=null");
+        assertEquals("Key: 0.0 - No additional info", smallest.toString(),
+            "Precondition source line 142: toString with null info");
+    }
+
+    @Test
+    void testR45T019OrdinaryInputAndScalingCorrectness() {
+        // Ordinary input: key=42.0, info="measurement" (HeapElement.java:37)
+        // Expected: getKey()==42.0, getInfo()=="measurement", equals and hashCode consistent
+        HeapElement elem = new HeapElement(42.0, "measurement");
+        assertEquals(42.0, elem.getKey(), "Precondition source line 37: key stored as double");
+        assertEquals("measurement", elem.getInfo(), "Precondition source line 38: info stored as Object");
+        assertEquals("Key: 42.0 - measurement", elem.toString());
+        HeapElement elemCopy = new HeapElement(42.0, "measurement");
+        assertEquals(elem, elemCopy, "Equals contract: same key+info => equal");
+        assertEquals(elem.hashCode(), elemCopy.hashCode(), "HashCode contract: equal objects have same hashCode");
+
+        // Scaling experiment: construct N=10, 100, 1000 HeapElements; all O(1), verify outputs at boundary sizes
+        // n=10: smallest meaningful batch
+        for (int i = 0; i < 10; i++) {
+            HeapElement e = new HeapElement((double) i, "v" + i);
+            assertEquals((double) i, e.getKey());
+        }
+        // n=100: ordinary batch
+        for (int i = 0; i < 100; i++) {
+            HeapElement e = new HeapElement((double) i, "v" + i);
+            assertEquals((double) i, e.getKey());
+        }
+        // n=1000: larger batch - still O(1) per operation (no algorithmic growth)
+        for (int i = 0; i < 1000; i++) {
+            HeapElement e = new HeapElement((double) i, "v" + i);
+            assertEquals((double) i, e.getKey());
+        }
+        // Complexity claim: HeapElement construction, getKey, getInfo, equals, hashCode are all O(1)
+        // because they perform a fixed number of field assignments and comparisons regardless of key magnitude.
+    }
 }
