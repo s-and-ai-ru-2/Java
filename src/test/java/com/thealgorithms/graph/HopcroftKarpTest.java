@@ -130,4 +130,47 @@ class HopcroftKarpTest {
         HopcroftKarp hk = new HopcroftKarp(4, 4, g);
         assertEquals(4, hk.maxMatching()); // perfect matching exists
     }
+    @Test
+    @DisplayName("Zero-sized graph has no matches")
+    void zeroSizedGraph() {
+        HopcroftKarp hk = new HopcroftKarp(0, 0, new ArrayList<>());
+
+        assertEquals(0, hk.maxMatching());
+        assertEquals(0, hk.getLeftMatches().length);
+        assertEquals(0, hk.getRightMatches().length);
+    }
+
+    @Test
+    @DisplayName("Repeated edges do not create duplicate matches")
+    void repeatedEdges() {
+        List<List<Integer>> graph = adj(1);
+        graph.get(0).add(0);
+        graph.get(0).add(0);
+
+        HopcroftKarp hk = new HopcroftKarp(1, 1, graph);
+
+        assertEquals(1, hk.maxMatching());
+        assertEquals(0, hk.getLeftMatches()[0]);
+        assertEquals(0, hk.getRightMatches()[0]);
+    }
+
+
+    @Test
+    @DisplayName("Match getters return defensive copies")
+    void matchGettersReturnDefensiveCopies() {
+        List<List<Integer>> graph = adj(1);
+        graph.get(0).add(0);
+
+        HopcroftKarp hk = new HopcroftKarp(1, 1, graph);
+        assertEquals(1, hk.maxMatching());
+
+        int[] leftMatches = hk.getLeftMatches();
+        int[] rightMatches = hk.getRightMatches();
+
+        leftMatches[0] = -1;
+        rightMatches[0] = -1;
+
+        assertEquals(0, hk.getLeftMatches()[0]);
+        assertEquals(0, hk.getRightMatches()[0]);
+    }
 }

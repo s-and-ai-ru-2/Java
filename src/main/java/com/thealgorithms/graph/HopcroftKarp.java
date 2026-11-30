@@ -11,6 +11,9 @@ import java.util.Queue;
  * Left part: vertices [0,nLeft-1], Right part: [0,nRight-1].
  * Adjacency list: for each left vertex u, list right vertices v it connects to.
  *
+ * Output: maxMatching() returns the maximum number of matched pairs.
+ * getLeftMatches() and getRightMatches() return copies of the matching arrays.
+ * Unmatched vertices are represented by -1.
  * Time complexity: O(E * sqrt(V)).
  *
  * @see <a href="https://en.wikipedia.org/wiki/Hopcroft%E2%80%93Karp_algorithm">

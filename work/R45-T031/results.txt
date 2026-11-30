@@ -1,0 +1,1882 @@
+$ mvn test
+[INFO] Scanning for projects...
+[INFO] Loaded 24689 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO]
+[INFO] -----------------------< com.thealgorithms:Java >-----------------------
+[INFO] Building Java 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- jacoco:0.8.16:prepare-agent (default) @ Java ---
+[INFO] argLine set to -javaagent:/Users/gaganjaiswal/.m2/repository/org/jacoco/org.jacoco.agent/0.8.16/org.jacoco.agent-0.8.16-runtime.jar=destfile=/Users/gaganjaiswal/Documents/Java/target/jacoco.exec
+[INFO]
+[INFO] --- resources:3.5.0:resources (default-resources) @ Java ---
+[INFO] skip non existing resourceDirectory /Users/gaganjaiswal/Documents/Java/src/main/resources
+[INFO]
+[INFO] --- compiler:3.16.0:compile (default-compile) @ Java ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 852 source files with javac [debug release 21] to target/classes
+[INFO]
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ Java ---
+[INFO] skip non existing resourceDirectory /Users/gaganjaiswal/Documents/Java/src/test/resources
+[INFO]
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ Java ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 801 source files with javac [debug release 21] to target/test-classes
+[INFO]
+[INFO] --- surefire:3.6.1:test (default-test) @ Java ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.thealgorithms.misc.ShuffleArrayTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 s -- in com.thealgorithms.misc.ShuffleArrayTest
+[INFO] Running com.thealgorithms.misc.MapReduceTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 s -- in com.thealgorithms.misc.MapReduceTest
+[INFO] Running com.thealgorithms.misc.TwoSumProblemTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.misc.TwoSumProblemTest
+[INFO] Running com.thealgorithms.misc.RangeInSortedArrayTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.thealgorithms.misc.RangeInSortedArrayTest
+[INFO] Running com.thealgorithms.misc.ThreeSumProblemTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.thealgorithms.misc.ThreeSumProblemTest
+[INFO] Running com.thealgorithms.misc.SparsityTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.thealgorithms.misc.SparsityTest
+[INFO] Running com.thealgorithms.misc.ColorContrastRatioTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.thealgorithms.misc.ColorContrastRatioTest
+[INFO] Running com.thealgorithms.misc.MoveZeroesTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.misc.MoveZeroesTest
+[INFO] Running com.thealgorithms.misc.MedianOfRunningArrayTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.thealgorithms.misc.MedianOfRunningArrayTest
+[INFO] Running com.thealgorithms.searches.OrderAgnosticBinarySearchTest
+2
+4
+0
+4
+0
+-1
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.thealgorithms.searches.OrderAgnosticBinarySearchTest
+[INFO] Running com.thealgorithms.searches.LinearSearchThreadTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.searches.LinearSearchThreadTest
+[INFO] Running com.thealgorithms.searches.MonteCarloTreeSearchTest
+N.	Score		Visits
+01	0		1
+02	0		1
+03	3420		423
+04	10		3
+05	140		20
+06	28270		3431
+07	4950870		593841
+08	450280		54241
+09	2180		272
+10	30		5
+
+The optimal node is: 07
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.514 s -- in com.thealgorithms.searches.MonteCarloTreeSearchTest
+[INFO] Running com.thealgorithms.searches.InterpolationSearchTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.searches.InterpolationSearchTest
+[INFO] Running com.thealgorithms.searches.TestSearchInARowAndColWiseSortedMatrix
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.searches.TestSearchInARowAndColWiseSortedMatrix
+[INFO] Running com.thealgorithms.searches.DepthFirstSearchTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.searches.DepthFirstSearchTest
+[INFO] Running com.thealgorithms.searches.QuickSelectTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.thealgorithms.searches.QuickSelectTest
+[INFO] Running com.thealgorithms.searches.RandomSearchTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.searches.RandomSearchTest
+[INFO] Running com.thealgorithms.searches.BoyerMooreTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.searches.BoyerMooreTest
+[INFO] Running com.thealgorithms.searches.UnionFindTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.searches.UnionFindTest
+[INFO] Running com.thealgorithms.searches.UpperBoundTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.searches.UpperBoundTest
+[INFO] Running com.thealgorithms.searches.SquareRootBinarySearchTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.searches.SquareRootBinarySearchTest
+[INFO] Running com.thealgorithms.searches.IterativeTernarySearchTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.searches.IterativeTernarySearchTest
+[INFO] Running com.thealgorithms.searches.LowerBoundTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.searches.LowerBoundTest
+[INFO] Running com.thealgorithms.searches.RowColumnWiseSorted2dArrayBinarySearchTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.thealgorithms.searches.RowColumnWiseSorted2dArrayBinarySearchTest
+[INFO] Running com.thealgorithms.searches.SaddlebackSearchTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.searches.SaddlebackSearchTest
+[INFO] Running com.thealgorithms.searches.RotatedBinarySearchTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.searches.RotatedBinarySearchTest
+[INFO] Running com.thealgorithms.searches.KMPSearchTest
+No pattern found
+-1
+Found pattern at index 4
+4
+Found pattern at index 4
+4
+Found pattern at index 10
+10
+Found pattern at index 0
+0
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.searches.KMPSearchTest
+[INFO] Running com.thealgorithms.searches.LinearSearchTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.searches.LinearSearchTest
+[INFO] Running com.thealgorithms.searches.IterativeBinarySearchTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.searches.IterativeBinarySearchTest
+[INFO] Running com.thealgorithms.searches.JumpSearchTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.thealgorithms.searches.JumpSearchTest
+[INFO] Running com.thealgorithms.searches.BinarySearchTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.searches.BinarySearchTest
+[INFO] Running com.thealgorithms.searches.BreadthFirstSearchTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.searches.BreadthFirstSearchTest
+[INFO] Running com.thealgorithms.searches.RabinKarpAlgorithmTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.thealgorithms.searches.RabinKarpAlgorithmTest
+[INFO] Running com.thealgorithms.searches.SearchInARowAndColWiseSortedMatrixTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.searches.SearchInARowAndColWiseSortedMatrixTest
+[INFO] Running com.thealgorithms.searches.FibonacciSearchTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.thealgorithms.searches.FibonacciSearchTest
+[INFO] Running com.thealgorithms.searches.TernarySearchTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.searches.TernarySearchTest
+[INFO] Running com.thealgorithms.searches.SentinelLinearSearchTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.searches.SentinelLinearSearchTest
+[INFO] Running com.thealgorithms.searches.BinarySearch2dArrayTest
+[-1, -1]
+[2, 1]
+[0, 1]
+[1, 1]
+[0, 1]
+[1, 2]
+[0, 2]
+[2, 2]
+[1, 3]
+[0, 0]
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.searches.BinarySearch2dArrayTest
+[INFO] Running com.thealgorithms.searches.RecursiveBinarySearchTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.searches.RecursiveBinarySearchTest
+[INFO] Running com.thealgorithms.searches.ExponentialSearchTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.searches.ExponentialSearchTest
+[INFO] Running com.thealgorithms.searches.HowManyTimesRotatedTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.searches.HowManyTimesRotatedTest
+[INFO] Running com.thealgorithms.searches.BM25InvertedIndexTest
+SearchResult{docId=1, relevanceScore=0.7204829933634097}
+SearchResult{docId=8, relevanceScore=0.6980651992743148}
+SearchResult{docId=5, relevanceScore=0.6669376016188129}
+SearchResult{docId=7, relevanceScore=0.4767777069423744}
+SearchResult{docId=6, relevanceScore=0.43942406722545285}
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.thealgorithms.searches.BM25InvertedIndexTest
+[INFO] Running com.thealgorithms.strings.StringCompressionTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.thealgorithms.strings.StringCompressionTest
+[INFO] Running com.thealgorithms.strings.ManacherTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.strings.ManacherTest
+[INFO] Running com.thealgorithms.strings.LowerTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.LowerTest
+[INFO] Running com.thealgorithms.strings.ReverseWordsInStringTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.ReverseWordsInStringTest
+[INFO] Running com.thealgorithms.strings.CharactersSameTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.thealgorithms.strings.CharactersSameTest
+[INFO] Running com.thealgorithms.strings.HammingDistanceTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.strings.HammingDistanceTest
+[INFO] Running com.thealgorithms.strings.AhoCorasickTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.strings.AhoCorasickTest
+[INFO] Running com.thealgorithms.strings.RotationTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.RotationTest
+[INFO] Running com.thealgorithms.strings.LetterCombinationsOfPhoneNumberTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.strings.LetterCombinationsOfPhoneNumberTest
+[INFO] Running com.thealgorithms.strings.PangramTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.strings.PangramTest
+[INFO] Running com.thealgorithms.strings.LongestNonRepetitiveSubstringTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.strings.LongestNonRepetitiveSubstringTest
+[INFO] Running com.thealgorithms.strings.TopKFrequentWordsTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.thealgorithms.strings.TopKFrequentWordsTest
+[INFO] Running com.thealgorithms.strings.RemoveStarsTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.strings.RemoveStarsTest
+[INFO] Running com.thealgorithms.strings.WordLadderTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.strings.WordLadderTest
+[INFO] Running com.thealgorithms.strings.KasaiAlgorithmTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.KasaiAlgorithmTest
+[INFO] Running com.thealgorithms.strings.RabinKarpTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.RabinKarpTest
+[INFO] Running com.thealgorithms.strings.StringMatchFiniteAutomataTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in com.thealgorithms.strings.StringMatchFiniteAutomataTest
+[INFO] Running com.thealgorithms.strings.UpperTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.strings.UpperTest
+[INFO] Running com.thealgorithms.strings.HorspoolSearchTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.strings.HorspoolSearchTest
+[INFO] Running com.thealgorithms.strings.ReverseStringTest
+[INFO] Tests run: 47, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.017 s -- in com.thealgorithms.strings.ReverseStringTest
+[INFO] Running com.thealgorithms.strings.CountWordsTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.strings.CountWordsTest
+[INFO] Running com.thealgorithms.strings.MyAtoiTest
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.thealgorithms.strings.MyAtoiTest
+[INFO] Running com.thealgorithms.strings.PermuteStringTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.strings.PermuteStringTest
+[INFO] Running com.thealgorithms.strings.LongestCommonSubstringTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 s -- in com.thealgorithms.strings.LongestCommonSubstringTest
+[INFO] Running com.thealgorithms.strings.KMPTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.strings.KMPTest
+[INFO] Running com.thealgorithms.strings.PalindromeTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.strings.PalindromeTest
+[INFO] Running com.thealgorithms.strings.SuffixArrayTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.SuffixArrayTest
+[INFO] Running com.thealgorithms.strings.zigZagPattern.ZigZagPatternTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.zigZagPattern.ZigZagPatternTest
+[INFO] Running Alphabetical.isAlphabetical()
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in Alphabetical.isAlphabetical()
+[INFO] Running com.thealgorithms.strings.CheckVowelsTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.strings.CheckVowelsTest
+[INFO] Running com.thealgorithms.strings.LongestRepeatedSubstringTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.strings.LongestRepeatedSubstringTest
+[INFO] Running com.thealgorithms.strings.TitleCaseTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.TitleCaseTest
+[INFO] Running com.thealgorithms.strings.IsomorphicTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.strings.IsomorphicTest
+[INFO] Running com.thealgorithms.strings.IsogramTest
+[INFO] Tests run: 71, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.thealgorithms.strings.IsogramTest
+[INFO] Running com.thealgorithms.strings.AlternativeStringArrangeTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.strings.AlternativeStringArrangeTest
+[INFO] Running com.thealgorithms.strings.MoveHashToEndTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.MoveHashToEndTest
+[INFO] Running com.thealgorithms.strings.LongestCommonPrefixTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.strings.LongestCommonPrefixTest
+[INFO] Running com.thealgorithms.strings.CountCharTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.strings.CountCharTest
+[INFO] Running com.thealgorithms.strings.BoothsAlgorithmTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.BoothsAlgorithmTest
+[INFO] Running com.thealgorithms.strings.RemoveDuplicateFromStringTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.RemoveDuplicateFromStringTest
+[INFO] Running com.thealgorithms.strings.LengthOfLastWordTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.strings.LengthOfLastWordTest
+[INFO] Running com.thealgorithms.strings.AnagramsTest
+[INFO] Tests run: 75, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.021 s -- in com.thealgorithms.strings.AnagramsTest
+[INFO] Running com.thealgorithms.strings.LyndonFactorizationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.LyndonFactorizationTest
+[INFO] Running com.thealgorithms.strings.ReturnSubsequenceTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.ReturnSubsequenceTest
+[INFO] Running com.thealgorithms.strings.ZAlgorithmTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.strings.ZAlgorithmTest
+[INFO] Running com.thealgorithms.bitmanipulation.SwapAdjacentBitsTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.bitmanipulation.SwapAdjacentBitsTest
+[INFO] Running com.thealgorithms.bitmanipulation.BinaryPalindromeCheckTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.bitmanipulation.BinaryPalindromeCheckTest
+[INFO] Running com.thealgorithms.bitmanipulation.ModuloPowerOfTwoTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.bitmanipulation.ModuloPowerOfTwoTest
+[INFO] Running CountBitsFlip Tests
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in CountBitsFlip Tests
+[INFO] Running com.thealgorithms.bitmanipulation.ClearLeftmostSetBitTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.bitmanipulation.ClearLeftmostSetBitTest
+[INFO] Running com.thealgorithms.bitmanipulation.HammingDistanceTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.bitmanipulation.HammingDistanceTest
+[INFO] Running com.thealgorithms.bitmanipulation.NumberAppearingOddTimesTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.bitmanipulation.NumberAppearingOddTimesTest
+[INFO] Running com.thealgorithms.bitmanipulation.BitwiseGCDTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.bitmanipulation.BitwiseGCDTest
+[INFO] Running com.thealgorithms.bitmanipulation.OneBitDifferenceTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.bitmanipulation.OneBitDifferenceTest
+[INFO] Running com.thealgorithms.bitmanipulation.FindNthBitTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.bitmanipulation.FindNthBitTest
+[INFO] Running com.thealgorithms.bitmanipulation.IndexOfRightMostSetBitTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.bitmanipulation.IndexOfRightMostSetBitTest
+[INFO] Running com.thealgorithms.bitmanipulation.SingleBitOperationsTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.bitmanipulation.SingleBitOperationsTest
+[INFO] Running com.thealgorithms.bitmanipulation.TwosComplementTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.bitmanipulation.TwosComplementTest
+[INFO] Running com.thealgorithms.bitmanipulation.IsEvenTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.bitmanipulation.IsEvenTest
+[INFO] Running com.thealgorithms.bitmanipulation.BitRotateTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.bitmanipulation.BitRotateTest
+[INFO] Running com.thealgorithms.bitmanipulation.FirstDifferentBitTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.bitmanipulation.FirstDifferentBitTest
+[INFO] Running com.thealgorithms.bitmanipulation.CountSetBitsTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.bitmanipulation.CountSetBitsTest
+[INFO] Running com.thealgorithms.bitmanipulation.CountLeadingZerosTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.bitmanipulation.CountLeadingZerosTest
+[INFO] Running com.thealgorithms.bitmanipulation.BitSwapTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.bitmanipulation.BitSwapTest
+[INFO] Running com.thealgorithms.bitmanipulation.Xs3ConversionTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.bitmanipulation.Xs3ConversionTest
+[INFO] Running com.thealgorithms.bitmanipulation.GrayCodeConversionTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.bitmanipulation.GrayCodeConversionTest
+[INFO] Running com.thealgorithms.bitmanipulation.SingleElementTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.bitmanipulation.SingleElementTest
+[INFO] Running com.thealgorithms.bitmanipulation.NumbersDifferentSignsTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.bitmanipulation.NumbersDifferentSignsTest
+[INFO] Running com.thealgorithms.bitmanipulation.BcdConversionTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.bitmanipulation.BcdConversionTest
+[INFO] Running com.thealgorithms.bitmanipulation.NextHigherSameBitCountTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.bitmanipulation.NextHigherSameBitCountTest
+[INFO] Running com.thealgorithms.bitmanipulation.LowestSetBitTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.bitmanipulation.LowestSetBitTest
+[INFO] Running com.thealgorithms.bitmanipulation.ParityCheckTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.bitmanipulation.ParityCheckTest
+[INFO] Running com.thealgorithms.bitmanipulation.OnesComplementTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.bitmanipulation.OnesComplementTest
+[INFO] Running com.thealgorithms.bitmanipulation.HigherLowerPowerOfTwoTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.bitmanipulation.HigherLowerPowerOfTwoTest
+[INFO] Running com.thealgorithms.bitmanipulation.IsPowerTwoTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.bitmanipulation.IsPowerTwoTest
+[INFO] Running com.thealgorithms.bitmanipulation.BooleanAlgebraGatesTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.bitmanipulation.BooleanAlgebraGatesTest
+[INFO] Running com.thealgorithms.bitmanipulation.HighestSetBitTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.bitmanipulation.HighestSetBitTest
+[INFO] Running com.thealgorithms.bitmanipulation.NonRepeatingNumberFinderTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in com.thealgorithms.bitmanipulation.NonRepeatingNumberFinderTest
+[INFO] Running com.thealgorithms.bitmanipulation.GenerateSubsetsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.bitmanipulation.GenerateSubsetsTest
+[INFO] Running com.thealgorithms.bitmanipulation.ReverseBitsTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.bitmanipulation.ReverseBitsTest
+[INFO] Running com.thealgorithms.stacks.InfixToPostfixTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.InfixToPostfixTest
+[INFO] Running com.thealgorithms.stacks.TrappingRainwaterTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.TrappingRainwaterTest
+[INFO] Running com.thealgorithms.stacks.DuplicateBracketsTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.stacks.DuplicateBracketsTest
+[INFO] Running com.thealgorithms.stacks.StockSpanProblemTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.StockSpanProblemTest
+[INFO] Running com.thealgorithms.stacks.InfixToPrefixTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.stacks.InfixToPrefixTest
+[INFO] Running com.thealgorithms.stacks.BalancedBracketsTest
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.stacks.BalancedBracketsTest
+[INFO] Running com.thealgorithms.stacks.SortStackTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.stacks.SortStackTest
+[INFO] Running com.thealgorithms.stacks.PrefixEvaluatorTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.PrefixEvaluatorTest
+[INFO] Running com.thealgorithms.stacks.PalindromeWithStackTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.PalindromeWithStackTest
+[INFO] Running com.thealgorithms.stacks.GreatestElementConstantTimeTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.GreatestElementConstantTimeTest
+[INFO] Running com.thealgorithms.stacks.PostfixEvaluatorTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.PostfixEvaluatorTest
+[INFO] Running com.thealgorithms.stacks.DecimalToAnyUsingStackTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.DecimalToAnyUsingStackTest
+[INFO] Running com.thealgorithms.stacks.ValidParenthesesTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.ValidParenthesesTest
+[INFO] Running com.thealgorithms.stacks.LargestRectangleTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.stacks.LargestRectangleTest
+[INFO] Running com.thealgorithms.stacks.StackPostfixNotationTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.thealgorithms.stacks.StackPostfixNotationTest
+[INFO] Running com.thealgorithms.stacks.NextSmallerElementTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.stacks.NextSmallerElementTest
+[INFO] Running com.thealgorithms.stacks.CelebrityFinderTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.CelebrityFinderTest
+[INFO] Running com.thealgorithms.stacks.NextGreaterElementTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.NextGreaterElementTest
+[INFO] Running com.thealgorithms.stacks.StackUsingTwoQueuesTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.StackUsingTwoQueuesTest
+[INFO] Running com.thealgorithms.stacks.MinStackUsingSingleStackTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.MinStackUsingSingleStackTest
+[INFO] Running com.thealgorithms.stacks.SmallestElementConstantTimeTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.stacks.SmallestElementConstantTimeTest
+[INFO] Running com.thealgorithms.stacks.PostfixToInfixTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.PostfixToInfixTest
+[INFO] Running com.thealgorithms.stacks.MinStackUsingTwoStacksTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.MinStackUsingTwoStacksTest
+[INFO] Running com.thealgorithms.stacks.PrefixToInfixTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.stacks.PrefixToInfixTest
+[INFO] Running com.thealgorithms.scheduling.SelfAdjustingSchedulingTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.scheduling.SelfAdjustingSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.JobSchedulingWithDeadlineTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.scheduling.JobSchedulingWithDeadlineTest
+[INFO] Running com.thealgorithms.scheduling.ProportionalFairSchedulingTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.scheduling.ProportionalFairSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.RandomSchedulingTest
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (/Users/gaganjaiswal/.m2/repository/net/bytebuddy/byte-buddy-agent/1.17.7/byte-buddy-agent-1.17.7.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.555 s -- in com.thealgorithms.scheduling.RandomSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.SRTFSchedulingTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.scheduling.SRTFSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.RRSchedulingTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.scheduling.RRSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.PreemptivePrioritySchedulingTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.scheduling.PreemptivePrioritySchedulingTest
+[INFO] Running com.thealgorithms.scheduling.SlackTimeSchedulingTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.scheduling.SlackTimeSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.EDFSchedulingTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.scheduling.EDFSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.FCFSSchedulingTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.scheduling.FCFSSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.FairShareSchedulingTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.scheduling.FairShareSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.MLFQSchedulerTest
+Process 1 finished at time 10
+Process 2 finished at time 15
+Process 3 finished at time 35
+Process 1 finished at time 10
+Process 2 finished at time 25
+Process 3 finished at time 50
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.scheduling.MLFQSchedulerTest
+[INFO] Running com.thealgorithms.scheduling.diskscheduling.CircularScanSchedulingTest
+Final CircularScan Position: 55
+CircularScan Moving Down: false
+Request Order: [39, 18, 160, 150, 90, 58, 55]
+Final CircularScan Position: 39
+CircularScan Moving Up: true
+Request Order: [55, 58, 90, 150, 160, 18, 39]
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.scheduling.diskscheduling.CircularScanSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.diskscheduling.SSFSchedulingTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.scheduling.diskscheduling.SSFSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.diskscheduling.ScanSchedulingTest
+Final Head Position: 50
+Head Moving Up: true
+Request Order: [55, 58, 90, 150, 160, 199, 39, 18]
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.scheduling.diskscheduling.ScanSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.diskscheduling.LookSchedulingTest
+Final LookScheduling Position: 50
+LookScheduling Moving Up: false
+Farthest Position Reached: 160
+Request Order: [55, 58, 90, 150, 160, 39, 18]
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.scheduling.diskscheduling.LookSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.diskscheduling.CircularLookSchedulingTest
+Final CircularLookScheduling Position: 39
+CircularLookScheduling Moving Up: true
+Request Order: [55, 58, 90, 150, 160, 18, 39]
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.scheduling.diskscheduling.CircularLookSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.GangSchedulingTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.scheduling.GangSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.AgingSchedulingTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.scheduling.AgingSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.SJFSchedulingTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.scheduling.SJFSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.HighestResponseRatioNextSchedulingTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.scheduling.HighestResponseRatioNextSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.MultiAgentSchedulingTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.scheduling.MultiAgentSchedulingTest
+[INFO] Running com.thealgorithms.scheduling.NonPreemptivePrioritySchedulingTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.scheduling.NonPreemptivePrioritySchedulingTest
+[INFO] Running com.thealgorithms.scheduling.LotterySchedulingTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.scheduling.LotterySchedulingTest
+[INFO] Running com.thealgorithms.conversions.TimeConverterTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.thealgorithms.conversions.TimeConverterTest
+[INFO] Running com.thealgorithms.conversions.IPv6ConverterTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.029 s -- in com.thealgorithms.conversions.IPv6ConverterTest
+[INFO] Running com.thealgorithms.conversions.AffineConverterTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.conversions.AffineConverterTest
+[INFO] Running com.thealgorithms.conversions.OctalToHexadecimalTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.conversions.OctalToHexadecimalTest
+[INFO] Running com.thealgorithms.conversions.HexToOctTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.conversions.HexToOctTest
+[INFO] Running com.thealgorithms.conversions.BinaryToHexadecimalTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.conversions.BinaryToHexadecimalTest
+[INFO] Running com.thealgorithms.conversions.OctalToBinaryTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.conversions.OctalToBinaryTest
+[INFO] Running com.thealgorithms.conversions.UnitsConverterTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.conversions.UnitsConverterTest
+[INFO] Running com.thealgorithms.conversions.WordsToNumberTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.thealgorithms.conversions.WordsToNumberTest
+[INFO] Running com.thealgorithms.conversions.UnitConversionsTest
+[INFO] Tests run: 61, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.thealgorithms.conversions.UnitConversionsTest
+[INFO] Running com.thealgorithms.conversions.MorseCodeConverterTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.conversions.MorseCodeConverterTest
+[INFO] Running com.thealgorithms.conversions.DecimalToBinaryTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.conversions.DecimalToBinaryTest
+[INFO] Running com.thealgorithms.conversions.IntegerToRomanTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.conversions.IntegerToRomanTest
+[INFO] Running com.thealgorithms.conversions.EndianConverterTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.conversions.EndianConverterTest
+[INFO] Running com.thealgorithms.conversions.IntegerToEnglishTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.conversions.IntegerToEnglishTest
+[INFO] Running com.thealgorithms.conversions.Base64Test
+[INFO] Tests run: 37, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.thealgorithms.conversions.Base64Test
+[INFO] Running com.thealgorithms.conversions.DecimalToAnyBaseTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.conversions.DecimalToAnyBaseTest
+[INFO] Running com.thealgorithms.conversions.PhoneticAlphabetConverterTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.conversions.PhoneticAlphabetConverterTest
+[INFO] Running com.thealgorithms.conversions.BinaryToOctalTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.conversions.BinaryToOctalTest
+[INFO] Running com.thealgorithms.conversions.OctalToDecimalTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.conversions.OctalToDecimalTest
+[INFO] Running com.thealgorithms.conversions.HexaDecimalToDecimalTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.conversions.HexaDecimalToDecimalTest
+[INFO] Running com.thealgorithms.conversions.BinaryToDecimalTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.conversions.BinaryToDecimalTest
+[INFO] Running com.thealgorithms.conversions.NumberToWordsTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.conversions.NumberToWordsTest
+[INFO] Running com.thealgorithms.conversions.HexaDecimalToBinaryTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.conversions.HexaDecimalToBinaryTest
+[INFO] Running com.thealgorithms.conversions.DecimalToOctalTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.conversions.DecimalToOctalTest
+[INFO] Running com.thealgorithms.conversions.TemperatureConverterTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.conversions.TemperatureConverterTest
+[INFO] Running com.thealgorithms.conversions.DecimalToHexadecimalTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.conversions.DecimalToHexadecimalTest
+[INFO] Running com.thealgorithms.conversions.AnytoAnyTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.conversions.AnytoAnyTest
+[INFO] Running com.thealgorithms.conversions.RomanToIntegerTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.conversions.RomanToIntegerTest
+[INFO] Running com.thealgorithms.conversions.IPConverterTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.conversions.IPConverterTest
+[INFO] Running com.thealgorithms.conversions.TurkishToLatinConversionTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.conversions.TurkishToLatinConversionTest
+[INFO] Running com.thealgorithms.conversions.CoordinateConverterTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.thealgorithms.conversions.CoordinateConverterTest
+[INFO] Running com.thealgorithms.conversions.AnyBaseToDecimalTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.conversions.AnyBaseToDecimalTest
+[INFO] Running com.thealgorithms.datastructures.crdt.LWWElementSetTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.crdt.LWWElementSetTest
+[INFO] Running com.thealgorithms.datastructures.crdt.GSetTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.crdt.GSetTest
+[INFO] Running com.thealgorithms.datastructures.crdt.ORSetTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.crdt.ORSetTest
+[INFO] Running com.thealgorithms.datastructures.crdt.TwoPSetTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.crdt.TwoPSetTest
+[INFO] Running com.thealgorithms.datastructures.crdt.GCounterTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.crdt.GCounterTest
+[INFO] Running com.thealgorithms.datastructures.crdt.PNCounterTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.crdt.PNCounterTest
+[INFO] Running com.thealgorithms.datastructures.buffers.CircularBufferTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.buffers.CircularBufferTest
+[INFO] Running com.thealgorithms.datastructures.buffers.SlidingWindowAggregatorTest
+[INFO] Tests run: 56, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.066 s -- in com.thealgorithms.datastructures.buffers.SlidingWindowAggregatorTest
+[INFO] Running com.thealgorithms.datastructures.stacks.StackArrayTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.stacks.StackArrayTest
+[INFO] Running com.thealgorithms.datastructures.stacks.StackArrayListTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.stacks.StackArrayListTest
+[INFO] Running com.thealgorithms.datastructures.stacks.NodeStackTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.stacks.NodeStackTest
+[INFO] Running com.thealgorithms.datastructures.stacks.StackOfLinkedListTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.stacks.StackOfLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.stacks.ReverseStackTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.stacks.ReverseStackTest
+[INFO] Running com.thealgorithms.datastructures.trees.TreapTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.TreapTest
+[INFO] Running com.thealgorithms.datastructures.trees.CreateBinaryTreeFromInorderPreorderTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.CreateBinaryTreeFromInorderPreorderTest
+[INFO] Running com.thealgorithms.datastructures.trees.SegmentTreeTest
+[INFO] Tests run: 30, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.datastructures.trees.SegmentTreeTest
+[INFO] Running com.thealgorithms.datastructures.trees.FenwickTreeTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.trees.FenwickTreeTest
+[INFO] Running com.thealgorithms.datastructures.trees.BSTRecursiveTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.BSTRecursiveTest
+[INFO] Running com.thealgorithms.datastructures.trees.VerticalOrderTraversalTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.trees.VerticalOrderTraversalTest
+[INFO] Running com.thealgorithms.datastructures.trees.SplayTreeTest
+[INFO] Tests run: 101, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.thealgorithms.datastructures.trees.SplayTreeTest
+[INFO] Running com.thealgorithms.datastructures.trees.BinaryTreeTest
+3 5 7 9 12 3 5 7 9 12 3 5 7 9 12 12 9 7 5 3 [INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.trees.BinaryTreeTest
+[INFO] Running com.thealgorithms.datastructures.trees.BinaryTreeToStringTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.BinaryTreeToStringTest
+[INFO] Running com.thealgorithms.datastructures.trees.BTreeTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.BTreeTest
+[INFO] Running com.thealgorithms.datastructures.trees.BSTRecursiveGenericTest
+|	|---->80
+|---->70
+|	|---->60
+50
+|	|---->40
+|---->30
+|	|---->20
+1 not found.
+42 is present in given BST.
+42 not found.
+Postorder traversal of this tree is:
+10 30 20
+banana is present in given BST.
+date not found.
+Preorder traversal of this tree is:
+20 10 30
+10 is present in given BST.
+5 is present in given BST.
+15 is present in given BST.
+20 not found.
+Inorder traversal of this tree is:
+10 20 30
+5 is present in given BST.
+5 not found.
+No such data present in BST.
+100 not found.
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.datastructures.trees.BSTRecursiveGenericTest
+[INFO] Running com.thealgorithms.datastructures.trees.CeilInBinarySearchTreeTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.CeilInBinarySearchTreeTest
+[INFO] Running com.thealgorithms.datastructures.trees.CheckIfBinaryTreeBalancedTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.CheckIfBinaryTreeBalancedTest
+[INFO] Running com.thealgorithms.datastructures.trees.LazySegmentTreeTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.trees.LazySegmentTreeTest
+[INFO] Running com.thealgorithms.datastructures.trees.PreOrderTraversalTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.PreOrderTraversalTest
+[INFO] Running com.thealgorithms.datastructures.trees.ZigzagTraversalTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.trees.ZigzagTraversalTest
+[INFO] Running com.thealgorithms.datastructures.trees.PostOrderTraversalTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.PostOrderTraversalTest
+[INFO] Running com.thealgorithms.datastructures.trees.SameTreesCheckTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.trees.SameTreesCheckTest
+[INFO] Running com.thealgorithms.datastructures.trees.QuadTreeTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.QuadTreeTest
+[INFO] Running com.thealgorithms.datastructures.trees.HeavyLightDecompositionTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.HeavyLightDecompositionTest
+[INFO] Running com.thealgorithms.datastructures.trees.LevelOrderTraversalTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.trees.LevelOrderTraversalTest
+[INFO] Running com.thealgorithms.datastructures.trees.AVLTreeTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.trees.AVLTreeTest
+[INFO] Running com.thealgorithms.datastructures.trees.BoundaryTraversalTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.BoundaryTraversalTest
+[INFO] Running com.thealgorithms.datastructures.trees.InorderTraversalTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.trees.InorderTraversalTest
+[INFO] Running com.thealgorithms.datastructures.trees.ThreadedBinaryTreeTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.ThreadedBinaryTreeTest
+[INFO] Running com.thealgorithms.datastructures.trees.SegmentTree2DTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.trees.SegmentTree2DTest
+[INFO] Running com.thealgorithms.datastructures.trees.RightSideViewOfBinaryTreeTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.RightSideViewOfBinaryTreeTest
+[INFO] Running com.thealgorithms.datastructures.trees.CheckBinaryTreeIsValidBSTTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.trees.CheckBinaryTreeIsValidBSTTest
+[INFO] Running com.thealgorithms.datastructures.trees.KDTreeDeletionTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.thealgorithms.datastructures.trees.KDTreeDeletionTest
+[INFO] Running com.thealgorithms.datastructures.trees.BSTIterativeTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.BSTIterativeTest
+[INFO] Running com.thealgorithms.datastructures.trees.BSTFromSortedArrayTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.trees.BSTFromSortedArrayTest
+[INFO] Running com.thealgorithms.datastructures.trees.CheckTreeIsSymmetricTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.CheckTreeIsSymmetricTest
+[INFO] Running com.thealgorithms.datastructures.trees.WaveletTreeTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.WaveletTreeTest
+[INFO] Running com.thealgorithms.datastructures.trees.TrieTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.trees.TrieTest
+[INFO] Running com.thealgorithms.datastructures.trees.CentroidDecompositionTest
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.trees.CentroidDecompositionTest
+[INFO] Running com.thealgorithms.datastructures.trees.KDTreeTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.trees.KDTreeTest
+[INFO] Running com.thealgorithms.datastructures.lists.CountSinglyLinkedListRecursionTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.lists.CountSinglyLinkedListRecursionTest
+[INFO] Running com.thealgorithms.datastructures.lists.CircularDoublyLinkedListTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.lists.CircularDoublyLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.lists.SortedLinkedListTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.lists.SortedLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.lists.SearchSinglyLinkedListRecursionTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.lists.SearchSinglyLinkedListRecursionTest
+[INFO] Running com.thealgorithms.datastructures.lists.RotateSinglyLinkedListsTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.lists.RotateSinglyLinkedListsTest
+[INFO] Running com.thealgorithms.datastructures.lists.MergeKSortedLinkedListTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.lists.MergeKSortedLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.lists.PalindromeSinglyLinkedListTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.lists.PalindromeSinglyLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.lists.CircleLinkedListTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.datastructures.lists.CircleLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.lists.MergeSortedArrayListTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.datastructures.lists.MergeSortedArrayListTest
+[INFO] Running com.thealgorithms.datastructures.lists.SelfOrganizingLinkedListTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.lists.SelfOrganizingLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.lists.MiddleOfLinkedListTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.lists.MiddleOfLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.lists.SinglyLinkedListTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.lists.SinglyLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.lists.SkipListTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.lists.SkipListTest
+[INFO] Running com.thealgorithms.datastructures.lists.TortoiseHareAlgoTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.lists.TortoiseHareAlgoTest
+[INFO] Running com.thealgorithms.datastructures.lists.ReverseKGroupTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.lists.ReverseKGroupTest
+[INFO] Running com.thealgorithms.datastructures.lists.FlattenMultilevelLinkedListTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.lists.FlattenMultilevelLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.lists.CursorLinkedListTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.datastructures.lists.CursorLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.lists.CreateAndDetectLoopTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.lists.CreateAndDetectLoopTest
+[INFO] Running com.thealgorithms.datastructures.lists.QuickSortLinkedListTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.lists.QuickSortLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.lists.MergeSortedSinglyLinkedListTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.lists.MergeSortedSinglyLinkedListTest
+[INFO] Running com.thealgorithms.datastructures.hashmap.hashing.ImmutableHashMapTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.hashmap.hashing.ImmutableHashMapTest
+[INFO] Running com.thealgorithms.datastructures.hashmap.hashing.IntersectionTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.hashmap.hashing.IntersectionTest
+[INFO] Running com.thealgorithms.datastructures.hashmap.hashing.HashMapTest
+Bucket 0: 15=Value15 -> 25=Value25 -> 35=Value35
+Bucket 1: null
+Bucket 2: null
+Bucket 3: null
+Bucket 4: null
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.datastructures.hashmap.hashing.HashMapTest
+[INFO] Running com.thealgorithms.datastructures.hashmap.hashing.MajorityElementTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.hashmap.hashing.MajorityElementTest
+[INFO] Running com.thealgorithms.datastructures.hashmap.hashing.HashMapCuckooHashingTest
+Load factor is 0.80, rehashing table.
+Infinite loop occurred, lengthening & rehashing table
+Infinite loop occurred, lengthening & rehashing table
+Load factor is 0.80, rehashing table.
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.hashmap.hashing.HashMapCuckooHashingTest
+[INFO] Running com.thealgorithms.datastructures.hashmap.hashing.GenericHashMapUsingArrayListTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.hashmap.hashing.GenericHashMapUsingArrayListTest
+[INFO] Running com.thealgorithms.datastructures.hashmap.hashing.GenericHashMapUsingArrayTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.hashmap.hashing.GenericHashMapUsingArrayTest
+[INFO] Running com.thealgorithms.datastructures.hashmap.hashing.LinearProbingHashMapTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in com.thealgorithms.datastructures.hashmap.hashing.LinearProbingHashMapTest
+[INFO] Running com.thealgorithms.datastructures.disjointsetunion.DisjointSetUnionTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.disjointsetunion.DisjointSetUnionTest
+[INFO] Running com.thealgorithms.datastructures.disjointsetunion.DisjointSetUnionBySizeTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.disjointsetunion.DisjointSetUnionBySizeTest
+[INFO] Running com.thealgorithms.datastructures.dynamicarray.DynamicArrayTest
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.datastructures.dynamicarray.DynamicArrayTest
+[INFO] Running com.thealgorithms.datastructures.queues.LinkedQueueTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.queues.LinkedQueueTest
+[INFO] Running com.thealgorithms.datastructures.queues.CircularQueueTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.queues.CircularQueueTest
+[INFO] Running com.thealgorithms.datastructures.queues.GenericArrayListQueueTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.queues.GenericArrayListQueueTest
+[INFO] Running com.thealgorithms.datastructures.queues.QueueTest
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.datastructures.queues.QueueTest
+[INFO] Running com.thealgorithms.datastructures.queues.PriorityQueuesTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.queues.PriorityQueuesTest
+[INFO] Running com.thealgorithms.datastructures.queues.SlidingWindowMaximumTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.queues.SlidingWindowMaximumTest
+[INFO] Running com.thealgorithms.datastructures.queues.QueueByTwoStacksTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.queues.QueueByTwoStacksTest
+[INFO] Running com.thealgorithms.datastructures.queues.ReverseQueueRecursionTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.queues.ReverseQueueRecursionTest
+[INFO] Running com.thealgorithms.datastructures.queues.DequeTest
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.queues.DequeTest
+[INFO] Running com.thealgorithms.datastructures.queues.TokenBucketTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 8.022 s -- in com.thealgorithms.datastructures.queues.TokenBucketTest
+[INFO] Running com.thealgorithms.datastructures.queues.ThreadSafeQueueTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.220 s -- in com.thealgorithms.datastructures.queues.ThreadSafeQueueTest
+[INFO] Running com.thealgorithms.datastructures.graphs.PrimMSTTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.graphs.PrimMSTTest
+[INFO] Running com.thealgorithms.datastructures.graphs.ConnectedComponentTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.datastructures.graphs.ConnectedComponentTest
+[INFO] Running com.thealgorithms.datastructures.graphs.FloydWarshallTest
+	1	2	3	4
+1	0	1	5	2
+2	999	0	4	7
+3	999	999	0	3
+4	999	999	999	0
+	1	2	3
+1	0	3	4
+2	999	0	1
+3	999	999	0
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.thealgorithms.datastructures.graphs.FloydWarshallTest
+[INFO] Running com.thealgorithms.datastructures.graphs.JohnsonsAlgorithmTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.datastructures.graphs.JohnsonsAlgorithmTest
+[INFO] Running com.thealgorithms.datastructures.graphs.KahnsAlgorithmTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.graphs.KahnsAlgorithmTest
+[INFO] Running com.thealgorithms.datastructures.graphs.BellmanFordTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.datastructures.graphs.BellmanFordTest
+[INFO] Running com.thealgorithms.datastructures.graphs.BipartiteGraphDFSTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.graphs.BipartiteGraphDFSTest
+[INFO] Running com.thealgorithms.datastructures.graphs.AStarTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.graphs.AStarTest
+[INFO] Running com.thealgorithms.datastructures.graphs.TarjansAlgorithmTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.graphs.TarjansAlgorithmTest
+[INFO] Running com.thealgorithms.datastructures.graphs.HamiltonianCycleTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.graphs.HamiltonianCycleTest
+[INFO] Running com.thealgorithms.datastructures.graphs.DialsAlgorithmTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.graphs.DialsAlgorithmTest
+[INFO] Running com.thealgorithms.datastructures.graphs.FordFulkersonTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.graphs.FordFulkersonTest
+[INFO] Running com.thealgorithms.datastructures.graphs.KosarajuTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.graphs.KosarajuTest
+[INFO] Running com.thealgorithms.datastructures.graphs.MatrixGraphsTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.graphs.MatrixGraphsTest
+[INFO] Running com.thealgorithms.datastructures.graphs.RottingOrangesTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.graphs.RottingOrangesTest
+[INFO] Running com.thealgorithms.datastructures.graphs.DijkstraAlgorithmTest
+Vertex 	 Distance
+0 	 0
+1 	 2
+2 	 3
+3 	 4
+4 	 5
+Vertex 	 Distance
+0 	 0
+Vertex 	 Distance
+0 	 0
+1 	 3
+2 	 4
+3 	 2147483647
+Vertex 	 Distance
+0 	 0
+1 	 1000
+2 	 3000
+Vertex 	 Distance
+0 	 0
+1 	 4
+2 	 12
+3 	 19
+4 	 21
+5 	 11
+6 	 9
+7 	 8
+8 	 14
+Vertex 	 Distance
+0 	 0
+1 	 4
+2 	 12
+3 	 19
+4 	 21
+5 	 11
+6 	 9
+7 	 8
+8 	 14
+Vertex 	 Distance
+0 	 11
+1 	 12
+2 	 4
+3 	 11
+4 	 10
+5 	 0
+6 	 2
+7 	 3
+8 	 6
+Vertex 	 Distance
+0 	 0
+1 	 1
+2 	 1
+3 	 2
+Vertex 	 Distance
+0 	 0
+1 	 2
+2 	 5
+3 	 9
+Vertex 	 Distance
+0 	 0
+1 	 1
+2 	 2
+3 	 3
+Vertex 	 Distance
+0 	 0
+1 	 7
+Vertex 	 Distance
+0 	 0
+1 	 5
+2 	 8
+3 	 10
+Vertex 	 Distance
+0 	 8
+1 	 3
+2 	 0
+3 	 2
+Vertex 	 Distance
+0 	 10
+1 	 5
+2 	 2
+3 	 0
+Vertex 	 Distance
+0 	 0
+1 	 1
+2 	 3
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.thealgorithms.datastructures.graphs.DijkstraAlgorithmTest
+[INFO] Running com.thealgorithms.datastructures.graphs.WelshPowellTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.datastructures.graphs.WelshPowellTest
+[INFO] Running com.thealgorithms.datastructures.graphs.EdmondsBlossomAlgorithmTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.graphs.EdmondsBlossomAlgorithmTest
+[INFO] Running com.thealgorithms.datastructures.graphs.TwoSatTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.graphs.TwoSatTest
+[INFO] Running com.thealgorithms.datastructures.graphs.KruskalTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.graphs.KruskalTest
+[INFO] Running com.thealgorithms.datastructures.graphs.BoruvkaAlgorithmTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.graphs.BoruvkaAlgorithmTest
+[INFO] Running com.thealgorithms.datastructures.bloomfilter.BloomFilterTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.datastructures.bloomfilter.BloomFilterTest
+[INFO] Running com.thealgorithms.datastructures.bag.BagTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.bag.BagTest
+[INFO] Running com.thealgorithms.datastructures.heaps.MedianFinderTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.heaps.MedianFinderTest
+[INFO] Running com.thealgorithms.datastructures.heaps.HeapElementTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.heaps.HeapElementTest
+[INFO] Running com.thealgorithms.datastructures.heaps.MergeKSortedArraysTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.heaps.MergeKSortedArraysTest
+[INFO] Running com.thealgorithms.datastructures.heaps.FibonacciHeapTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.heaps.FibonacciHeapTest
+[INFO] Running com.thealgorithms.datastructures.heaps.KthElementFinderTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.heaps.KthElementFinderTest
+[INFO] Running com.thealgorithms.datastructures.heaps.LeftistHeapTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.datastructures.heaps.LeftistHeapTest
+[INFO] Running com.thealgorithms.datastructures.heaps.MinPriorityQueueTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.heaps.MinPriorityQueueTest
+[INFO] Running com.thealgorithms.datastructures.heaps.MaxHeapTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.heaps.MaxHeapTest
+[INFO] Running com.thealgorithms.datastructures.heaps.MinHeapTest
+No element has been added, empty heap.
+No element has been added, empty heap.
+Null element. Not added to heap
+No element has been added, empty heap.
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.heaps.MinHeapTest
+[INFO] Running com.thealgorithms.datastructures.heaps.IndexedPriorityQueueTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.heaps.IndexedPriorityQueueTest
+[INFO] Running com.thealgorithms.datastructures.heaps.GenericHeapTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.datastructures.heaps.GenericHeapTest
+[INFO] Running com.thealgorithms.datastructures.caches.LIFOCacheTest
+Eviction listener failed: null
+Eviction listener failed: Exception
+[INFO] Tests run: 35, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.256 s -- in com.thealgorithms.datastructures.caches.LIFOCacheTest
+[INFO] Running com.thealgorithms.datastructures.caches.LRUCacheTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.datastructures.caches.LRUCacheTest
+[INFO] Running com.thealgorithms.datastructures.caches.RRCacheTest
+Eviction listener failed: Exception
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.738 s -- in com.thealgorithms.datastructures.caches.RRCacheTest
+[INFO] Running com.thealgorithms.datastructures.caches.MRUCacheTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.datastructures.caches.MRUCacheTest
+[INFO] Running com.thealgorithms.datastructures.caches.FIFOCacheTest
+Eviction listener failed: null
+Eviction listener failed: Exception
+[INFO] Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.143 s -- in com.thealgorithms.datastructures.caches.FIFOCacheTest
+[INFO] Running com.thealgorithms.datastructures.caches.LFUCacheTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.datastructures.caches.LFUCacheTest
+[INFO] Running com.thealgorithms.lineclipping.LiangBarskyTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.lineclipping.LiangBarskyTest
+[INFO] Running com.thealgorithms.lineclipping.CohenSutherlandTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.lineclipping.CohenSutherlandTest
+[INFO] Running com.thealgorithms.recursion.FibonacciSeriesTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.recursion.FibonacciSeriesTest
+[INFO] Running com.thealgorithms.recursion.DiceThrowerTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.recursion.DiceThrowerTest
+[INFO] Running com.thealgorithms.recursion.FactorialRecursionTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.recursion.FactorialRecursionTest
+[INFO] Running com.thealgorithms.recursion.SylvesterSequenceTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.recursion.SylvesterSequenceTest
+[INFO] Running com.thealgorithms.recursion.GenerateSubsetsTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.recursion.GenerateSubsetsTest
+[INFO] Running com.thealgorithms.backtracking.ArrayCombinationTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.backtracking.ArrayCombinationTest
+[INFO] Running com.thealgorithms.backtracking.SudokuSolverTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.thealgorithms.backtracking.SudokuSolverTest
+[INFO] Running com.thealgorithms.backtracking.RatInAMazeTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.backtracking.RatInAMazeTest
+[INFO] Running com.thealgorithms.backtracking.NQueensTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.backtracking.NQueensTest
+[INFO] Running com.thealgorithms.backtracking.WordPatternMatcherTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.backtracking.WordPatternMatcherTest
+[INFO] Running com.thealgorithms.backtracking.AllPathsFromSourceToTargetTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.backtracking.AllPathsFromSourceToTargetTest
+[INFO] Running com.thealgorithms.backtracking.MazeRecursionTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.backtracking.MazeRecursionTest
+[INFO] Running com.thealgorithms.backtracking.KnightsTourTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.backtracking.KnightsTourTest
+[INFO] Running com.thealgorithms.backtracking.CombinationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.backtracking.CombinationTest
+[INFO] Running com.thealgorithms.backtracking.UniquePermutationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.backtracking.UniquePermutationTest
+[INFO] Running com.thealgorithms.backtracking.PermutationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.backtracking.PermutationTest
+[INFO] Running com.thealgorithms.backtracking.ParenthesesGeneratorTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.backtracking.ParenthesesGeneratorTest
+[INFO] Running com.thealgorithms.backtracking.WordSearchTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.backtracking.WordSearchTest
+[INFO] Running com.thealgorithms.backtracking.CombinationSumTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.backtracking.CombinationSumTest
+[INFO] Running com.thealgorithms.backtracking.FloodFillTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.backtracking.FloodFillTest
+[INFO] Running com.thealgorithms.backtracking.MColoringTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.backtracking.MColoringTest
+[INFO] Running com.thealgorithms.backtracking.PowerSumTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.backtracking.PowerSumTest
+[INFO] Running com.thealgorithms.backtracking.CrosswordSolverTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.backtracking.CrosswordSolverTest
+[INFO] Running com.thealgorithms.backtracking.SubsequenceFinderTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.backtracking.SubsequenceFinderTest
+[INFO] Running com.thealgorithms.io.BufferedReaderTest
+[cached intentional error]
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.io.BufferedReaderTest
+[INFO] Running com.thealgorithms.graph.YensKShortestPathsTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.graph.YensKShortestPathsTest
+[INFO] Running com.thealgorithms.graph.HopcroftKarpTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.graph.HopcroftKarpTest
+[INFO] Running com.thealgorithms.graph.PushRelabelTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.graph.PushRelabelTest
+[INFO] Running com.thealgorithms.graph.PredecessorConstrainedDfsTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.033 s -- in com.thealgorithms.graph.PredecessorConstrainedDfsTest
+[INFO] Running com.thealgorithms.graph.HierholzerEulerianPathTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.graph.HierholzerEulerianPathTest
+[INFO] Running com.thealgorithms.graph.ZeroOneBfsTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.graph.ZeroOneBfsTest
+[INFO] Running com.thealgorithms.graph.BronKerboschTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.graph.BronKerboschTest
+[INFO] Running com.thealgorithms.graph.HungarianAlgorithmTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.graph.HungarianAlgorithmTest
+[INFO] Running com.thealgorithms.graph.AccountMergeTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.graph.AccountMergeTest
+[INFO] Running com.thealgorithms.graph.StoerWagnerTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.graph.StoerWagnerTest
+[INFO] Running com.thealgorithms.graph.TarjanBridgesTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.graph.TarjanBridgesTest
+[INFO] Running com.thealgorithms.graph.HierholzerAlgorithmTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.graph.HierholzerAlgorithmTest
+[INFO] Running com.thealgorithms.graph.GomoryHuTreeTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.graph.GomoryHuTreeTest
+[INFO] Running com.thealgorithms.graph.EdmondsKarpTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.graph.EdmondsKarpTest
+[INFO] Running com.thealgorithms.graph.TravelingSalesmanTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.graph.TravelingSalesmanTest
+[INFO] Running com.thealgorithms.graph.ConstrainedShortestPathTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.thealgorithms.graph.ConstrainedShortestPathTest
+[INFO] Running com.thealgorithms.graph.DinicTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.graph.DinicTest
+[INFO] Running com.thealgorithms.graph.EdmondsTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.graph.EdmondsTest
+[INFO] Running com.thealgorithms.graph.StronglyConnectedComponentOptimizedTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.graph.StronglyConnectedComponentOptimizedTest
+[INFO] Running com.thealgorithms.slidingwindow.MinimumWindowSubstringTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.slidingwindow.MinimumWindowSubstringTest
+[INFO] Running com.thealgorithms.slidingwindow.MaxSumKSizeSubarrayTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.slidingwindow.MaxSumKSizeSubarrayTest
+[INFO] Running com.thealgorithms.slidingwindow.MinSumKSizeSubarrayTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.slidingwindow.MinSumKSizeSubarrayTest
+[INFO] Running com.thealgorithms.slidingwindow.LongestSubarrayWithSumLessOrEqualToKTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.slidingwindow.LongestSubarrayWithSumLessOrEqualToKTest
+[INFO] Running com.thealgorithms.slidingwindow.MaximumSlidingWindowTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.slidingwindow.MaximumSlidingWindowTest
+[INFO] Running com.thealgorithms.slidingwindow.CountDistinctElementsInWindowTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.slidingwindow.CountDistinctElementsInWindowTest
+[INFO] Running com.thealgorithms.slidingwindow.ShortestCoprimeSegmentTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.slidingwindow.ShortestCoprimeSegmentTest
+[INFO] Running com.thealgorithms.slidingwindow.CountNiceSubarraysTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.slidingwindow.CountNiceSubarraysTest
+[INFO] Running com.thealgorithms.slidingwindow.LongestSubstringWithoutRepeatingCharactersTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.slidingwindow.LongestSubstringWithoutRepeatingCharactersTest
+[INFO] Running com.thealgorithms.others.QueueUsingTwoStacksTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.others.QueueUsingTwoStacksTest
+[INFO] Running com.thealgorithms.others.MosAlgorithmTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.others.MosAlgorithmTest
+[INFO] Running com.thealgorithms.others.LineSweepTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.others.LineSweepTest
+[INFO] Running com.thealgorithms.others.KadaneAlogrithmTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.others.KadaneAlogrithmTest
+[INFO] Running com.thealgorithms.others.InsertDeleteInArrayTest
+[INFO] Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.others.InsertDeleteInArrayTest
+[INFO] Running com.thealgorithms.others.HuffmanTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.others.HuffmanTest
+[INFO] Running com.thealgorithms.others.PasswordGenTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.others.PasswordGenTest
+[INFO] Running com.thealgorithms.others.NextFitCPUTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.others.NextFitCPUTest
+[INFO] Running com.thealgorithms.others.BoyerMooreTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.others.BoyerMooreTest
+[INFO] Running com.thealgorithms.others.ConwayTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.others.ConwayTest
+[INFO] Running com.thealgorithms.others.PageRankTest
+Total Number of Nodes: 2	Initial PageRank of All Nodes: 0.500000
+
+Initial PageRank Values, 0th Step
+PageRank of 1: 0.500000
+PageRank of 2: 0.500000
+
+After 1 iteration(s)
+PageRank of 1: 0.150000
+PageRank of 2: 0.575000
+
+After 2 iteration(s)
+PageRank of 1: 0.150000
+PageRank of 2: 0.277500
+
+Final PageRank:
+PageRank of 1: 0.150000
+PageRank of 2: 0.277500
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.others.PageRankTest
+[INFO] Running com.thealgorithms.others.IterativeFloodFillTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.thealgorithms.others.IterativeFloodFillTest
+[INFO] Running com.thealgorithms.others.ArrayRightRotationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.others.ArrayRightRotationTest
+[INFO] Running com.thealgorithms.others.BestFitCPUTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.others.BestFitCPUTest
+[INFO] Running com.thealgorithms.others.ArrayLeftRotationTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.others.ArrayLeftRotationTest
+[INFO] Running com.thealgorithms.others.LinkListSortTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.others.LinkListSortTest
+[INFO] Running com.thealgorithms.others.LuhnTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.others.LuhnTest
+[INFO] Running com.thealgorithms.others.TwoPointersTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.others.TwoPointersTest
+[INFO] Running com.thealgorithms.others.WorstFitCPUTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.others.WorstFitCPUTest
+[INFO] Running com.thealgorithms.others.BFPRTTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.others.BFPRTTest
+[INFO] Running com.thealgorithms.others.CRCAlgorithmTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.thealgorithms.others.CRCAlgorithmTest
+[INFO] Running com.thealgorithms.others.PerlinNoiseTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.thealgorithms.others.PerlinNoiseTest
+[INFO] Running com.thealgorithms.others.FloydTriangleTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.others.FloydTriangleTest
+[INFO] Running com.thealgorithms.others.MaximumSumOfDistinctSubarraysWithLengthKTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.others.MaximumSumOfDistinctSubarraysWithLengthKTest
+[INFO] Running com.thealgorithms.others.CountFriendsPairingTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.others.CountFriendsPairingTest
+[INFO] Running com.thealgorithms.others.FirstFitCPUTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.others.FirstFitCPUTest
+[INFO] Running com.thealgorithms.others.MiniMaxAlgorithmTest
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.thealgorithms.others.MiniMaxAlgorithmTest
+[INFO] Running com.thealgorithms.others.SkylineProblemTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.others.SkylineProblemTest
+[INFO] Running com.thealgorithms.others.CRC16Test
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.others.CRC16Test
+[INFO] Running com.thealgorithms.randomized.ReservoirSamplingTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.randomized.ReservoirSamplingTest
+[INFO] Running com.thealgorithms.randomized.MonteCarloIntegrationTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.636 s -- in com.thealgorithms.randomized.MonteCarloIntegrationTest
+[INFO] Running com.thealgorithms.randomized.RandomizedClosestPairTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.randomized.RandomizedClosestPairTest
+[INFO] Running com.thealgorithms.randomized.KargerMinCutTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.randomized.KargerMinCutTest
+[INFO] Running com.thealgorithms.randomized.RandomizedMatrixMultiplicationVerificationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.randomized.RandomizedMatrixMultiplicationVerificationTest
+[INFO] Running com.thealgorithms.randomized.RandomizedQuickSortTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.randomized.RandomizedQuickSortTest
+[INFO] Running com.thealgorithms.machinelearning.PerceptronTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.machinelearning.PerceptronTest
+[INFO] Running com.thealgorithms.machinelearning.LinearRegressionTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.machinelearning.LinearRegressionTest
+[INFO] Running com.thealgorithms.machinelearning.KNearestNeighborsTest
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.machinelearning.KNearestNeighborsTest
+[INFO] Running com.thealgorithms.machinelearning.MultinomialNaiveBayesClassifierTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.machinelearning.MultinomialNaiveBayesClassifierTest
+[INFO] Running com.thealgorithms.streaming.KalmanFilterTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.streaming.KalmanFilterTest
+[INFO] Running com.thealgorithms.streaming.DynamicTimeWarpingTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.thealgorithms.streaming.DynamicTimeWarpingTest
+[INFO] Running com.thealgorithms.streaming.ExponentialMovingAverageTest
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.thealgorithms.streaming.ExponentialMovingAverageTest
+[INFO] Running com.thealgorithms.streaming.AdwinTest
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in com.thealgorithms.streaming.AdwinTest
+[INFO] Running com.thealgorithms.streaming.GeneralizedEsdTest
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.thealgorithms.streaming.GeneralizedEsdTest
+[INFO] Running com.thealgorithms.streaming.WelfordAlgorithmTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.thealgorithms.streaming.WelfordAlgorithmTest
+[INFO] Running com.thealgorithms.streaming.UnscentedKalmanFilterTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.023 s -- in com.thealgorithms.streaming.UnscentedKalmanFilterTest
+[INFO] Running com.thealgorithms.streaming.HampelFilterTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.thealgorithms.streaming.HampelFilterTest
+[INFO] Running com.thealgorithms.streaming.CusumDetectorTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.thealgorithms.streaming.CusumDetectorTest
+[INFO] Running com.thealgorithms.streaming.P2QuantileEstimatorTest
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.082 s -- in com.thealgorithms.streaming.P2QuantileEstimatorTest
+[INFO] Running com.thealgorithms.streaming.MedianFilterTest
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.thealgorithms.streaming.MedianFilterTest
+[INFO] Running com.thealgorithms.streaming.ComplementaryFilterTest
+[INFO] Tests run: 31, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.thealgorithms.streaming.ComplementaryFilterTest
+[INFO] Running com.thealgorithms.streaming.TDigestTest
+[INFO] Tests run: 52, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.436 s -- in com.thealgorithms.streaming.TDigestTest
+[INFO] Running com.thealgorithms.streaming.ExtendedKalmanFilterTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.thealgorithms.streaming.ExtendedKalmanFilterTest
+[INFO] Running com.thealgorithms.streaming.TimestampOrderCheckerTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.streaming.TimestampOrderCheckerTest
+[INFO] Running com.thealgorithms.streaming.EwmaChangeDetectorTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.streaming.EwmaChangeDetectorTest
+[INFO] Running com.thealgorithms.ciphers.ChaCha20Test
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.ciphers.ChaCha20Test
+[INFO] Running com.thealgorithms.ciphers.ElGamalCipherTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.065 s -- in com.thealgorithms.ciphers.ElGamalCipherTest
+[INFO] Running com.thealgorithms.ciphers.RailFenceCipherTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.ciphers.RailFenceCipherTest
+[INFO] Running com.thealgorithms.ciphers.BlowfishTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.ciphers.BlowfishTest
+[INFO] Running com.thealgorithms.ciphers.CaesarTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.ciphers.CaesarTest
+[INFO] Running com.thealgorithms.ciphers.DESTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.ciphers.DESTest
+[INFO] Running com.thealgorithms.ciphers.MerkleSignatureSchemeTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.073 s -- in com.thealgorithms.ciphers.MerkleSignatureSchemeTest
+[INFO] Running com.thealgorithms.ciphers.a5.LFSRTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.ciphers.a5.LFSRTest
+[INFO] Running com.thealgorithms.ciphers.a5.A5KeyStreamGeneratorTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.ciphers.a5.A5KeyStreamGeneratorTest
+[INFO] Running com.thealgorithms.ciphers.a5.A5CipherTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.ciphers.a5.A5CipherTest
+[INFO] Running com.thealgorithms.ciphers.PlayfairTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.ciphers.PlayfairTest
+[INFO] Running com.thealgorithms.ciphers.ColumnarTranspositionCipherTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.ciphers.ColumnarTranspositionCipherTest
+[INFO] Running com.thealgorithms.ciphers.OneTimePadCipherTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.ciphers.OneTimePadCipherTest
+[INFO] Running com.thealgorithms.ciphers.MonoAlphabeticTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.ciphers.MonoAlphabeticTest
+[INFO] Running com.thealgorithms.ciphers.RSATest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.052 s -- in com.thealgorithms.ciphers.RSATest
+[INFO] Running com.thealgorithms.ciphers.AESEncryptionTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.thealgorithms.ciphers.AESEncryptionTest
+[INFO] Running com.thealgorithms.ciphers.ADFGVXCipherTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.ciphers.ADFGVXCipherTest
+[INFO] Running com.thealgorithms.ciphers.RailFenceTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.ciphers.RailFenceTest
+[INFO] Running com.thealgorithms.ciphers.DiffieHellmanTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.ciphers.DiffieHellmanTest
+[INFO] Running com.thealgorithms.ciphers.AutokeyCipherTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.ciphers.AutokeyCipherTest
+[INFO] Running com.thealgorithms.ciphers.ECCTest
+Private Key: 10460214350391792820758294377200965927829060709355938779046271931745584693504
+Elliptic Curve Parameters:
+a: 55222670834952910806533583326774717754748409511072465064520214457762709798233
+b: 104981887096149536238240854694432472913917531563060968328248995498749147363787
+p: 98571358515844627301548946432072876531960149543079554372518068457493107039773
+Base Point G: ECPoint(x=4, y=8)
+Encrypted Points:
+ECPoint(x=47319560761348814488002260332943461143346329168414418295789609898340976392538, y=57098532680567517806667872156409560648880766760714356471077169956196321992520)
+ECPoint(x=22285048355912618854473190320050016287179549632595636536688194648465672260011, y=67844050463052926581603435261169483859567407505862375410608602829913878919898)
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.048 s -- in com.thealgorithms.ciphers.ECCTest
+[INFO] Running com.thealgorithms.ciphers.LWEEncryptionTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.078 s -- in com.thealgorithms.ciphers.LWEEncryptionTest
+[INFO] Running com.thealgorithms.ciphers.WinternitzSignatureTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.015 s -- in com.thealgorithms.ciphers.WinternitzSignatureTest
+[INFO] Running com.thealgorithms.ciphers.SimpleSubCipherTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.ciphers.SimpleSubCipherTest
+[INFO] Running com.thealgorithms.ciphers.VigenereTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.ciphers.VigenereTest
+[INFO] Running com.thealgorithms.ciphers.AtbashTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.ciphers.AtbashTest
+[INFO] Running com.thealgorithms.ciphers.HorsSignatureTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.thealgorithms.ciphers.HorsSignatureTest
+[INFO] Running com.thealgorithms.ciphers.LamportSignatureTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.ciphers.LamportSignatureTest
+[INFO] Running com.thealgorithms.ciphers.PermutationCipherTest
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.ciphers.PermutationCipherTest
+[INFO] Running com.thealgorithms.ciphers.PolybiusTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.ciphers.PolybiusTest
+[INFO] Running com.thealgorithms.ciphers.BaconianCipherTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.ciphers.BaconianCipherTest
+[INFO] Running com.thealgorithms.ciphers.XORCipherTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.ciphers.XORCipherTest
+[INFO] Running com.thealgorithms.ciphers.AffineCipherTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.ciphers.AffineCipherTest
+[INFO] Running com.thealgorithms.ciphers.HillCipherTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.ciphers.HillCipherTest
+[INFO] Running com.thealgorithms.compression.LZ78Test
+[INFO] Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.compression.LZ78Test
+[INFO] Running com.thealgorithms.compression.ArithmeticCodingTest
+Original: BABA
+Compressed to: 0.625
+Compression: 4 characters -> 1 BigDecimal number
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.compression.ArithmeticCodingTest
+[INFO] Running com.thealgorithms.compression.ShannonFanoTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.compression.ShannonFanoTest
+[INFO] Running com.thealgorithms.compression.RunLengthEncodingTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.compression.RunLengthEncodingTest
+[INFO] Running com.thealgorithms.compression.LZWTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.compression.LZWTest
+[INFO] Running com.thealgorithms.compression.MoveToFrontTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.compression.MoveToFrontTest
+[INFO] Running com.thealgorithms.compression.LZ77Test
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.compression.LZ77Test
+[INFO] Running com.thealgorithms.compression.BurrowsWheelerTransformTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.compression.BurrowsWheelerTransformTest
+[INFO] Running com.thealgorithms.compression.HuffmanCodingTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in com.thealgorithms.compression.HuffmanCodingTest
+[INFO] Running com.thealgorithms.divideandconquer.SkylineAlgorithmTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.divideandconquer.SkylineAlgorithmTest
+[INFO] Running com.thealgorithms.divideandconquer.MedianOfTwoSortedArraysTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.divideandconquer.MedianOfTwoSortedArraysTest
+[INFO] Running com.thealgorithms.divideandconquer.ClosestPairTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.divideandconquer.ClosestPairTest
+[INFO] Running com.thealgorithms.divideandconquer.BinaryExponentiationTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.divideandconquer.BinaryExponentiationTest
+[INFO] Running com.thealgorithms.divideandconquer.CountingInversionsTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.divideandconquer.CountingInversionsTest
+[INFO] Running com.thealgorithms.divideandconquer.TilingProblemTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.divideandconquer.TilingProblemTest
+[INFO] Running com.thealgorithms.divideandconquer.StrassenMatrixMultiplicationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.divideandconquer.StrassenMatrixMultiplicationTest
+[INFO] Running com.thealgorithms.maths.EvilNumberTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.EvilNumberTest
+[INFO] Running com.thealgorithms.maths.GCDTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.GCDTest
+[INFO] Running com.thealgorithms.maths.PronicNumberTest
+[INFO] Tests run: 19, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.PronicNumberTest
+[INFO] Running com.thealgorithms.maths.LeonardoNumberTest
+[INFO] Tests run: 30, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.LeonardoNumberTest
+[INFO] Running com.thealgorithms.maths.FloorTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.FloorTest
+[INFO] Running com.thealgorithms.maths.DigitalRootTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.DigitalRootTest
+[INFO] Running com.thealgorithms.maths.EulersFunctionTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.EulersFunctionTest
+[INFO] Running com.thealgorithms.maths.AmicableNumberTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 10.53 s -- in com.thealgorithms.maths.AmicableNumberTest
+[INFO] Running com.thealgorithms.maths.PerimeterTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.PerimeterTest
+[INFO] Running com.thealgorithms.maths.FibonacciLoopTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.FibonacciLoopTest
+[INFO] Running com.thealgorithms.maths.PowerOfTwoOrNotTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.PowerOfTwoOrNotTest
+[INFO] Running com.thealgorithms.maths.AbsoluteMinTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.AbsoluteMinTest
+[INFO] Running com.thealgorithms.maths.FibonacciNumberGoldenRationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.FibonacciNumberGoldenRationTest
+[INFO] Running com.thealgorithms.maths.ArmstrongTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.ArmstrongTest
+[INFO] Running com.thealgorithms.maths.SumOfSquaresTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.SumOfSquaresTest
+[INFO] Running com.thealgorithms.maths.MeansTest
+[INFO] Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.maths.MeansTest
+[INFO] Running com.thealgorithms.maths.FindMaxRecursionTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.FindMaxRecursionTest
+[INFO] Running com.thealgorithms.maths.EulerPseudoprimeTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.thealgorithms.maths.EulerPseudoprimeTest
+[INFO] Running com.thealgorithms.maths.ChebyshevIterationTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.ChebyshevIterationTest
+[INFO] Running com.thealgorithms.maths.NevilleTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.NevilleTest
+[INFO] Running com.thealgorithms.maths.FindMaxTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.FindMaxTest
+[INFO] Running com.thealgorithms.maths.FastInverseSqrtTests
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.FastInverseSqrtTests
+[INFO] Running com.thealgorithms.maths.CollatzConjectureTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.CollatzConjectureTest
+[INFO] Running com.thealgorithms.maths.AbundantNumberTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.AbundantNumberTest
+[INFO] Running com.thealgorithms.maths.PerfectNumberTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.018 s -- in com.thealgorithms.maths.PerfectNumberTest
+[INFO] Running com.thealgorithms.maths.PowTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.PowTest
+[INFO] Running com.thealgorithms.maths.PerrinNumberTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.PerrinNumberTest
+[INFO] Running com.thealgorithms.maths.StandardDeviationTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.StandardDeviationTest
+[INFO] Running com.thealgorithms.maths.CrossCorrelationTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.CrossCorrelationTest
+[INFO] Running com.thealgorithms.maths.LucasSeriesTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.LucasSeriesTest
+[INFO] Running com.thealgorithms.maths.CombinationsTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.CombinationsTest
+[INFO] Running com.thealgorithms.maths.GenericRootTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.GenericRootTest
+[INFO] Running com.thealgorithms.maths.LuckyNumberTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.LuckyNumberTest
+[INFO] Running com.thealgorithms.maths.ModeTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.ModeTest
+[INFO] Running com.thealgorithms.maths.BinomialCoefficientTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.BinomialCoefficientTest
+[INFO] Running com.thealgorithms.maths.AutoCorrelationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.AutoCorrelationTest
+[INFO] Running com.thealgorithms.maths.CeilTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.CeilTest
+[INFO] Running com.thealgorithms.maths.MaxValueTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.MaxValueTest
+[INFO] Running com.thealgorithms.maths.StrobogrammaticNumberTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.StrobogrammaticNumberTest
+[INFO] Running com.thealgorithms.maths.PalindromeNumberTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.PalindromeNumberTest
+[INFO] Running com.thealgorithms.maths.PalindromePrimeTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.PalindromePrimeTest
+[INFO] Running com.thealgorithms.maths.DudeneyNumberTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.DudeneyNumberTest
+[INFO] Running com.thealgorithms.maths.PascalTriangleTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.PascalTriangleTest
+[INFO] Running com.thealgorithms.maths.DistanceFormulaTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.DistanceFormulaTest
+[INFO] Running com.thealgorithms.maths.EulerMethodTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.maths.EulerMethodTest
+[INFO] Running com.thealgorithms.maths.ConvolutionFFTTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.ConvolutionFFTTest
+[INFO] Running com.thealgorithms.maths.ExtendedEuclideanAlgorithmTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.ExtendedEuclideanAlgorithmTest
+[INFO] Running com.thealgorithms.maths.KaratsubaMultiplicationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.KaratsubaMultiplicationTest
+[INFO] Running com.thealgorithms.maths.ReverseNumberTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.ReverseNumberTest
+[INFO] Running com.thealgorithms.maths.JosephusProblemTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.JosephusProblemTest
+[INFO] Running com.thealgorithms.maths.SieveOfEratosthenesTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.SieveOfEratosthenesTest
+[INFO] Running com.thealgorithms.maths.LowestBasePalindromeTest
+[INFO] Tests run: 51, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.maths.LowestBasePalindromeTest
+[INFO] Running com.thealgorithms.maths.FFTTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.FFTTest
+[INFO] Running com.thealgorithms.maths.FastExponentiationTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.FastExponentiationTest
+[INFO] Running com.thealgorithms.maths.QuadraticEquationSolverTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.QuadraticEquationSolverTest
+[INFO] Running com.thealgorithms.maths.KrishnamurthyNumberTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.KrishnamurthyNumberTest
+[INFO] Running com.thealgorithms.maths.VolumeTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.VolumeTest
+[INFO] Running com.thealgorithms.maths.LongDivisionTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.LongDivisionTest
+[INFO] Running com.thealgorithms.maths.UniformNumbersTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.UniformNumbersTest
+[INFO] Running com.thealgorithms.maths.NumberOfDigitsTest
+[INFO] Tests run: 44, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.maths.NumberOfDigitsTest
+[INFO] Running com.thealgorithms.maths.GoldbachConjectureTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.GoldbachConjectureTest
+[INFO] Running com.thealgorithms.maths.SquareRootwithBabylonianMethodTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.SquareRootwithBabylonianMethodTest
+[INFO] Running com.thealgorithms.maths.ZellersCongruenceTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.maths.ZellersCongruenceTest
+[INFO] Running com.thealgorithms.maths.GermainPrimeAndSafePrimeTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.GermainPrimeAndSafePrimeTest
+[INFO] Running com.thealgorithms.maths.BellNumbersTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.BellNumbersTest
+[INFO] Running com.thealgorithms.maths.SumOfOddNumbersTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.SumOfOddNumbersTest
+[INFO] Running com.thealgorithms.maths.DistanceBetweenTwoPointsTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.DistanceBetweenTwoPointsTest
+[INFO] Running com.thealgorithms.maths.PadovanSequenceTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.PadovanSequenceTest
+[INFO] Running com.thealgorithms.maths.KaprekarNumbersTest
+[INFO] Tests run: 29, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.019 s -- in com.thealgorithms.maths.KaprekarNumbersTest
+[INFO] Running com.thealgorithms.maths.NonRepeatingElementTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.NonRepeatingElementTest
+[INFO] Running com.thealgorithms.maths.FibonacciNumberCheckTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.FibonacciNumberCheckTest
+[INFO] Running com.thealgorithms.maths.FactorialTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.FactorialTest
+[INFO] Running com.thealgorithms.maths.KeithNumberTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.KeithNumberTest
+[INFO] Running com.thealgorithms.maths.AliquotSumTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.AliquotSumTest
+[INFO] Running com.thealgorithms.maths.MathBuilderTest
+MathBuilder Result :: 3000.0
+MathBuilder Result :: 12.24744871391589
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.MathBuilderTest
+[INFO] Running com.thealgorithms.maths.MedianTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.MedianTest
+[INFO] Running com.thealgorithms.maths.FindMinRecursionTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.FindMinRecursionTest
+[INFO] Running com.thealgorithms.maths.GaussianTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.GaussianTest
+[INFO] Running com.thealgorithms.maths.HarshadNumberTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.HarshadNumberTest
+[INFO] Running com.thealgorithms.maths.AverageTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.AverageTest
+[INFO] Running com.thealgorithms.maths.StandardScoreTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.StandardScoreTest
+[INFO] Running com.thealgorithms.maths.LeastCommonMultipleTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.LeastCommonMultipleTest
+[INFO] Running com.thealgorithms.maths.FrizzyNumberTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.FrizzyNumberTest
+[INFO] Running com.thealgorithms.maths.SmithNumberTest
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.SmithNumberTest
+[INFO] Running com.thealgorithms.maths.SolovayStrassenPrimalityTestTest
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.SolovayStrassenPrimalityTestTest
+[INFO] Running com.thealgorithms.maths.VampireNumberTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.VampireNumberTest
+[INFO] Running com.thealgorithms.maths.PerfectSquareTest
+[INFO] Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.PerfectSquareTest
+[INFO] Running com.thealgorithms.maths.SigmoidActivationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.SigmoidActivationTest
+[INFO] Running com.thealgorithms.maths.PythagoreanTripleTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.PythagoreanTripleTest
+[INFO] Running com.thealgorithms.maths.HeronsFormulaTest
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.HeronsFormulaTest
+[INFO] Running com.thealgorithms.maths.AreaTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.maths.AreaTest
+[INFO] Running com.thealgorithms.maths.TwinPrimeTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.TwinPrimeTest
+[INFO] Running com.thealgorithms.maths.SquareFreeIntegerTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.thealgorithms.maths.SquareFreeIntegerTest
+[INFO] Running com.thealgorithms.maths.JugglerSequenceTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.JugglerSequenceTest
+[INFO] Running com.thealgorithms.maths.FindKthNumberTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.FindKthNumberTest
+[INFO] Running com.thealgorithms.maths.FriendlyNumberTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.FriendlyNumberTest
+[INFO] Running com.thealgorithms.maths.PiApproximationTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in com.thealgorithms.maths.PiApproximationTest
+[INFO] Running com.thealgorithms.maths.SociableNumberTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.SociableNumberTest
+[INFO] Running com.thealgorithms.maths.NthUglyNumberTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.thealgorithms.maths.NthUglyNumberTest
+[INFO] Running com.thealgorithms.maths.CatalanNumbersTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.CatalanNumbersTest
+[INFO] Running com.thealgorithms.maths.SecondMinMaxTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.SecondMinMaxTest
+[INFO] Running com.thealgorithms.maths.ParseIntegerTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.ParseIntegerTest
+[INFO] Running com.thealgorithms.maths.SumOfDigitsTest
+[INFO] Tests run: 18, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.SumOfDigitsTest
+[INFO] Running com.thealgorithms.maths.DeterminantOfMatrixTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.DeterminantOfMatrixTest
+[INFO] Running com.thealgorithms.maths.JacobsthalNumberTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.JacobsthalNumberTest
+[INFO] Running com.thealgorithms.maths.LinearDiophantineEquationsSolverTest
+[INFO] Tests run: 23, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.maths.LinearDiophantineEquationsSolverTest
+[INFO] Running com.thealgorithms.maths.AutomorphicNumberTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.AutomorphicNumberTest
+[INFO] Running com.thealgorithms.maths.FindMinTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.FindMinTest
+[INFO] Running com.thealgorithms.maths.PerfectCubeTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.PerfectCubeTest
+[INFO] Running com.thealgorithms.maths.NumberPersistenceTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.NumberPersistenceTest
+[INFO] Running com.thealgorithms.maths.SieveOfAtkinTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.SieveOfAtkinTest
+[INFO] Running com.thealgorithms.maths.HappyNumberTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.HappyNumberTest
+[INFO] Running com.thealgorithms.maths.ComplexNumberMultiplyTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.ComplexNumberMultiplyTest
+[INFO] Running com.thealgorithms.maths.PollardRhoTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.PollardRhoTest
+[INFO] Running com.thealgorithms.maths.FibonacciJavaStreamsTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.FibonacciJavaStreamsTest
+[INFO] Running com.thealgorithms.maths.SumWithoutArithmeticOperatorsTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.SumWithoutArithmeticOperatorsTest
+[INFO] Running com.thealgorithms.maths.MinValueTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.MinValueTest
+[INFO] Running com.thealgorithms.maths.BinaryPowTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.BinaryPowTest
+[INFO] Running com.thealgorithms.maths.TestArmstrong
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.TestArmstrong
+[INFO] Running com.thealgorithms.maths.AbsoluteValueTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.AbsoluteValueTest
+[INFO] Running com.thealgorithms.maths.prime.MillerRabinPrimalityCheckTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.prime.MillerRabinPrimalityCheckTest
+[INFO] Running com.thealgorithms.maths.prime.MobiusFunctionTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.maths.prime.MobiusFunctionTest
+[INFO] Running com.thealgorithms.maths.prime.PrimeCheckTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.prime.PrimeCheckTest
+[INFO] Running com.thealgorithms.maths.prime.PrimeFactorizationTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.maths.prime.PrimeFactorizationTest
+[INFO] Running com.thealgorithms.maths.prime.LiouvilleLambdaFunctionTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.prime.LiouvilleLambdaFunctionTest
+[INFO] Running com.thealgorithms.maths.SumOfArithmeticSeriesTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.SumOfArithmeticSeriesTest
+[INFO] Running com.thealgorithms.maths.DisariumNumberTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.DisariumNumberTest
+[INFO] Running com.thealgorithms.maths.GCDRecursionTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.GCDRecursionTest
+[INFO] Running com.thealgorithms.maths.AbsoluteMaxTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.AbsoluteMaxTest
+[INFO] Running com.thealgorithms.maths.ConvolutionTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.maths.ConvolutionTest
+[INFO] Running com.thealgorithms.maths.PowerOfFourTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.PowerOfFourTest
+[INFO] Running com.thealgorithms.maths.ADTFractionTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.maths.ADTFractionTest
+[INFO] Running com.thealgorithms.maths.PowerUsingRecursionTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.PowerUsingRecursionTest
+[INFO] Running com.thealgorithms.maths.ChineseRemainderTheoremTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.maths.ChineseRemainderTheoremTest
+[INFO] Running com.thealgorithms.audiofilters.IIRFilterTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.audiofilters.IIRFilterTest
+[INFO] Running com.thealgorithms.audiofilters.EMAFilterTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.audiofilters.EMAFilterTest
+[INFO] Running com.thealgorithms.geometry.ConvexHullTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.geometry.ConvexHullTest
+[INFO] Running com.thealgorithms.geometry.PointTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.geometry.PointTest
+[INFO] Running com.thealgorithms.geometry.WusLineTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.geometry.WusLineTest
+[INFO] Running com.thealgorithms.geometry.MidpointEllipseTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.geometry.MidpointEllipseTest
+[INFO] Running com.thealgorithms.geometry.GrahamScanTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.geometry.GrahamScanTest
+[INFO] Running com.thealgorithms.geometry.BentleyOttmannTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.thealgorithms.geometry.BentleyOttmannTest
+[INFO] Running com.thealgorithms.geometry.MidpointCircleTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.geometry.MidpointCircleTest
+[INFO] Running com.thealgorithms.geometry.DDALineTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.geometry.DDALineTest
+[INFO] Running com.thealgorithms.geometry.BresenhamLineTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.geometry.BresenhamLineTest
+[INFO] Running com.thealgorithms.geometry.LineIntersectionTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.geometry.LineIntersectionTest
+[INFO] Running com.thealgorithms.geometry.HaversineTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.geometry.HaversineTest
+[INFO] Running com.thealgorithms.physics.SnellLawTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.physics.SnellLawTest
+[INFO] Running com.thealgorithms.physics.ElasticCollision2DTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.physics.ElasticCollision2DTest
+[INFO] Running com.thealgorithms.physics.KinematicsTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.physics.KinematicsTest
+[INFO] Running com.thealgorithms.physics.GroundToGroundProjectileMotionTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.physics.GroundToGroundProjectileMotionTest
+[INFO] Running com.thealgorithms.physics.RelativityTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.physics.RelativityTest
+[INFO] Running DampedOscillator — unit tests
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in DampedOscillator — unit tests
+[INFO] Running com.thealgorithms.physics.GravitationTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.physics.GravitationTest
+[INFO] Running com.thealgorithms.physics.ProjectileMotionTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.physics.ProjectileMotionTest
+[INFO] Running com.thealgorithms.physics.CoulombsLawTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.physics.CoulombsLawTest
+[INFO] Running com.thealgorithms.physics.ThinLensTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.physics.ThinLensTest
+[INFO] Running com.thealgorithms.physics.SimplePendulumRK4Test
+[INFO] Tests run: 21, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.physics.SimplePendulumRK4Test
+[INFO] Running com.thealgorithms.dynamicprogramming.KadaneAlgorithmTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.KadaneAlgorithmTest
+[INFO] Running com.thealgorithms.dynamicprogramming.SubsetSumTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.dynamicprogramming.SubsetSumTest
+[INFO] Running com.thealgorithms.dynamicprogramming.RegexMatchingTest
+[INFO] Tests run: 36, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.dynamicprogramming.RegexMatchingTest
+[INFO] Running com.thealgorithms.dynamicprogramming.OptimalBinarySearchTreeTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.dynamicprogramming.OptimalBinarySearchTreeTest
+[INFO] Running com.thealgorithms.dynamicprogramming.PalindromicPartitioningTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.PalindromicPartitioningTest
+[INFO] Running com.thealgorithms.dynamicprogramming.KnapsackZeroOneTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.KnapsackZeroOneTest
+[INFO] Running com.thealgorithms.dynamicprogramming.LongestPalindromicSubsequenceTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.dynamicprogramming.LongestPalindromicSubsequenceTest
+[INFO] Running com.thealgorithms.dynamicprogramming.UniqueSubsequencesCountTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.dynamicprogramming.UniqueSubsequencesCountTest
+[INFO] Running com.thealgorithms.dynamicprogramming.LongestCommonSubsequenceTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.LongestCommonSubsequenceTest
+[INFO] Running com.thealgorithms.dynamicprogramming.DPTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.DPTest
+[INFO] Running com.thealgorithms.dynamicprogramming.LevenshteinDistanceTests
+[INFO] Tests run: 26, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.dynamicprogramming.LevenshteinDistanceTests
+[INFO] Running com.thealgorithms.dynamicprogramming.AbbreviationTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.AbbreviationTest
+[INFO] Running com.thealgorithms.dynamicprogramming.LongestAlternatingSubsequenceTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.LongestAlternatingSubsequenceTest
+[INFO] Running com.thealgorithms.dynamicprogramming.ClimbStairsTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.ClimbStairsTest
+[INFO] Running com.thealgorithms.dynamicprogramming.SubsetSumSpaceOptimizedTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.SubsetSumSpaceOptimizedTest
+[INFO] Running com.thealgorithms.dynamicprogramming.PartitionProblemTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.PartitionProblemTest
+[INFO] Running com.thealgorithms.dynamicprogramming.DigitDPTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.DigitDPTest
+[INFO] Running com.thealgorithms.dynamicprogramming.EditDistanceTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.dynamicprogramming.EditDistanceTest
+[INFO] Running com.thealgorithms.dynamicprogramming.NewManShanksPrimeTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.NewManShanksPrimeTest
+[INFO] Running com.thealgorithms.dynamicprogramming.BruteForceKnapsackTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.BruteForceKnapsackTest
+[INFO] Running com.thealgorithms.dynamicprogramming.MaximumSumOfNonAdjacentElementsTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.MaximumSumOfNonAdjacentElementsTest
+[INFO] Running com.thealgorithms.dynamicprogramming.LongestArithmeticSubsequenceTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.dynamicprogramming.LongestArithmeticSubsequenceTest
+[INFO] Running com.thealgorithms.dynamicprogramming.LongestValidParenthesesTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.LongestValidParenthesesTest
+[INFO] Running com.thealgorithms.dynamicprogramming.NeedlemanWunschTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.NeedlemanWunschTest
+[INFO] Running com.thealgorithms.dynamicprogramming.MatrixChainRecursiveTopDownMemoisationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.MatrixChainRecursiveTopDownMemoisationTest
+[INFO] Running com.thealgorithms.dynamicprogramming.LongestIncreasingSubsequenceTests
+[INFO] Tests run: 34, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.dynamicprogramming.LongestIncreasingSubsequenceTests
+[INFO] Running com.thealgorithms.dynamicprogramming.LongestIncreasingSubsequenceNLogNTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.dynamicprogramming.LongestIncreasingSubsequenceNLogNTest
+[INFO] Running com.thealgorithms.dynamicprogramming.LongestPalindromicSubstringTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.LongestPalindromicSubstringTest
+[INFO] Running com.thealgorithms.dynamicprogramming.MinimumSumPartitionTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.MinimumSumPartitionTest
+[INFO] Running com.thealgorithms.dynamicprogramming.AssignmentUsingBitmaskTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.AssignmentUsingBitmaskTest
+[INFO] Running com.thealgorithms.dynamicprogramming.BoardPathTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.dynamicprogramming.BoardPathTest
+[INFO] Running com.thealgorithms.dynamicprogramming.TribonacciTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.TribonacciTest
+[INFO] Running com.thealgorithms.dynamicprogramming.CoinChangeTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.CoinChangeTest
+[INFO] Running com.thealgorithms.dynamicprogramming.UniquePathsTests
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.UniquePathsTests
+[INFO] Running com.thealgorithms.dynamicprogramming.EggDroppingTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in com.thealgorithms.dynamicprogramming.EggDroppingTest
+[INFO] Running com.thealgorithms.dynamicprogramming.TreeMatchingTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.TreeMatchingTest
+[INFO] Running com.thealgorithms.dynamicprogramming.CatalanNumberTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.CatalanNumberTest
+[INFO] Running com.thealgorithms.dynamicprogramming.KnapsackZeroOneTabulationTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.KnapsackZeroOneTabulationTest
+[INFO] Running com.thealgorithms.dynamicprogramming.WineProblemTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.WineProblemTest
+[INFO] Running com.thealgorithms.dynamicprogramming.SubsetCountTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.SubsetCountTest
+[INFO] Running com.thealgorithms.dynamicprogramming.OptimalJobSchedulingTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.OptimalJobSchedulingTest
+[INFO] Running com.thealgorithms.dynamicprogramming.AllConstructTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.AllConstructTest
+[INFO] Running com.thealgorithms.dynamicprogramming.DamerauLevenshteinDistanceTest
+[INFO] Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.dynamicprogramming.DamerauLevenshteinDistanceTest
+[INFO] Running com.thealgorithms.dynamicprogramming.FibonacciTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.FibonacciTest
+[INFO] Running com.thealgorithms.dynamicprogramming.KnapsackTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.dynamicprogramming.KnapsackTest
+[INFO] Running com.thealgorithms.dynamicprogramming.ShortestCommonSupersequenceLengthTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.ShortestCommonSupersequenceLengthTest
+[INFO] Running com.thealgorithms.dynamicprogramming.SumOfSubsetTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.SumOfSubsetTest
+[INFO] Running com.thealgorithms.dynamicprogramming.BoundaryFillTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.BoundaryFillTest
+[INFO] Running com.thealgorithms.dynamicprogramming.SmithWatermanTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.SmithWatermanTest
+[INFO] Running com.thealgorithms.dynamicprogramming.WildcardMatchingTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.WildcardMatchingTest
+[INFO] Running com.thealgorithms.dynamicprogramming.CountFriendsPairingTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.CountFriendsPairingTest
+[INFO] Running com.thealgorithms.dynamicprogramming.MaximumProductSubarrayTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.MaximumProductSubarrayTest
+[INFO] Running com.thealgorithms.dynamicprogramming.KnapsackMemoizationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.KnapsackMemoizationTest
+[INFO] Running com.thealgorithms.dynamicprogramming.RodCuttingTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.dynamicprogramming.RodCuttingTest
+[INFO] Running com.thealgorithms.dynamicprogramming.MinimumPathSumTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.MinimumPathSumTest
+[INFO] Running com.thealgorithms.dynamicprogramming.MatrixChainMultiplicationTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.dynamicprogramming.MatrixChainMultiplicationTest
+[INFO] Running com.thealgorithms.matrix.MedianOfMatrixTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.matrix.MedianOfMatrixTest
+[INFO] Running com.thealgorithms.matrix.MatrixRankTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.matrix.MatrixRankTest
+[INFO] Running com.thealgorithms.matrix.matrixexponentiation.FibonacciTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.matrix.matrixexponentiation.FibonacciTest
+[INFO] Running com.thealgorithms.matrix.SolveSystemTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.matrix.SolveSystemTest
+[INFO] Running com.thealgorithms.matrix.QRDecompositionTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.matrix.QRDecompositionTest
+[INFO] Running com.thealgorithms.matrix.LUDecompositionTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.matrix.LUDecompositionTest
+[INFO] Running com.thealgorithms.matrix.MatrixTransposeTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.matrix.MatrixTransposeTest
+[INFO] Running com.thealgorithms.matrix.MatrixUtilTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.matrix.MatrixUtilTest
+[INFO] Running com.thealgorithms.matrix.PrintAMatrixInSpiralOrderTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.matrix.PrintAMatrixInSpiralOrderTest
+[INFO] Running com.thealgorithms.matrix.StochasticMatrixTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.matrix.StochasticMatrixTest
+[INFO] Running com.thealgorithms.matrix.MatrixMultiplicationTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.matrix.MatrixMultiplicationTest
+[INFO] Running com.thealgorithms.matrix.InverseOfMatrixTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.matrix.InverseOfMatrixTest
+[INFO] Running com.thealgorithms.matrix.MirrorOfMatrixTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.matrix.MirrorOfMatrixTest
+[INFO] Running com.thealgorithms.devutils.entities.ProcessDetailsTest
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.devutils.entities.ProcessDetailsTest
+[INFO] Running com.thealgorithms.puzzlesandgames.WordBoggleTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.puzzlesandgames.WordBoggleTest
+[INFO] Running com.thealgorithms.puzzlesandgames.TowerOfHanoiTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.puzzlesandgames.TowerOfHanoiTest
+[INFO] Running com.thealgorithms.sorts.BubbleSortRecursiveTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.120 s -- in com.thealgorithms.sorts.BubbleSortRecursiveTest
+[INFO] Running com.thealgorithms.sorts.WiggleSortTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.sorts.WiggleSortTest
+[INFO] Running com.thealgorithms.sorts.TopologicalSortTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.sorts.TopologicalSortTest
+[INFO] Running com.thealgorithms.sorts.SortUtilsTest
+[INFO] Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.sorts.SortUtilsTest
+[INFO] Running com.thealgorithms.sorts.WaveSortTest
+[INFO] Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.sorts.WaveSortTest
+[INFO] Running com.thealgorithms.sorts.InsertionSortTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.057 s -- in com.thealgorithms.sorts.InsertionSortTest
+[INFO] Running com.thealgorithms.sorts.SelectionSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.059 s -- in com.thealgorithms.sorts.SelectionSortTest
+[INFO] Running com.thealgorithms.sorts.BinaryInsertionSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.043 s -- in com.thealgorithms.sorts.BinaryInsertionSortTest
+[INFO] Running com.thealgorithms.sorts.BitonicSortTest
+[INFO] Tests run: 39, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.039 s -- in com.thealgorithms.sorts.BitonicSortTest
+[INFO] Running com.thealgorithms.sorts.StalinSortTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.sorts.StalinSortTest
+[INFO] Running com.thealgorithms.sorts.ShellSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.thealgorithms.sorts.ShellSortTest
+[INFO] Running com.thealgorithms.sorts.DualPivotQuickSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.sorts.DualPivotQuickSortTest
+[INFO] Running com.thealgorithms.sorts.PatienceSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.thealgorithms.sorts.PatienceSortTest
+[INFO] Running com.thealgorithms.sorts.BubbleSortTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.sorts.BubbleSortTest
+[INFO] Running com.thealgorithms.sorts.ConcurrentMergeSortTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.027 s -- in com.thealgorithms.sorts.ConcurrentMergeSortTest
+[INFO] Running com.thealgorithms.sorts.TimSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.sorts.TimSortTest
+[INFO] Running com.thealgorithms.sorts.HeapSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.sorts.HeapSortTest
+[INFO] Running com.thealgorithms.sorts.IntrospectiveSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.sorts.IntrospectiveSortTest
+[INFO] Running com.thealgorithms.sorts.PancakeSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.042 s -- in com.thealgorithms.sorts.PancakeSortTest
+[INFO] Running com.thealgorithms.sorts.SwapSortTest
+[INFO] Tests run: 39, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 s -- in com.thealgorithms.sorts.SwapSortTest
+[INFO] Running com.thealgorithms.sorts.BucketSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in com.thealgorithms.sorts.BucketSortTest
+[INFO] Running com.thealgorithms.sorts.SelectionSortRecursiveTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.054 s -- in com.thealgorithms.sorts.SelectionSortRecursiveTest
+[INFO] Running com.thealgorithms.sorts.StrandSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in com.thealgorithms.sorts.StrandSortTest
+[INFO] Running com.thealgorithms.sorts.PigeonholeSortTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.sorts.PigeonholeSortTest
+[INFO] Running com.thealgorithms.sorts.QuickSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.sorts.QuickSortTest
+[INFO] Running com.thealgorithms.sorts.RadixSortTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.sorts.RadixSortTest
+[INFO] Running com.thealgorithms.sorts.OddEvenSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in com.thealgorithms.sorts.OddEvenSortTest
+[INFO] Running com.thealgorithms.sorts.LibrarySortTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.sorts.LibrarySortTest
+[INFO] Running com.thealgorithms.sorts.SlowSortTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.sorts.SlowSortTest
+[INFO] Running com.thealgorithms.sorts.MergeSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.sorts.MergeSortTest
+[INFO] Running com.thealgorithms.sorts.TreeSortTest
+[INFO] Tests run: 44, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.007 s -- in com.thealgorithms.sorts.TreeSortTest
+[INFO] Running com.thealgorithms.sorts.TournamentSortTest
+[INFO] Tests run: 39, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.sorts.TournamentSortTest
+[INFO] Running com.thealgorithms.sorts.StoogeSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.136 s -- in com.thealgorithms.sorts.StoogeSortTest
+[INFO] Running com.thealgorithms.sorts.ExchangeSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.048 s -- in com.thealgorithms.sorts.ExchangeSortTest
+[INFO] Running com.thealgorithms.sorts.MergeSortRecursiveTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.sorts.MergeSortRecursiveTest
+[INFO] Running com.thealgorithms.sorts.BeadSortTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.sorts.BeadSortTest
+[INFO] Running com.thealgorithms.sorts.SmoothSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.thealgorithms.sorts.SmoothSortTest
+[INFO] Running com.thealgorithms.sorts.CocktailShakerSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.082 s -- in com.thealgorithms.sorts.CocktailShakerSortTest
+[INFO] Running com.thealgorithms.sorts.PriorityQueueSortTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.sorts.PriorityQueueSortTest
+[INFO] Running com.thealgorithms.sorts.CombSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.004 s -- in com.thealgorithms.sorts.CombSortTest
+[INFO] Running com.thealgorithms.sorts.CountingSortTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.sorts.CountingSortTest
+[INFO] Running com.thealgorithms.sorts.GnomeSortTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.sorts.GnomeSortTest
+[INFO] Running com.thealgorithms.sorts.FlashSortTest
+[INFO] Tests run: 200, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.161 s -- in com.thealgorithms.sorts.FlashSortTest
+[INFO] Running com.thealgorithms.sorts.DutchNationalFlagSortTest
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.sorts.DutchNationalFlagSortTest
+[INFO] Running com.thealgorithms.sorts.DarkSortTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.sorts.DarkSortTest
+[INFO] Running com.thealgorithms.sorts.BogoSortTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in com.thealgorithms.sorts.BogoSortTest
+[INFO] Running com.thealgorithms.sorts.MergeSortNoExtraSpaceTest
+[INFO] Tests run: 13, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.sorts.MergeSortNoExtraSpaceTest
+[INFO] Running com.thealgorithms.sorts.AdaptiveMergeSortTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.sorts.AdaptiveMergeSortTest
+[INFO] Running com.thealgorithms.sorts.CycleSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.077 s -- in com.thealgorithms.sorts.CycleSortTest
+[INFO] Running com.thealgorithms.sorts.CircleSortTest
+[INFO] Tests run: 38, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in com.thealgorithms.sorts.CircleSortTest
+[INFO] Running com.thealgorithms.sorts.SortUtilsRandomGeneratorTest
+[INFO] Tests run: 2001, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.129 s -- in com.thealgorithms.sorts.SortUtilsRandomGeneratorTest
+[INFO] Running com.thealgorithms.sorts.SpreadSortTest
+[INFO] Tests run: 44, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in com.thealgorithms.sorts.SpreadSortTest
+[INFO] Running com.thealgorithms.greedyalgorithms.JobSequencingTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.greedyalgorithms.JobSequencingTest
+[INFO] Running com.thealgorithms.greedyalgorithms.StockProfitCalculatorTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.greedyalgorithms.StockProfitCalculatorTest
+[INFO] Running com.thealgorithms.greedyalgorithms.FractionalKnapsackTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.greedyalgorithms.FractionalKnapsackTest
+[INFO] Running com.thealgorithms.greedyalgorithms.MergeIntervalsTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.greedyalgorithms.MergeIntervalsTest
+[INFO] Running com.thealgorithms.greedyalgorithms.MinimizingLatenessTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.greedyalgorithms.MinimizingLatenessTest
+[INFO] Running com.thealgorithms.greedyalgorithms.KCentersTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.greedyalgorithms.KCentersTest
+[INFO] Running com.thealgorithms.greedyalgorithms.EgyptianFractionTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.greedyalgorithms.EgyptianFractionTest
+[INFO] Running com.thealgorithms.greedyalgorithms.OptimalFileMergingTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.greedyalgorithms.OptimalFileMergingTest
+[INFO] Running com.thealgorithms.greedyalgorithms.CoinChangeTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.greedyalgorithms.CoinChangeTest
+[INFO] Running com.thealgorithms.greedyalgorithms.BinaryAdditionTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.greedyalgorithms.BinaryAdditionTest
+[INFO] Running com.thealgorithms.greedyalgorithms.MinimumWaitingTimeTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.greedyalgorithms.MinimumWaitingTimeTest
+[INFO] Running com.thealgorithms.greedyalgorithms.ActivitySelectionTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.greedyalgorithms.ActivitySelectionTest
+[INFO] Running com.thealgorithms.greedyalgorithms.GaleShapleyTest
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.greedyalgorithms.GaleShapleyTest
+[INFO] Running com.thealgorithms.greedyalgorithms.DigitSeparationTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.greedyalgorithms.DigitSeparationTest
+[INFO] Running com.thealgorithms.greedyalgorithms.BandwidthAllocationTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.greedyalgorithms.BandwidthAllocationTest
+[INFO] Running com.thealgorithms.prefixsum.DifferenceArrayTest
+[INFO] Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in com.thealgorithms.prefixsum.DifferenceArrayTest
+[INFO] Running com.thealgorithms.prefixsum.PrefixSumTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.prefixsum.PrefixSumTest
+[INFO] Running com.thealgorithms.prefixsum.RangeSumQueryTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.001 s -- in com.thealgorithms.prefixsum.RangeSumQueryTest
+[INFO] Running com.thealgorithms.prefixsum.SubarraySumEqualsKTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.prefixsum.SubarraySumEqualsKTest
+[INFO] Running com.thealgorithms.prefixsum.PrefixSum2DTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0 s -- in com.thealgorithms.prefixsum.PrefixSum2DTest
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 10269, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO]
+[INFO] --- jacoco:0.8.16:report (generate-code-coverage-report) @ Java ---
+[INFO] Loading execution data file /Users/gaganjaiswal/Documents/Java/target/jacoco.exec
+[INFO] Analyzed bundle 'Java' with 1078 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  33.035 s
+[INFO] Finished at: 2026-11-30T18:59:45+05:30
+[INFO] ------------------------------------------------------------------------
+
+Exit code: 0
