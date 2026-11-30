@@ -1,0 +1,8 @@
+[
+  {"class": "empty (smallest valid)", "input": [],                  "getMiddle": null, "toString": "[]"},
+  {"class": "boundary n=1",           "input": [7],                 "getMiddle": 7,    "toString": "[7]"},
+  {"class": "boundary n=2",           "input": [1, 2],              "getMiddle": 2,    "toString": "[1 -> 2]"},
+  {"class": "ordinary odd n=3",       "input": [1, 2, 3],           "getMiddle": 2,    "toString": "[1 -> 2 -> 3]"},
+  {"class": "ordinary even n=4",      "input": [1, 2, 3, 4],        "getMiddle": 3,    "toString": "[1 -> 2 -> 3 -> 4]"},
+  {"class": "ordinary odd n=5",       "input": [10, 20, 30, 40, 50],"getMiddle": 30,   "toString": "[10 -> 20 -> 30 -> 40 -> 50]"}
+]
