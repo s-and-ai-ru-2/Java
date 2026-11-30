@@ -7,6 +7,12 @@ import java.util.Objects;
  * When an element is searched, it is automatically moved to the head of the list
  * to optimize subsequent lookups.
  *
+ * insert appends values, including nulls and duplicates. search uses
+ * Objects.equals and moves the first matching node to the head, retaining
+ * the other nodes' relative order and the size. A missing or head match
+ * leaves all links unchanged. getHeadValue returns null for an empty list
+ * or a null head value; isEmpty distinguishes those cases.
+ *
  * @param <E> the type of elements held in this list
  */
 public class SelfOrganizingLinkedList<E> {

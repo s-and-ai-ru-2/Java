@@ -1,0 +1,28 @@
+{
+  "issue": {
+    "id": 6668378025,
+    "url": "https://github.com/s-and-ai-ru-2/Java/issues/46",
+    "title": "Kaashvi Saini (2601010424) — R45-T021: Lock down the contract of SelfOrganizingLinkedList (SelfOrganizingLinkedList.java) [src/main/java/com/thealgorithms/datastructures/lists/SelfOrganizingLinkedList.java]",
+    "issue_number": 46,
+    "body": "<!-- sai-task-v1:R45-T021 -->\n\n## Student: Kaashvi Saini (2601010424)\n\n**Task:** R45-T021 · 1 of 5\n**Repository:** https://github.com/s-and-ai-ru-2/Java\n**Assigned working branch:** `student/2601010424`\n\n## Goal\n\nWork on src/main/java/com/thealgorithms/datastructures/lists/SelfOrganizingLinkedList.java. Create focused regression tests for `SelfOrganizingLinkedList` using the stated fixture. Test returned values and any observable mutation separately. Fixture: Construct three distinct nodes A→B→C and the smallest supported list. Check values and node links separately so a value-only comparison cannot hide a broken link.\n\n## Steps\n\n1. Read src/main/java/com/thealgorithms/datastructures/lists/SelfOrganizingLinkedList.java, especially `SelfOrganizingLinkedList` near line 32. Record its public inputs, result, mutation behavior and any external dependencies before changing it.\n2. Write independent expected results for the fixture before running the source. Run the baseline and explain any mismatch without assuming the implementation is correct.\n3. Add a regression per distinct behavior; assert contents rather than just successful execution.\n4. Implement work/R45-T021/check.py as a focused runner that executes the new checks and propagates failures. Native check to incorporate: mvn test (JDK 21 as specified in pom.xml); use JUnit in the corresponding src/test/java package. Record the actual command and nonzero test count.\n5. Create the checks specified below and run `python3 work/R45-T021/check.py`. Save inputs, expected versus actual results and tool versions in work/R45-T021/; a check must exit non-zero when an assertion fails.\n6. Commit the repository change on branch R45-T021; prepare a PR to the organisation fork explaining the result and linking the checks. Keep each task independently reviewable. Remove work/R45-T021/ from a later upstream branch.\n\n## Done when\n\n☐ The checked behavior is tied to `SelfOrganizingLinkedList` in src/main/java/com/thealgorithms/datastructures/lists/SelfOrganizingLinkedList.java; every assertion has an explicit expected value.\n☐ Construct three distinct nodes A→B→C and the smallest supported list. Check values and node links separately so a value-only comparison cannot hide a broken link.\n☐ Existing supported behavior and the public interface are preserved unless a failing regression demonstrates and documents a defect.\n☐ The tests cover ordinary input, a smallest supported input and a repeated-value or equivalent domain boundary; each reports expected and actual results.\n\n<details>\n<summary>Additional task guidance</summary>\n\n\nAdditional curated task guidance\n\nItem:\nsrc/main/java/com/thealgorithms/datastructures/lists/SelfOrganizingLinkedList.java\n\nTask type:\nContract regression tests\n\nCode change (goes into the PR):\nAdd focused tests in the repository’s existing test layout for src/main/java/com/thealgorithms/datastructures/lists/SelfOrganizingLinkedList.java; add a concise input/output contract beside `SelfOrganizingLinkedList`.\n\nAutomated check:\npython3 work/R45-T021/check.py\n\nPrerequisites:\nJDK 21, Maven and Python 3.\n\nUpstream PR rules:\nFollow the Java style and Maven checks. The project does not accept standalone LeetCode problem additions; a new feature requires an upstream issue first. Submit coursework to the organisation fork first; keep work/ evidence out of any later upstream PR. Upstream acceptance is not a grading requirement. Policy: https://github.com/TheAlgorithms/Java/blob/6edd2d878947c7fb08a6f3286b316eca09fe9200/CONTRIBUTING.md\n\nSource (pinned):\nhttps://github.com/TheAlgorithms/Java/blob/6edd2d878947c7fb08a6f3286b316eca09fe9200/src/main/java/com/thealgorithms/datastructures/lists/SelfOrganizingLinkedList.java#L32\n\nChange:\nReplaces the shared task template with an item-specific contribution brief.\n\nPR destination:\nUpstream candidate after review\n\n\n</details>\n\n## Submission checklist\n\n- [ ] Complete this task and its checks.\n- [ ] Add the required evidence and link your pull request here.\n- [ ] Select this **S-AI-Projects fork** as the PR base repository.\n- [ ] Request instructor review.\n\nKeep this PR focused on this task. Do not submit assignment PRs to the upstream repository.",
+    "state": "open",
+    "user": {
+      "login": "jashanpreetsingh-newton",
+      "name": "jashanpreetsingh-newton",
+      "email": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/296424938?v=4",
+      "id": 296424938
+    },
+    "assignees": null,
+    "labels": null,
+    "milestone": null,
+    "state_reason": null,
+    "comments": 0,
+    "created_at": "2026-11-28T16:38:44Z",
+    "updated_at": "2026-11-28T16:38:44Z",
+    "closed_at": null,
+    "display_url": "https://github.com/s-and-ai-ru-2/Java/issues/46",
+    "display_title": "Kaashvi Saini (2601010424) — R45-T021: Lock down the contract of SelfOrganizingLinkedList (SelfOrganizingLinkedList.java) [src/main/java/com/thealgorithms/datastructures/lists/SelfOrganizingLinkedList.java]"
+  },
+  "comments": []
+}
