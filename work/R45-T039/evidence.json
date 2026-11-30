@@ -1,0 +1,103 @@
+{
+  "commands": [
+    "mvn test",
+    "javac -cp target/classes -d <temporary-directory> work/R45-T039/GrahamScanExperiment.java",
+    "java -cp target/classes:<temporary-directory> GrahamScanExperiment"
+  ],
+  "java": "openjdk version \"21.0.13.1\" 2026-11-17",
+  "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)",
+  "python": "Python 3.9.6",
+  "test_summary": {
+    "tests": 10267,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "fixtures": [
+    {
+      "input": [
+        [
+          2,
+          3
+        ]
+      ],
+      "expected": "[(2, 3)]",
+      "actual": "[(2, 3)]"
+    },
+    {
+      "input": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "expected": "[(0, 0), (3, 1), (4, 4), (0, 3)]",
+      "actual": "[(0, 0), (3, 1), (4, 4), (0, 3)]"
+    }
+  ],
+  "source_preconditions": [
+    "GrahamScan.java:25-28 sorts the input by natural order and then polar order.",
+    "GrahamScan.java:55-62 scans sorted points while popping non-hull turns."
+  ],
+  "experiment": {
+    "input_size_variable": "n = number of unique input points",
+    "generation": "Java Random with fixed seed 39036 + n; unique integral coordinates in [-10000, 10000] for x and y",
+    "timed_region": "new GrahamScan(freshPoints) only; compilation, JVM startup, input generation, output checks, and I/O are outside the timed interval",
+    "correctness": "Each returned hull contains only input points, encloses all input points, and is identical across five fresh equivalent inputs.",
+    "results": {
+      "seed": 39036,
+      "repetitions": 5,
+      "sizes": [
+        {
+          "n": 128,
+          "median_ns": 149750,
+          "min_ns": 109125,
+          "max_ns": 2544459,
+          "hull_size": 15
+        },
+        {
+          "n": 512,
+          "median_ns": 425708,
+          "min_ns": 366083,
+          "max_ns": 483125,
+          "hull_size": 17
+        },
+        {
+          "n": 2048,
+          "median_ns": 783791,
+          "min_ns": 658084,
+          "max_ns": 1483208,
+          "hull_size": 23
+        }
+      ]
+    }
+  }
+}

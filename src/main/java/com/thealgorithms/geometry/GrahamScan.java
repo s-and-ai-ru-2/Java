@@ -6,8 +6,11 @@ import java.util.Stack;
 
 /**
  * A Java program that computes the convex hull using the Graham Scan algorithm.
- * The time complexity is O(n) in the best case and O(n log(n)) in the worst case.
- * The space complexity is O(n).
+ * For n input points, the two object-array sorting passes take O(n log n) time
+ * in the worst case, and the scan takes O(n): each point is pushed once and
+ * removed at most once. The total worst-case time is O(n log n). If both
+ * sorting passes encounter already ordered runs, their adaptive behavior makes
+ * the best case O(n). The space complexity is O(n).
  * This algorithm is applicable only to integral coordinates.
  *
  * References:
