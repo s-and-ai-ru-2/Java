@@ -20,6 +20,15 @@ public final class MirrorOfMatrix {
     private MirrorOfMatrix() {
     }
 
+    /**
+     * Mirrors each row of a nonempty rectangular matrix into newly allocated rows.
+     * For example, {{1, 2, 3}, {4, 0, 6}} becomes {{3, 2, 1}, {6, 0, 4}}:
+     * row order stays fixed, and each row's columns are reflected horizontally.
+     * The input and its dimensions are unchanged; square matrices are not required.
+     *
+     * @param originalMatrix the matrix validated by MatrixUtil.validateInputMatrix
+     * @return a separate matrix containing the reflected rows
+     */
     public static double[][] mirrorMatrix(final double[][] originalMatrix) {
         MatrixUtil.validateInputMatrix(originalMatrix);
 
