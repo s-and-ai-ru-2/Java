@@ -18,9 +18,12 @@ public final class StrandSort implements SortAlgorithm {
      */
     @Override
     public <T extends Comparable<T>> T[] sort(T[] array) {
-        List<T> unsortedList = new ArrayList<>(Arrays.asList(array));
-        List<T> sortedList = strandSort(unsortedList);
+        List<T> remainingElements = createWorkingList(array);
+        List<T> sortedList = strandSort(remainingElements);
         return sortedList.toArray(array);
+    }
+    private static <T> List<T> createWorkingList(T[] array) {
+        return new ArrayList<>(Arrays.asList(array));
     }
 
     /**
