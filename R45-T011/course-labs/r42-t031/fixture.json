@@ -1,0 +1,18 @@
+{
+  "_label": "SYNTHETIC CPU smoke fixture. NOT Kuzushiji-MNIST. Pipeline verification only; not evidence of real-world performance.",
+  "schema": {
+    "record_id": "non-empty str, unique across the dataset",
+    "group_id": "non-empty str; all records of a group stay in one split",
+    "pixels": "4x4 nested list of int in [0, 255] (grayscale)",
+    "label": "int in {0, 1}; 0 = all-zero image, 1 = white diagonal"
+  },
+  "splits": {"train": ["g1"], "validation": ["g2"], "test": ["g3"]},
+  "records": [
+    {"record_id": "r1", "group_id": "g1", "label": 0, "pixels": [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]]},
+    {"record_id": "r2", "group_id": "g1", "label": 1, "pixels": [[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]]},
+    {"record_id": "r3", "group_id": "g2", "label": 0, "pixels": [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]]},
+    {"record_id": "r4", "group_id": "g2", "label": 1, "pixels": [[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]]},
+    {"record_id": "r5", "group_id": "g3", "label": 0, "pixels": [[0,0,0,0],[0,0,0,0],[0,0,0,0],[0,0,0,0]]},
+    {"record_id": "r6", "group_id": "g3", "label": 1, "pixels": [[255,0,0,0],[0,255,0,0],[0,0,255,0],[0,0,0,255]]}
+  ]
+}
