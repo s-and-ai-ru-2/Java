@@ -1,0 +1,28 @@
+{
+  "issue": {
+    "id": 6668385572,
+    "url": "https://github.com/s-and-ai-ru-2/Java/issues/47",
+    "title": "Kaashvi Saini (2601010424) — R45-T022: Define the supported boundaries of LongestCommonSubstring (LongestCommonSubstring.java) [src/main/java/com/thealgorithms/strings/LongestCommonSubstring.java]",
+    "issue_number": 47,
+    "body": "<!-- sai-task-v1:R45-T022 -->\n\n## Student: Kaashvi Saini (2601010424)\n\n**Task:** R45-T022 · 2 of 5\n**Repository:** https://github.com/s-and-ai-ru-2/Java\n**Assigned working branch:** `student/2601010424`\n\n## Goal\n\nWork on src/main/java/com/thealgorithms/strings/LongestCommonSubstring.java. Identify the smallest supported domain around `LongestCommonSubstring` and make its boundary behavior explicit. Build a tree with keys 4, 2, 6, 1, 3, 5 and 7; exercise the named operation at the root and at a leaf. Use the existing node type. Fixture: Build a tree with keys 4, 2, 6, 1, 3, 5 and 7; exercise the named operation at the root and at a leaf. Use the existing node type.\n\n## Steps\n\n1. Read src/main/java/com/thealgorithms/strings/LongestCommonSubstring.java, especially `LongestCommonSubstring` near line 15. Record its public inputs, result, mutation behavior and any external dependencies before changing it.\n2. Partition inputs into valid interior, valid boundary and explicitly unsupported values. Do not add rejection rules for behavior the source leaves undefined.\n3. Place one test on each side of a documented boundary, including the exact exception or sentinel only when specified.\n4. Implement work/R45-T022/check.py as a focused runner that executes the new checks and propagates failures. Native check to incorporate: mvn test (JDK 21 as specified in pom.xml); use JUnit in the corresponding src/test/java package. Record the actual command and nonzero test count.\n5. Create the checks specified below and run `python3 work/R45-T022/check.py`. Save inputs, expected versus actual results and tool versions in work/R45-T022/; a check must exit non-zero when an assertion fails.\n6. Commit the repository change on branch R45-T022; prepare a PR to the organisation fork explaining the result and linking the checks. Keep each task independently reviewable. Remove work/R45-T022/ from a later upstream branch.\n\n## Done when\n\n☐ The checked behavior is tied to `LongestCommonSubstring` in src/main/java/com/thealgorithms/strings/LongestCommonSubstring.java; every assertion has an explicit expected value.\n☐ Build a tree with keys 4, 2, 6, 1, 3, 5 and 7; exercise the named operation at the root and at a leaf. Use the existing node type.\n☐ Existing supported behavior and the public interface are preserved unless a failing regression demonstrates and documents a defect.\n☐ The boundary table cites the source contract, and every supported boundary is asserted.\n☐ No arbitrary TypeError/RangeError policy is imposed across unrelated functions.\n\n<details>\n<summary>Additional task guidance</summary>\n\n\nAdditional curated task guidance\n\nItem:\nsrc/main/java/com/thealgorithms/strings/LongestCommonSubstring.java\n\nTask type:\nBoundary cases\n\nCode change (goes into the PR):\nsrc/main/java/com/thealgorithms/strings/LongestCommonSubstring.java: document the supported boundary and add focused boundary tests; change guards only where the documented contract requires them.\n\nAutomated check:\npython3 work/R45-T022/check.py\n\nPrerequisites:\nJDK 21, Maven and Python 3.\n\nUpstream PR rules:\nFollow the Java style and Maven checks. The project does not accept standalone LeetCode problem additions; a new feature requires an upstream issue first. Submit coursework to the organisation fork first; keep work/ evidence out of any later upstream PR. Upstream acceptance is not a grading requirement. Policy: https://github.com/TheAlgorithms/Java/blob/6edd2d878947c7fb08a6f3286b316eca09fe9200/CONTRIBUTING.md\n\nSource (pinned):\nhttps://github.com/TheAlgorithms/Java/blob/6edd2d878947c7fb08a6f3286b316eca09fe9200/src/main/java/com/thealgorithms/strings/LongestCommonSubstring.java#L15\n\nChange:\nReplaces the shared task template with an item-specific contribution brief.\n\nPR destination:\nUpstream candidate after review\n\n\n</details>\n\n## Submission checklist\n\n- [ ] Complete this task and its checks.\n- [ ] Add the required evidence and link your pull request here.\n- [ ] Select this **S-AI-Projects fork** as the PR base repository.\n- [ ] Request instructor review.\n\nKeep this PR focused on this task. Do not submit assignment PRs to the upstream repository.",
+    "state": "open",
+    "user": {
+      "login": "jashanpreetsingh-newton",
+      "name": "jashanpreetsingh-newton",
+      "email": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/296424938?v=4",
+      "id": 296424938
+    },
+    "assignees": null,
+    "labels": null,
+    "milestone": null,
+    "state_reason": null,
+    "comments": 0,
+    "created_at": "2026-11-28T16:39:20Z",
+    "updated_at": "2026-11-28T16:39:20Z",
+    "closed_at": null,
+    "display_url": "https://github.com/s-and-ai-ru-2/Java/issues/47",
+    "display_title": "Kaashvi Saini (2601010424) — R45-T022: Define the supported boundaries of LongestCommonSubstring (LongestCommonSubstring.java) [src/main/java/com/thealgorithms/strings/LongestCommonSubstring.java]"
+  },
+  "comments": []
+}

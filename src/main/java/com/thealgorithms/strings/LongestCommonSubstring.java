@@ -18,6 +18,10 @@ public final class LongestCommonSubstring {
 
     /**
      * Finds the longest common substring of two strings.
+     * Null or empty inputs return an empty string. Matching is case-sensitive
+     * and compares UTF-16 code units, including individual surrogate units.
+     * Equal-length ties retain the earliest occurrence in the first input.
+     * The inputs are not modified.
      *
      * @param a First input string
      * @param b Second input string
