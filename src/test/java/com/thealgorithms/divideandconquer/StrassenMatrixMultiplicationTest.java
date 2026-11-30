@@ -38,4 +38,44 @@ class StrassenMatrixMultiplicationTest {
         int[][] actResult = smm.multiply(a, b);
         assertArrayEquals(expResult, actResult);
     }
+
+    @Test
+    void testR45T029FixturesAndScalingCorrectness() {
+        // 1x1 matrix fixture
+        int[][] a1 = {{7}};
+        int[][] b1 = {{6}};
+        assertArrayEquals(new int[][] {{42}}, smm.multiply(a1, b1));
+
+        // Zero-containing matrix fixtures
+        int[][] aZero = {{0, 2}, {3, 0}};
+        int[][] bZero = {{4, 0}, {0, 5}};
+        assertArrayEquals(new int[][] {{0, 10}, {12, 0}}, smm.multiply(aZero, bZero));
+
+        int[][] allZeros = {{0, 0}, {0, 0}};
+        int[][] nonZero = {{1, 2}, {3, 4}};
+        assertArrayEquals(new int[][] {{0, 0}, {0, 0}}, smm.multiply(allZeros, nonZero));
+
+        // Deterministic seeded 16x16 correctness check against naive O(n^3) multiplication
+        int n = 16;
+        java.util.Random rng = new java.util.Random(2601010381L);
+        int[][] a16 = new int[n][n];
+        int[][] b16 = new int[n][n];
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n; j++) {
+                a16[i][j] = rng.nextInt(21) - 10;
+                b16[i][j] = rng.nextInt(21) - 10;
+            }
+        }
+        int[][] expected16 = new int[n][n];
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n; j++) {
+                int sum = 0;
+                for (int k = 0; k < n; k++) {
+                    sum += a16[i][k] * b16[k][j];
+                }
+                expected16[i][j] = sum;
+            }
+        }
+        assertArrayEquals(expected16, smm.multiply(a16, b16));
+    }
 }
