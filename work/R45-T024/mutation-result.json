@@ -1,0 +1,30 @@
+{
+  "mutation": "activities[i][1] >= lastEndTime -> activities[i][1] > lastEndTime",
+  "status": "passed",
+  "baseline_exit_code": 0,
+  "tests": 131,
+  "failures": 53,
+  "errors": 0,
+  "skipped": 0,
+  "detected": true,
+  "mutant_maven_exit_code": 1,
+  "small_readable_witness": {
+    "starts": [
+      0,
+      0,
+      2
+    ],
+    "ends": [
+      2,
+      2,
+      3
+    ],
+    "expected": [
+      0,
+      2
+    ],
+    "mutant_expected_by_inspection": [
+      0
+    ]
+  }
+}

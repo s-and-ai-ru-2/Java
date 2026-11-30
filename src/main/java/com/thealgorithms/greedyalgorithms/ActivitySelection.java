@@ -19,6 +19,12 @@ public final class ActivitySelection {
      * with each other, based on their start and end times. Activities are chosen
      * such that no two selected activities overlap.
      *
+     * Requires nonnull arrays, at least one start time, and an end time for
+     * each start time. The input arrays are not modified. The result contains
+     * original indices in ascending finish-time order, retaining input order
+     * for tied finishes. Touching endpoints are compatible. For positive-duration
+     * activities, earliest-finish selection maximizes the compatible count.
+     *
      * @param startTimes Array containing the start times of the activities.
      * @param endTimes   Array containing the end times of the activities.
      * @return A list of indices representing the selected activities that can be
