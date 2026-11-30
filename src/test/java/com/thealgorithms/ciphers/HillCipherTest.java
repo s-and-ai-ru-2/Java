@@ -22,6 +22,18 @@ class HillCipherTest {
     }
 
     @Test
+    void documentedEncryptExampleAndSmallestBlockHaveExpectedOutput() {
+        // Source preconditions: HillCipher.java lines 28-32 normalize input and validate
+        // the matrix; lines 38-54 transform each block and pad an incomplete final block.
+        HillCipher cipher = new HillCipher();
+        int[][] exampleKey = {{3, 3}, {2, 5}};
+        int[][] smallestKey = {{1}};
+
+        assertEquals("HIAT", cipher.encrypt("HELP", exampleKey));
+        assertEquals("A", cipher.encrypt("A", smallestKey));
+    }
+
+    @Test
     void hillCipherDecryptTest() {
         // given
         String cipherText = "POH"; // Ciphertext message

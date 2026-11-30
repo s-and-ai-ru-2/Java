@@ -1,8 +1,32 @@
 package com.thealgorithms.ciphers;
 
+/**
+ * Encrypts and decrypts text with the Hill cipher.
+ *
+ * <p>For example, with {@code {{3, 3}, {2, 5}}}, the block {@code HE} becomes
+ * {@code HI}: {@code (7, 4)} maps to {@code ((3*7 + 3*4) mod 26,
+ * (2*7 + 5*4) mod 26) = (7, 8)}. The next block {@code LP} becomes
+ * {@code AT}: {@code (11, 15)} maps to {@code (0, 19)}. Therefore
+ * {@code HELP} encrypts to {@code HIAT}.
+ *
+ * <pre>{@code
+ * HillCipher cipher = new HillCipher();
+ * int[][] key = {{3, 3}, {2, 5}};
+ * if (!"HIAT".equals(cipher.encrypt("HELP", key))) {
+ *     throw new AssertionError("Expected HIAT");
+ * }
+ * }</pre>
+ */
 public class HillCipher {
 
-    // Encrypts the message using the key matrix
+    /**
+     * Encrypts the message using the key matrix. A final incomplete block is
+     * padded with {@code X}.
+     *
+     * @param message plaintext to encrypt
+     * @param keyMatrix square encryption matrix whose determinant is nonzero modulo 26
+     * @return uppercase ciphertext
+     */
     public String encrypt(String message, int[][] keyMatrix) {
         message = message.toUpperCase().replaceAll("[^A-Z]", "");
         int matrixSize = keyMatrix.length;

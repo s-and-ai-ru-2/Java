@@ -1,0 +1,43 @@
+{
+  "command": "mvn test",
+  "java": "openjdk version \"21.0.13.1\" 2026-11-17",
+  "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)",
+  "python": "Python 3.9.6",
+  "test_summary": {
+    "tests": 10267,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "fixtures": [
+    {
+      "input": "HELP",
+      "key": [
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "expected": "HIAT",
+      "actual": "HIAT"
+    },
+    {
+      "input": "A",
+      "key": [
+        [
+          1
+        ]
+      ],
+      "expected": "A",
+      "actual": "A"
+    }
+  ],
+  "preconditions": [
+    "HillCipher.java:21-26 normalizes input, obtains matrix size, and validates the determinant.",
+    "HillCipher.java:34-50 multiplies each block and pads only an incomplete final block."
+  ]
+}
