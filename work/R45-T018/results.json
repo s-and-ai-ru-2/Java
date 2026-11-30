@@ -1,0 +1,62 @@
+{
+  "task": "R45-T018",
+  "target": "src/main/java/com/thealgorithms/graph/HierholzerAlgorithm.java",
+  "coverageType": "failure-path and absent-result branch coverage",
+  "testedBranches": {
+    "nullGraphCoercedToEmpty": "HierholzerAlgorithm.java:38",
+    "emptyGraphHasEulerian": "HierholzerAlgorithm.java:42",
+    "emptyGraphFindReturnsEmpty": "HierholzerAlgorithm.java:57",
+    "isolatedVertexReturnsSingleton": "HierholzerAlgorithm.java:76-80",
+    "oddDegreeReturnsFalse": "HierholzerAlgorithm.java:47",
+    "disconnectedReturnsFalse": "HierholzerAlgorithm.java:122"
+  },
+  "command": "mvn -B -o test -Dtest=HierholzerAlgorithmTest",
+  "junitSummary": {
+    "testsRun": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "fixtures": [
+    {
+      "description": "null graph -> empty map (HierholzerAlgorithm.java:38)",
+      "passed": true,
+      "preconditionSourceLine": 38
+    },
+    {
+      "description": "empty graph -> hasEulerianCircuit()=true (HierholzerAlgorithm.java:42)",
+      "passed": true,
+      "preconditionSourceLine": 42
+    },
+    {
+      "description": "empty graph -> findEulerianCircuit()=[] (HierholzerAlgorithm.java:57)",
+      "passed": true,
+      "preconditionSourceLine": 57
+    },
+    {
+      "description": "isolated vertex only -> findEulerianCircuit()=[v] (HierholzerAlgorithm.java:76-80)",
+      "passed": true,
+      "preconditionSourceLine": 76
+    },
+    {
+      "description": "graph with odd-degree vertices -> hasEulerianCircuit()=false (HierholzerAlgorithm.java:46-49)",
+      "passed": true,
+      "preconditionSourceLine": 47
+    },
+    {
+      "description": "disconnected graph -> hasEulerianCircuit()=false (HierholzerAlgorithm.java:122-126)",
+      "passed": true,
+      "preconditionSourceLine": 122
+    },
+    {
+      "description": "valid triangle -> findEulerianCircuit() forms closed walk of 4 nodes",
+      "passed": true,
+      "preconditionSourceLine": 55
+    }
+  ],
+  "toolVersions": {
+    "python": "3.9.6",
+    "java": "openjdk version \"21.0.13.1\" 2026-11-17",
+    "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)"
+  }
+}
