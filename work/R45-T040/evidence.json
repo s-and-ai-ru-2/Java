@@ -1,0 +1,41 @@
+{
+  "command": "mvn test",
+  "java": "openjdk version \"21.0.13.1\" 2026-11-17",
+  "maven": "Apache Maven 3.10.2 (61b8bc355f4c4325463c22aa9afe4e7811a290f8)",
+  "python": "Python 3.9.6",
+  "test_summary": {
+    "tests": 10267,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "fixtures": [
+    {
+      "input": [
+        3,
+        7
+      ],
+      "expected": "Optional.empty",
+      "actual": "Optional.empty"
+    },
+    {
+      "input": [
+        5,
+        5,
+        5,
+        2
+      ],
+      "expected": "Optional[5]",
+      "actual": "Optional[5]"
+    }
+  ],
+  "source_preconditions": "BoyerMoore.java:22 accepts int[]; lines 27-33 count and return the optional result; line 79 uses the strict majority boundary.",
+  "protected_condition": "BoyerMoore.java:79 requires 2 * count > totalCount; exactly half is not a majority.",
+  "mutation_check": {
+    "temporary_change": "return 2 * count > totalCount; -> return 2 * count >= totalCount;",
+    "original_assertion": "PASS",
+    "mutant_exit_code": 1,
+    "mutant_assertion_failure": "Exception in thread \"main\" java.lang.AssertionError: exactlyHalfIsNotMajorityAndInputsArePreserved: expected Optional.empty, got Optional[3]\n\tat BoyerMooreMutationCheck.main(BoyerMooreMutationCheck.java:11)",
+    "temporary_sources_removed": true
+  }
+}
