@@ -35,6 +35,12 @@ public final class LUDecomposition {
      *
      * @param a input square matrix
      * @return LU object containing l and u matrices
+     *
+     * Example:
+     * For a = {{4, 3}, {6, 3}}, the decomposition is:
+     * l = {{1, 0}, {1.5, 1}}
+     * u = {{4, 3}, {0, -1.5}}
+     * and l * u reconstructs the original matrix.
      */
     public static LU decompose(double[][] a) {
         int n = a.length;
