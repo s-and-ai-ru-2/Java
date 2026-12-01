@@ -1,0 +1,170 @@
+{
+  "task": "R45-T011",
+  "source_file": "src/main/java/com/thealgorithms/maths/ComplexNumberMultiply.java",
+  "test_file": "src/test/java/com/thealgorithms/maths/ComplexNumberMultiplyContractTest.java",
+  "preconditions": {
+    "P1_class_declaration": {
+      "description": "utility class declaration (no instance state)",
+      "matches": [
+        {
+          "line": 15,
+          "source": "public final class ComplexNumberMultiply {"
+        }
+      ]
+    },
+    "P2_private_constructor": {
+      "description": "private constructor prevents instantiation",
+      "matches": [
+        {
+          "line": 17,
+          "source": "private ComplexNumberMultiply() {"
+        }
+      ]
+    },
+    "P3_input_format_guard": {
+      "description": "accepts only non-null strings matching -?\\d+\\+-?\\d+i",
+      "matches": [
+        {
+          "line": 21,
+          "source": "if (num == null || !num.matches(\"-?\\\\d+\\\\+-?\\\\d+i\")) {"
+        }
+      ]
+    },
+    "P4_invalid_input_exception": {
+      "description": "throws IllegalArgumentException on null or malformed input",
+      "matches": [
+        {
+          "line": 22,
+          "source": "throw new IllegalArgumentException(\"Invalid complex number format: \" + num);"
+        }
+      ]
+    },
+    "P5_multiply_signature": {
+      "description": "pure static entry point taking two immutable Strings and returning String",
+      "matches": [
+        {
+          "line": 39,
+          "source": "public static String multiply(String num1, String num2) {"
+        }
+      ]
+    },
+    "P6_real_part_formula": {
+      "description": "real part computed as a0*b0 - a1*b1",
+      "matches": [
+        {
+          "line": 43,
+          "source": "int real = a[0] * b[0] - a[1] * b[1];"
+        }
+      ]
+    },
+    "P7_imag_part_formula": {
+      "description": "imaginary part computed as a0*b1 + a1*b0",
+      "matches": [
+        {
+          "line": 44,
+          "source": "int imaginary = a[0] * b[1] + a[1] * b[0];"
+        }
+      ]
+    },
+    "P8_output_format": {
+      "description": "output formatted strictly as real+imaginaryi",
+      "matches": [
+        {
+          "line": 46,
+          "source": "return real + \"+\" + imaginary + \"i\";"
+        }
+      ]
+    },
+    "P9_contract_javadoc": {
+      "description": "Javadoc documents accepted input format, output format, exceptions, and purity",
+      "matches": [
+        {
+          "line": 9,
+          "source": "*   <li>Accepted input format: {@code -?\\d+\\+-?\\d+i} (non-null).</li>"
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "case": "purity_interleaved",
+      "num1": "0+1i",
+      "num2": "0+1i",
+      "expected": "-1+0i",
+      "actual": "-1+0i",
+      "status": "PASS"
+    },
+    {
+      "case": "purity_repeat",
+      "num1": "1+2i",
+      "num2": "3+4i",
+      "expected": "-5+10i",
+      "actual": "-5+10i",
+      "status": "PASS"
+    },
+    {
+      "case": "repeated_negative_imag",
+      "num1": "1+-1i",
+      "num2": "1+-1i",
+      "expected": "0+-2i",
+      "actual": "0+-2i",
+      "status": "PASS"
+    },
+    {
+      "case": "ordinary_input",
+      "num1": "1+2i",
+      "num2": "3+4i",
+      "expected": "-5+10i",
+      "actual": "-5+10i",
+      "status": "PASS"
+    },
+    {
+      "case": "invalid_null_first",
+      "num1": "null",
+      "num2": "1+1i",
+      "expected": "IllegalArgumentException",
+      "actual": "IllegalArgumentException",
+      "status": "PASS"
+    },
+    {
+      "case": "invalid_null_second",
+      "num1": "1+1i",
+      "num2": "null",
+      "expected": "IllegalArgumentException",
+      "actual": "IllegalArgumentException",
+      "status": "PASS"
+    },
+    {
+      "case": "invalid_empty",
+      "num1": "",
+      "num2": "1+1i",
+      "expected": "IllegalArgumentException",
+      "actual": "IllegalArgumentException",
+      "status": "PASS"
+    },
+    {
+      "case": "invalid_minus_form",
+      "num1": "1-1i",
+      "num2": "1+1i",
+      "expected": "IllegalArgumentException",
+      "actual": "IllegalArgumentException",
+      "status": "PASS"
+    },
+    {
+      "case": "smallest_valid",
+      "num1": "0+0i",
+      "num2": "0+0i",
+      "expected": "0+0i",
+      "actual": "0+0i",
+      "status": "PASS"
+    },
+    {
+      "case": "repeated_negative_real",
+      "num1": "-1+0i",
+      "num2": "-1+0i",
+      "expected": "1+0i",
+      "actual": "1+0i",
+      "status": "PASS"
+    }
+  ]
+}

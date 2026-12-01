@@ -1,0 +1,40 @@
+{
+  "task": "R45-T011",
+  "command": "mvn -B test -Dtest=ComplexNumberMultiplyContractTest -Dsurefire.failIfNoSpecifiedTests=false",
+  "tests_run": 6,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "evidence_rows": 10,
+  "precondition_lines": {
+    "P1_class_declaration": [
+      15
+    ],
+    "P2_private_constructor": [
+      17
+    ],
+    "P3_input_format_guard": [
+      21
+    ],
+    "P4_invalid_input_exception": [
+      22
+    ],
+    "P5_multiply_signature": [
+      39
+    ],
+    "P6_real_part_formula": [
+      43
+    ],
+    "P7_imag_part_formula": [
+      44
+    ],
+    "P8_output_format": [
+      46
+    ],
+    "P9_contract_javadoc": [
+      9
+    ]
+  },
+  "result": "PASS",
+  "failure_reasons": []
+}
