@@ -26,6 +26,25 @@ public final class FairShareScheduling {
             this.totalWeight = 0;
         }
 
+        /**
+         * Adds {@code weight} to this user's accumulated weight; nothing else is modified
+         * ({@code name} and {@code allocatedResources} stay unchanged, and no external state is used).
+         *
+         * <p>Contract and boundaries:
+         * <ul>
+         *   <li>Valid boundaries: {@code 0} (no-op on {@code totalWeight}) and {@link Integer#MAX_VALUE}.</li>
+         *   <li>Valid interior: positive {@code int} weights accumulated via 32-bit signed {@code +=}.</li>
+         *   <li>Unguarded / unsupported: negative weights and 32-bit {@code int} overflow wrap-around
+         *       are not rejected by {@code addWeight}; non-{@code int} arguments are rejected by the Java
+         *       type signature.</li>
+         * </ul>
+         *
+         * <p>Representative result: a new user has {@code totalWeight} {@code 0}; after
+         * {@code addWeight(3)} and {@code addWeight(4)} the {@code totalWeight} is {@code 7}
+         * ({@code allocatedResources} stays {@code 0} until resources are allocated).
+         *
+         * @param weight the weight to add
+         */
         void addWeight(int weight) {
             this.totalWeight += weight;
         }
