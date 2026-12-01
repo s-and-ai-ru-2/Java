@@ -1,0 +1,14 @@
+{
+  "task": "R45-T014",
+  "run_id": "run_20261201T174050_42728",
+  "command": "/opt/homebrew/bin/mvn -B test -Dtest=BipartiteGraphDFSBoundaryTest,BipartiteGraphDFSInvariantTest -Dsurefire.failIfNoSpecifiedTests=false -Djacoco.destFile=/Users/sonaliverma/Documents/S&AI END SEM /work/R45-T014/run_20261201T174050_42728/jacoco.exec",
+  "test_count": 9,
+  "failures_and_errors": 0,
+  "skipped": 0,
+  "boundary_cases": 24,
+  "invariant_cases": 129,
+  "seed": 450140059,
+  "random_cases": 128,
+  "mutation": "PASS: duplicate-entry invariant rejected the bounded broken-guard mutant",
+  "result": "PASS"
+}
