@@ -25,4 +25,40 @@ public class FindMinRecursionTest {
     public void testFindMaxThrowsExceptionForEmptyInput() {
         assertThrows(IllegalArgumentException.class, () -> FindMinRecursion.min(new int[] {}));
     }
+
+    // Source preconditions: FindMinRecursion.java lines 21-22 (single-element base case),
+    // lines 25-30 (recursive minimum calculation), and lines 39-40 (whole-array overload).
+    @Test
+    void testSmallestValidInputIsRepeatableAndUnchanged() {
+        int[] input = {3};
+        int[] original = {3};
+
+        Assertions.assertEquals(3, FindMinRecursion.min(input));
+        Assertions.assertEquals(3, FindMinRecursion.min(input));
+        Assertions.assertArrayEquals(original, input);
+    }
+
+    // Source preconditions: FindMinRecursion.java lines 25-30 (recursive calculation)
+    // and lines 39-40 (whole-array overload).
+    @Test
+    void testOrdinaryInputIsRepeatableAndUnchanged() {
+        int[] input = {8, 3, 6, 2, 9};
+        int[] original = {8, 3, 6, 2, 9};
+
+        Assertions.assertEquals(2, FindMinRecursion.min(input));
+        Assertions.assertEquals(2, FindMinRecursion.min(input));
+        Assertions.assertArrayEquals(original, input);
+    }
+
+    // Source preconditions: FindMinRecursion.java lines 25-30 and 39-40.
+    @Test
+    void testInputIsolationAfterAnotherValidInput() {
+        int[] ordinaryInput = {8, 3, 6, 2, 9};
+        int[] smallestInput = {3};
+
+        Assertions.assertEquals(2, FindMinRecursion.min(ordinaryInput));
+        Assertions.assertEquals(3, FindMinRecursion.min(smallestInput));
+        Assertions.assertEquals(2, FindMinRecursion.min(ordinaryInput));
+        Assertions.assertEquals(3, FindMinRecursion.min(smallestInput));
+    }
 }
