@@ -1,0 +1,35 @@
+{
+  "task": "R45-T013",
+  "command": "mvn -B test -Dtest=FairShareSchedulingAddWeightReferenceTest -Dsurefire.failIfNoSpecifiedTests=false",
+  "tests_run": 7,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "reference_table_cases": 29,
+  "total_evidence_rows": 36,
+  "precondition_lines": {
+    "P1_user_class": [
+      18
+    ],
+    "P2_allocated_resources_init": [
+      25
+    ],
+    "P3_total_weight_init": [
+      26
+    ],
+    "P4_add_weight_signature": [
+      48
+    ],
+    "P5_add_weight_accumulation": [
+      49
+    ],
+    "P6_contract_javadoc": [
+      33
+    ],
+    "P7_representative_javadoc": [
+      42
+    ]
+  },
+  "result": "PASS",
+  "failure_reasons": []
+}

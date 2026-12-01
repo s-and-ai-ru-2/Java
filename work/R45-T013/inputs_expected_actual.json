@@ -1,0 +1,525 @@
+{
+  "task": "R45-T013",
+  "source_file": "src/main/java/com/thealgorithms/scheduling/FairShareScheduling.java",
+  "test_file": "src/test/java/com/thealgorithms/scheduling/FairShareSchedulingAddWeightReferenceTest.java",
+  "preconditions": {
+    "P1_user_class": {
+      "description": "package-private static User class holding name, allocatedResources, totalWeight",
+      "matches": [
+        {
+          "line": 18,
+          "source": "static class User {"
+        }
+      ]
+    },
+    "P2_allocated_resources_init": {
+      "description": "allocatedResources starts at 0 in User(String)",
+      "matches": [
+        {
+          "line": 25,
+          "source": "this.allocatedResources = 0;"
+        }
+      ]
+    },
+    "P3_total_weight_init": {
+      "description": "totalWeight starts at 0 in User(String)",
+      "matches": [
+        {
+          "line": 26,
+          "source": "this.totalWeight = 0;"
+        }
+      ]
+    },
+    "P4_add_weight_signature": {
+      "description": "package-private void addWeight(int weight) entry point",
+      "matches": [
+        {
+          "line": 48,
+          "source": "void addWeight(int weight) {"
+        }
+      ]
+    },
+    "P5_add_weight_accumulation": {
+      "description": "unchecked 32-bit signed int accumulation on totalWeight only",
+      "matches": [
+        {
+          "line": 49,
+          "source": "this.totalWeight += weight;"
+        }
+      ]
+    },
+    "P6_contract_javadoc": {
+      "description": "Javadoc documents valid boundaries, interior, and unguarded/unsupported cases",
+      "matches": [
+        {
+          "line": 33,
+          "source": "* <p>Contract and boundaries:"
+        }
+      ]
+    },
+    "P7_representative_javadoc": {
+      "description": "Javadoc explains one representative addWeight sequence",
+      "matches": [
+        {
+          "line": 42,
+          "source": "* <p>Representative result: a new user has {@code totalWeight} {@code 0}; after"
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "category": "ordinary_representative",
+      "case": "three_then_four",
+      "weights": [
+        3,
+        4
+      ],
+      "expected_oracle": 7,
+      "expected_test": 7,
+      "actual_first": 7,
+      "actual_fresh_copy": 7,
+      "status": "PASS"
+    },
+    {
+      "category": "valid_boundary_positive",
+      "case": "unit_weight",
+      "weights": [
+        1
+      ],
+      "expected_oracle": 1,
+      "expected_test": 1,
+      "actual_first": 1,
+      "actual_fresh_copy": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "valid_boundary_int_max",
+      "case": "int_max_weight",
+      "weights": [
+        2147483647
+      ],
+      "expected_oracle": 2147483647,
+      "expected_test": 2147483647,
+      "actual_first": 2147483647,
+      "actual_fresh_copy": 2147483647,
+      "status": "PASS"
+    },
+    {
+      "category": "unsupported_int_overflow",
+      "case": "int_max_plus_one",
+      "weights": [
+        2147483647,
+        1
+      ],
+      "expected_oracle": -2147483648,
+      "expected_test": -2147483648,
+      "actual_first": -2147483648,
+      "actual_fresh_copy": -2147483648,
+      "status": "PASS"
+    },
+    {
+      "category": "unconstrained_negative",
+      "case": "negative_one_from_zero",
+      "weights": [
+        -1
+      ],
+      "expected_oracle": -1,
+      "expected_test": -1,
+      "actual_first": -1,
+      "actual_fresh_copy": -1,
+      "status": "PASS"
+    },
+    {
+      "category": "unconstrained_negative",
+      "case": "five_then_negative_two",
+      "weights": [
+        5,
+        -2
+      ],
+      "expected_oracle": 3,
+      "expected_test": 3,
+      "actual_first": 3,
+      "actual_fresh_copy": 3,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_0",
+      "weights": [
+        0
+      ],
+      "expected_oracle": 0,
+      "expected_test": 0,
+      "actual_first": 0,
+      "actual_fresh_copy": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_1",
+      "weights": [
+        1
+      ],
+      "expected_oracle": 1,
+      "expected_test": 1,
+      "actual_first": 1,
+      "actual_fresh_copy": 1,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_2",
+      "weights": [
+        2
+      ],
+      "expected_oracle": 2,
+      "expected_test": 2,
+      "actual_first": 2,
+      "actual_fresh_copy": 2,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_3",
+      "weights": [
+        3
+      ],
+      "expected_oracle": 3,
+      "expected_test": 3,
+      "actual_first": 3,
+      "actual_fresh_copy": 3,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_4",
+      "weights": [
+        4
+      ],
+      "expected_oracle": 4,
+      "expected_test": 4,
+      "actual_first": 4,
+      "actual_fresh_copy": 4,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_5",
+      "weights": [
+        5
+      ],
+      "expected_oracle": 5,
+      "expected_test": 5,
+      "actual_first": 5,
+      "actual_fresh_copy": 5,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_6",
+      "weights": [
+        6
+      ],
+      "expected_oracle": 6,
+      "expected_test": 6,
+      "actual_first": 6,
+      "actual_fresh_copy": 6,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_7",
+      "weights": [
+        7
+      ],
+      "expected_oracle": 7,
+      "expected_test": 7,
+      "actual_first": 7,
+      "actual_fresh_copy": 7,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_8",
+      "weights": [
+        8
+      ],
+      "expected_oracle": 8,
+      "expected_test": 8,
+      "actual_first": 8,
+      "actual_fresh_copy": 8,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_9",
+      "weights": [
+        9
+      ],
+      "expected_oracle": 9,
+      "expected_test": 9,
+      "actual_first": 9,
+      "actual_fresh_copy": 9,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_10",
+      "weights": [
+        10
+      ],
+      "expected_oracle": 10,
+      "expected_test": 10,
+      "actual_first": 10,
+      "actual_fresh_copy": 10,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_11",
+      "weights": [
+        11
+      ],
+      "expected_oracle": 11,
+      "expected_test": 11,
+      "actual_first": 11,
+      "actual_fresh_copy": 11,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_12",
+      "weights": [
+        12
+      ],
+      "expected_oracle": 12,
+      "expected_test": 12,
+      "actual_first": 12,
+      "actual_fresh_copy": 12,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_13",
+      "weights": [
+        13
+      ],
+      "expected_oracle": 13,
+      "expected_test": 13,
+      "actual_first": 13,
+      "actual_fresh_copy": 13,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_14",
+      "weights": [
+        14
+      ],
+      "expected_oracle": 14,
+      "expected_test": 14,
+      "actual_first": 14,
+      "actual_fresh_copy": 14,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_15",
+      "weights": [
+        15
+      ],
+      "expected_oracle": 15,
+      "expected_test": 15,
+      "actual_first": 15,
+      "actual_fresh_copy": 15,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_16",
+      "weights": [
+        16
+      ],
+      "expected_oracle": 16,
+      "expected_test": 16,
+      "actual_first": 16,
+      "actual_fresh_copy": 16,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_17",
+      "weights": [
+        17
+      ],
+      "expected_oracle": 17,
+      "expected_test": 17,
+      "actual_first": 17,
+      "actual_fresh_copy": 17,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_18",
+      "weights": [
+        18
+      ],
+      "expected_oracle": 18,
+      "expected_test": 18,
+      "actual_first": 18,
+      "actual_fresh_copy": 18,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_19",
+      "weights": [
+        19
+      ],
+      "expected_oracle": 19,
+      "expected_test": 19,
+      "actual_first": 19,
+      "actual_fresh_copy": 19,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_20",
+      "weights": [
+        20
+      ],
+      "expected_oracle": 20,
+      "expected_test": 20,
+      "actual_first": 20,
+      "actual_fresh_copy": 20,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_21",
+      "weights": [
+        3,
+        4
+      ],
+      "expected_oracle": 7,
+      "expected_test": 7,
+      "actual_first": 7,
+      "actual_fresh_copy": 7,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_22",
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "expected_oracle": 3,
+      "expected_test": 3,
+      "actual_first": 3,
+      "actual_fresh_copy": 3,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_23",
+      "weights": [
+        10,
+        20
+      ],
+      "expected_oracle": 30,
+      "expected_test": 30,
+      "actual_first": 30,
+      "actual_fresh_copy": 30,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_24",
+      "weights": [
+        5,
+        0,
+        5
+      ],
+      "expected_oracle": 10,
+      "expected_test": 10,
+      "actual_first": 10,
+      "actual_fresh_copy": 10,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_25",
+      "weights": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "expected_oracle": 17,
+      "expected_test": 17,
+      "actual_first": 17,
+      "actual_fresh_copy": 17,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_26",
+      "weights": [
+        0,
+        0,
+        0
+      ],
+      "expected_oracle": 0,
+      "expected_test": 0,
+      "actual_first": 0,
+      "actual_fresh_copy": 0,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_27",
+      "weights": [
+        100,
+        200,
+        300
+      ],
+      "expected_oracle": 600,
+      "expected_test": 600,
+      "actual_first": 600,
+      "actual_fresh_copy": 600,
+      "status": "PASS"
+    },
+    {
+      "category": "reference_table",
+      "case": "table_case_28",
+      "weights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expected_oracle": 21,
+      "expected_test": 21,
+      "actual_first": 21,
+      "actual_fresh_copy": 21,
+      "status": "PASS"
+    },
+    {
+      "category": "valid_boundary_zero",
+      "case": "zero_weight",
+      "weights": [
+        0
+      ],
+      "expected_oracle": 0,
+      "expected_test": 0,
+      "actual_first": 0,
+      "actual_fresh_copy": 0,
+      "status": "PASS"
+    }
+  ]
+}
