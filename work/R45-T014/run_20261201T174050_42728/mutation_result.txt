@@ -1,0 +1,1 @@
+PASS: bounded broken-guard mutant produced duplicate entries [4, 4, 0, 0]; exactly-once assertion rejected it.

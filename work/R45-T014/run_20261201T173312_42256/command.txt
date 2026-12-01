@@ -1,0 +1,1 @@
+/opt/homebrew/bin/mvn -B test -Dtest=BipartiteGraphDFSBoundaryTest,BipartiteGraphDFSInvariantTest -Dsurefire.failIfNoSpecifiedTests=false -Dproject.build.directory=/Users/sonaliverma/Documents/S&AI END SEM /work/R45-T014/run_20261201T173312_42256/build -Djacoco.destFile=/Users/sonaliverma/Documents/S&AI END SEM /work/R45-T014/run_20261201T173312_42256/build/jacoco.exec
