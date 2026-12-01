@@ -1,0 +1,50 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24697 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO]
+[INFO] -----------------------< com.thealgorithms:Java >-----------------------
+[INFO] Building Java 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO]
+[INFO] --- jacoco:0.8.16:prepare-agent (default) @ Java ---
+[INFO] argLine set to "-javaagent:/Users/sonaliverma/.m2/repository/org/jacoco/org.jacoco.agent/0.8.16/org.jacoco.agent-0.8.16-runtime.jar=destfile=/Users/sonaliverma/Documents/S&AI END SEM /target/jacoco.exec"
+[INFO]
+[INFO] --- resources:3.5.0:resources (default-resources) @ Java ---
+[INFO] skip non existing resourceDirectory /Users/sonaliverma/Documents/S&AI END SEM /src/main/resources
+[INFO]
+[INFO] --- compiler:3.16.0:compile (default-compile) @ Java ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 852 source files with javac [debug release 21] to target/classes
+[INFO]
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ Java ---
+[INFO] skip non existing resourceDirectory /Users/sonaliverma/Documents/S&AI END SEM /src/test/resources
+[INFO]
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ Java ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 803 source files with javac [debug release 21] to target/test-classes
+[INFO]
+[INFO] --- surefire:3.6.1:test (default-test) @ Java ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO]
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.thealgorithms.searches.HowManyTimesRotatedTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 s -- in com.thealgorithms.searches.HowManyTimesRotatedTest
+[INFO]
+[INFO] Results:
+[INFO]
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0
+[INFO]
+[INFO]
+[INFO] --- jacoco:0.8.16:report (generate-code-coverage-report) @ Java ---
+[INFO] Loading execution data file /Users/sonaliverma/Documents/S&AI END SEM /target/jacoco.exec
+[INFO] Analyzed bundle 'Java' with 1078 classes
+[WARNING] Classes in bundle 'Java' do not match with execution data. For report generation the same class files must be used as at runtime.
+[WARNING] Execution data for class com/thealgorithms/scheduling/FairShareScheduling does not match.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.389 s
+[INFO] Finished at: 2026-12-01T19:17:46+05:30
+[INFO] ------------------------------------------------------------------------

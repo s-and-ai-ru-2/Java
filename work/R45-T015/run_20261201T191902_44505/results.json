@@ -1,0 +1,24 @@
+{
+  "task": "R45-T015",
+  "run_id": "run_20261201T191902_44505",
+  "test_command": "/opt/homebrew/bin/mvn -B test -Dtest=HowManyTimesRotatedTest -Dsurefire.failIfNoSpecifiedTests=false",
+  "test_count": 4,
+  "failures_and_errors": 0,
+  "skipped": 0,
+  "checkstyle_command": "/opt/homebrew/bin/mvn -B -Dcheckstyle.includes=src/test/java/com/thealgorithms/searches/HowManyTimesRotatedTest.java checkstyle:check",
+  "checkstyle": "PASS",
+  "fixture": {
+    "smallest_input": [],
+    "expected": 0,
+    "ordinary_input": [
+      15,
+      17,
+      2,
+      3,
+      5
+    ],
+    "expected_ordinary": 2
+  },
+  "repeatability_evidence": "PASS",
+  "result": "PASS"
+}
