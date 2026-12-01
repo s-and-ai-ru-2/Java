@@ -20,11 +20,13 @@ public final class Fibonacci {
     private static final BigDecimal[][] IDENTITY_MATRIX = {{ONE, ZERO}, {ZERO, ONE}};
 
     /**
-     * Calculates the fibonacci number using matrix exponentiaition technique
+     * Calculates Fibonacci numbers using matrix exponentiation.
      *
-     * @param n The input n for which we have to determine the fibonacci number
-     * Outputs the nth * fibonacci number
-     * @return a 2 X 1 array as { {F_n+1}, {F_n} }
+     * <p>The index is zero-based. Non-negative indices are supported,
+     * with {@code fib(0)} representing {@code F(0) = 0}.</p>
+     *
+     * @param n zero-based Fibonacci index (n >= 0)
+     * @return a 2 x 2 matrix whose {@code [0][1]} entry is {@code F(n)}
      */
     public static BigDecimal[][] fib(int n) {
         if (n == 0) {
