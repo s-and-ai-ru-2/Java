@@ -1,0 +1,166 @@
+{
+  "task": "R45-T012",
+  "source_file": "src/main/java/com/thealgorithms/datastructures/lists/TortoiseHareAlgo.java",
+  "test_file": "src/test/java/com/thealgorithms/datastructures/lists/TortoiseHareAlgoBoundaryTest.java",
+  "preconditions": {
+    "P1_node_class_declaration": {
+      "description": "package-private static final inner Node<E> class",
+      "matches": [
+        {
+          "line": 30,
+          "source": "static final class Node<E> {"
+        }
+      ]
+    },
+    "P2_node_private_constructor": {
+      "description": "private Node constructor prevents arbitrary external chain construction",
+      "matches": [
+        {
+          "line": 34,
+          "source": "private Node(E value, Node<E> next) {"
+        }
+      ]
+    },
+    "P3_append_unconstrained_node": {
+      "description": "append constructs Node directly without rejecting null values",
+      "matches": [
+        {
+          "line": 47,
+          "source": "Node<E> newNode = new Node<>(value, null);"
+        }
+      ]
+    },
+    "P4_empty_list_guard": {
+      "description": "empty-list boundary guard in getMiddle (returns null when head == null)",
+      "matches": [
+        {
+          "line": 48,
+          "source": "if (head == null) {"
+        },
+        {
+          "line": 60,
+          "source": "if (head == null) {"
+        }
+      ]
+    },
+    "P5_middle_loop_condition": {
+      "description": "tortoise-and-hare loop selects floor(n / 2), second middle for even n",
+      "matches": [
+        {
+          "line": 67,
+          "source": "while (fast != null && fast.next != null) {"
+        }
+      ]
+    },
+    "P6_tostring_separator": {
+      "description": "toString joins elements with ', ' (e.g. [1, 2, 3])",
+      "matches": [
+        {
+          "line": 82,
+          "source": "sb.append(\", \");"
+        }
+      ]
+    },
+    "P7_node_boundary_javadoc": {
+      "description": "Javadoc beside Node documents valid boundaries, valid interior, and unsupported cases",
+      "matches": [
+        {
+          "line": 17,
+          "source": "* <p>Boundary contract:"
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "category": "boundary_null_element",
+      "case": "interior_null_middle",
+      "input": "[1, null, 3]",
+      "expected_middle": "null",
+      "actual_middle": "null",
+      "expected_toString": "[1, null, 3]",
+      "actual_toString": "[1, null, 3]",
+      "status": "PASS"
+    },
+    {
+      "category": "valid_boundary",
+      "case": "two_nodes_even",
+      "input": "[1, 2]",
+      "expected_middle": "2",
+      "actual_middle": "2",
+      "expected_toString": "[1, 2]",
+      "actual_toString": "[1, 2]",
+      "status": "PASS"
+    },
+    {
+      "category": "valid_boundary_smallest",
+      "case": "empty_0_nodes",
+      "input": "[]",
+      "expected_middle": "null",
+      "actual_middle": "null",
+      "expected_toString": "[]",
+      "actual_toString": "[]",
+      "status": "PASS"
+    },
+    {
+      "category": "valid_interior_odd",
+      "case": "five_nodes_odd",
+      "input": "[10, 20, 30, 40, 50]",
+      "expected_middle": "30",
+      "actual_middle": "30",
+      "expected_toString": "[10, 20, 30, 40, 50]",
+      "actual_toString": "[10, 20, 30, 40, 50]",
+      "status": "PASS"
+    },
+    {
+      "category": "boundary_null_element",
+      "case": "single_null_node",
+      "input": "[null]",
+      "expected_middle": "null",
+      "actual_middle": "null",
+      "expected_toString": "[null]",
+      "actual_toString": "[null]",
+      "status": "PASS"
+    },
+    {
+      "category": "valid_interior_odd",
+      "case": "three_nodes_odd",
+      "input": "[1, 2, 3]",
+      "expected_middle": "2",
+      "actual_middle": "2",
+      "expected_toString": "[1, 2, 3]",
+      "actual_toString": "[1, 2, 3]",
+      "status": "PASS"
+    },
+    {
+      "category": "unsupported_external_node",
+      "case": "private_node_constructor",
+      "input": "Node(E, Node<E>)",
+      "expected_middle": "private",
+      "actual_middle": "private",
+      "expected_toString": "N/A",
+      "actual_toString": "N/A",
+      "status": "PASS"
+    },
+    {
+      "category": "valid_boundary",
+      "case": "single_1_node",
+      "input": "[7]",
+      "expected_middle": "7",
+      "actual_middle": "7",
+      "expected_toString": "[7]",
+      "actual_toString": "[7]",
+      "status": "PASS"
+    },
+    {
+      "category": "valid_interior_even",
+      "case": "four_nodes_even",
+      "input": "[1, 2, 3, 4]",
+      "expected_middle": "3",
+      "actual_middle": "3",
+      "expected_toString": "[1, 2, 3, 4]",
+      "actual_toString": "[1, 2, 3, 4]",
+      "status": "PASS"
+    }
+  ]
+}

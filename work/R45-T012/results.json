@@ -1,0 +1,35 @@
+{
+  "task": "R45-T012",
+  "command": "mvn -B test -Dtest=TortoiseHareAlgoBoundaryTest -Dsurefire.failIfNoSpecifiedTests=false",
+  "tests_run": 9,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "evidence_rows": 9,
+  "precondition_lines": {
+    "P1_node_class_declaration": [
+      30
+    ],
+    "P2_node_private_constructor": [
+      34
+    ],
+    "P3_append_unconstrained_node": [
+      47
+    ],
+    "P4_empty_list_guard": [
+      48,
+      60
+    ],
+    "P5_middle_loop_condition": [
+      67
+    ],
+    "P6_tostring_separator": [
+      82
+    ],
+    "P7_node_boundary_javadoc": [
+      17
+    ]
+  },
+  "result": "PASS",
+  "failure_reasons": []
+}
